@@ -448,9 +448,9 @@
             "x": "year",
             "y": "v",
             "text": "label",
-            "dx": 0,
-            "dy": -12,
-            "textAnchor": "end"
+            "dx": 6,
+            "dy": 4,
+            "textAnchor": "start"
           },
           {
             "type": "text",
@@ -464,11 +464,12 @@
             "x": "year",
             "y": "v",
             "text": "label",
-            "dx": 0,
-            "dy": -12,
-            "textAnchor": "end"
+            "dx": 6,
+            "dy": 4,
+            "textAnchor": "start"
           }
-        ]
+        ],
+        "marginRight": 140
       }
     }
   ]
