@@ -1,0 +1,1589 @@
+country,group,subgroup,common_name,scientific_name,period,start_year,end_year,percent_change,annual_percent_change,trend,trend_significance
+UK,All species,All,Avocet,Recurvirostra avosetta,long-term,1989,2024,394.28,4.67,strong increase,
+UK,All species,All,Avocet,Recurvirostra avosetta,short-term,2019,2024,-0.29,-0.06,little change,
+UK,All species,All,Bearded Tit,Panurus biarmicus,long-term,2000,2024,30.54,1.12,little change,
+UK,All species,All,Bearded Tit,Panurus biarmicus,short-term,2019,2024,-2.89,-0.58,little change,
+UK,All species,All,Blackbird,Turdus merula,long-term,1970,2024,-20.93,-0.43,little change,significant decrease
+UK,All species,All,Blackbird,Turdus merula,short-term,2019,2024,-5.33,-1.09,little change,significant decrease
+UK,All species,All,Blackcap,Sylvia atricapilla,long-term,1970,2024,368.10,2.90,strong increase,significant increase
+UK,All species,All,Blackcap,Sylvia atricapilla,short-term,2019,2024,3.31,0.65,little change,significant increase
+UK,All species,All,Blue Tit,Cyanistes caeruleus,long-term,1970,2024,12.79,0.22,little change,significant increase
+UK,All species,All,Blue Tit,Cyanistes caeruleus,short-term,2019,2024,-7.78,-1.61,weak decline,significant decrease
+UK,All species,All,Bullfinch,Pyrrhula pyrrhula,long-term,1970,2024,-55.87,-1.50,strong decline,significant decrease
+UK,All species,All,Bullfinch,Pyrrhula pyrrhula,short-term,2019,2024,-26.27,-5.91,strong decline,significant decrease
+UK,All species,All,Buzzard,Buteo buteo,long-term,1970,2024,442.91,3.18,strong increase,significant increase
+UK,All species,All,Buzzard,Buteo buteo,short-term,2019,2024,-9.71,-2.02,weak decline,significant decrease
+UK,All species,All,Capercaillie,Tetrao urogallus,long-term,1970,2024,-96.54,-6.04,strong decline,
+UK,All species,All,Capercaillie,Tetrao urogallus,short-term,2019,2024,-46.78,-11.85,strong decline,
+UK,All species,All,Carrion Crow,Corvus corone,long-term,1970,2024,92.62,1.22,weak increase,significant increase
+UK,All species,All,Carrion Crow,Corvus corone,short-term,2019,2024,-2.94,-0.60,little change,not significant
+UK,All species,All,Cetti's Warbler,Cettia cetti,long-term,1988,2024,1275.47,7.55,strong increase,
+UK,All species,All,Cetti's Warbler,Cettia cetti,short-term,2019,2024,50.80,8.56,strong increase,
+UK,All species,All,Chaffinch,Fringilla coelebs,long-term,1970,2024,-21.14,-0.44,little change,significant decrease
+UK,All species,All,Chaffinch,Fringilla coelebs,short-term,2019,2024,-17.02,-3.66,strong decline,significant decrease
+UK,All species,All,Chiffchaff,Phylloscopus collybita,long-term,1970,2024,218.95,2.17,strong increase,significant increase
+UK,All species,All,Chiffchaff,Phylloscopus collybita,short-term,2019,2024,54.49,9.09,strong increase,significant increase
+UK,All species,All,Cirl Bunting,Emberiza cirlus,long-term,2000,2024,74.20,2.34,weak increase,
+UK,All species,All,Cirl Bunting,Emberiza cirlus,short-term,2019,2024,-1.72,-0.35,little change,
+UK,All species,All,Coal Tit,Periparus ater,long-term,1970,2024,20.83,0.35,little change,not significant
+UK,All species,All,Coal Tit,Periparus ater,short-term,2019,2024,-2.51,-0.51,little change,not significant
+UK,All species,All,Collared Dove,Streptopelia decaocto,long-term,1971,2024,176.67,1.94,strong increase,significant increase
+UK,All species,All,Collared Dove,Streptopelia decaocto,short-term,2019,2024,-20.22,-4.42,strong decline,significant decrease
+UK,All species,All,Common Crossbill,Loxia curvirostra,long-term,1994,2024,32.72,0.95,little change,not significant
+UK,All species,All,Common Crossbill,Loxia curvirostra,short-term,2019,2024,43.95,7.56,strong increase,significant increase
+UK,All species,All,Common Sandpiper,Actitis hypoleucos,long-term,1975,2024,-31.62,-0.77,weak decline,significant decrease
+UK,All species,All,Common Sandpiper,Actitis hypoleucos,short-term,2019,2024,2.34,0.46,little change,not significant
+UK,All species,All,Coot,Fulica atra,long-term,1975,2024,3.64,0.07,little change,not significant
+UK,All species,All,Coot,Fulica atra,short-term,2019,2024,-17.52,-3.78,strong decline,significant decrease
+UK,All species,All,Corn Bunting,Emberiza calandra,long-term,1970,2024,-85.31,-3.49,strong decline,significant decrease
+UK,All species,All,Corn Bunting,Emberiza calandra,short-term,2019,2024,24.75,4.52,strong increase,significant increase
+UK,All species,All,Corncrake,Crex crex,long-term,1970,2024,-66.73,-2.02,strong decline,
+UK,All species,All,Corncrake,Crex crex,short-term,2019,2024,-8.94,-1.86,weak decline,
+UK,All species,All,Cuckoo,Cuculus canorus,long-term,1970,2024,-49.36,-1.25,weak decline,significant decrease
+UK,All species,All,Cuckoo,Cuculus canorus,short-term,2019,2024,4.60,0.90,little change,not significant
+UK,All species,All,Curlew,Numenius arquata,long-term,1979,2024,-32.27,-0.86,weak decline,not significant
+UK,All species,All,Curlew,Numenius arquata,short-term,2019,2024,-11.25,-2.36,weak decline,significant decrease
+UK,All species,All,Dartford Warbler,Curruca undata,long-term,1974,2024,419.25,3.35,strong increase,
+UK,All species,All,Dartford Warbler,Curruca undata,short-term,2019,2024,62.77,10.23,strong increase,
+UK,All species,All,Dipper,Cinclus cinclus,long-term,1975,2024,-29.43,-0.71,weak decline,not significant
+UK,All species,All,Dipper,Cinclus cinclus,short-term,2019,2024,-17.55,-3.79,strong decline,not significant
+UK,All species,All,Dotterel,Eudromias morinellus,long-term,1988,2024,-87.14,-5.54,strong decline,significant decrease
+UK,All species,All,Dotterel,Eudromias morinellus,short-term,2019,2024,-37.85,-9.07,strong decline,significant decrease
+UK,All species,All,Dunnock,Prunella modularis,long-term,1970,2024,-39.71,-0.93,weak decline,significant decrease
+UK,All species,All,Dunnock,Prunella modularis,short-term,2019,2024,-8.71,-1.81,weak decline,significant decrease
+UK,All species,All,Firecrest,Regulus ignicapilla,long-term,2007,2024,818.04,13.93,strong increase,
+UK,All species,All,Firecrest,Regulus ignicapilla,short-term,2019,2024,300.74,32.00,strong increase,
+UK,All species,All,Gadwall,Mareca strepera,long-term,1994,2024,232.92,4.09,strong increase,significant increase
+UK,All species,All,Gadwall,Mareca strepera,short-term,2019,2024,3.50,0.69,little change,not significant
+UK,All species,All,Garden Warbler,Sylvia borin,long-term,1970,2024,-14.66,-0.29,little change,not significant
+UK,All species,All,Garden Warbler,Sylvia borin,short-term,2019,2024,0.11,0.02,little change,not significant
+UK,All species,All,Goldcrest,Regulus regulus,long-term,1970,2024,-9.41,-0.18,little change,not significant
+UK,All species,All,Goldcrest,Regulus regulus,short-term,2019,2024,14.91,2.82,strong increase,significant increase
+UK,All species,All,Golden Plover,Pluvialis apricaria,long-term,1994,2024,-22.97,-0.87,little change,not significant
+UK,All species,All,Golden Plover,Pluvialis apricaria,short-term,2019,2024,-15.39,-3.29,strong decline,not significant
+UK,All species,All,Goldfinch,Carduelis carduelis,long-term,1970,2024,191.40,2.00,strong increase,significant increase
+UK,All species,All,Goldfinch,Carduelis carduelis,short-term,2019,2024,-3.75,-0.76,little change,significant decrease
+UK,All species,All,Goosander,Mergus merganser,long-term,1980,2024,239.37,2.82,strong increase,significant increase
+UK,All species,All,Goosander,Mergus merganser,short-term,2019,2024,12.73,2.43,weak increase,not significant
+UK,All species,All,Great Crested Grebe,Podiceps cristatus,long-term,1994,2024,-35.64,-1.46,weak decline,significant decrease
+UK,All species,All,Great Crested Grebe,Podiceps cristatus,short-term,2019,2024,-16.18,-3.47,strong decline,significant decrease
+UK,All species,All,Great Spotted Woodpecker,Dendrocopos major,long-term,1970,2024,338.72,2.78,strong increase,significant increase
+UK,All species,All,Great Spotted Woodpecker,Dendrocopos major,short-term,2019,2024,-3.41,-0.69,little change,not significant
+UK,All species,All,Great Tit,Parus major,long-term,1970,2024,51.50,0.77,weak increase,significant increase
+UK,All species,All,Great Tit,Parus major,short-term,2019,2024,-15.35,-3.28,strong decline,significant decrease
+UK,All species,All,Green Woodpecker,Picus viridis,long-term,1970,2024,32.97,0.53,little change,not significant
+UK,All species,All,Green Woodpecker,Picus viridis,short-term,2019,2024,-20.86,-4.57,strong decline,significant decrease
+UK,All species,All,Greenfinch,Chloris chloris,long-term,1970,2024,-65.25,-1.94,strong decline,significant decrease
+UK,All species,All,Greenfinch,Chloris chloris,short-term,2019,2024,4.23,0.83,little change,not significant
+UK,All species,All,Grey Heron,Ardea cinerea,long-term,1970,2024,-10.13,-0.20,little change,
+UK,All species,All,Grey Heron,Ardea cinerea,short-term,2019,2024,1.23,0.25,little change,
+UK,All species,All,Grey Partridge,Perdix perdix,long-term,1970,2024,-93.17,-4.85,strong decline,significant decrease
+UK,All species,All,Grey Partridge,Perdix perdix,short-term,2019,2024,-8.54,-1.77,weak decline,not significant
+UK,All species,All,Grey Wagtail,Motacilla cinerea,long-term,1975,2024,-42.14,-1.11,weak decline,significant decrease
+UK,All species,All,Grey Wagtail,Motacilla cinerea,short-term,2019,2024,-17.83,-3.85,strong decline,significant decrease
+UK,All species,All,Greylag Goose (British/Irish),Anser anser (British/Irish),long-term,1992,2024,362.25,4.90,strong increase,
+UK,All species,All,Greylag Goose (British/Irish),Anser anser (British/Irish),short-term,2019,2024,8.99,1.74,weak increase,
+UK,All species,All,Hen Harrier,Circus cyaneus,long-term,1990,2024,24.65,0.65,little change,
+UK,All species,All,Hen Harrier,Circus cyaneus,short-term,2019,2024,19.32,3.60,strong increase,
+UK,All species,All,Hobby,Falco subbuteo,long-term,1994,2024,-15.22,-0.55,little change,not significant
+UK,All species,All,Hobby,Falco subbuteo,short-term,2019,2024,-5.89,-1.21,weak decline,not significant
+UK,All species,All,Hooded Crow,Corvus cornix,long-term,1994,2024,22.82,0.69,little change,not significant
+UK,All species,All,Hooded Crow,Corvus cornix,short-term,2019,2024,16.43,3.09,strong increase,significant increase
+UK,All species,All,House Martin,Delichon urbicum,long-term,1994,2024,-39.65,-1.67,weak decline,significant decrease
+UK,All species,All,House Martin,Delichon urbicum,short-term,2019,2024,-16.51,-3.54,strong decline,significant decrease
+UK,All species,All,House Sparrow,Passer domesticus,long-term,1976,2024,-70.57,-2.52,strong decline,significant decrease
+UK,All species,All,House Sparrow,Passer domesticus,short-term,2019,2024,-18.23,-3.94,strong decline,significant decrease
+UK,All species,All,Jackdaw,Coloeus monedula,long-term,1970,2024,158.25,1.77,strong increase,significant increase
+UK,All species,All,Jackdaw,Coloeus monedula,short-term,2019,2024,-1.74,-0.35,little change,not significant
+UK,All species,All,Jay,Garrulus glandarius,long-term,1970,2024,-1.16,-0.02,little change,not significant
+UK,All species,All,Jay,Garrulus glandarius,short-term,2019,2024,-12.72,-2.68,weak decline,significant decrease
+UK,All species,All,Kestrel,Falco tinnunculus,long-term,1970,2024,-51.23,-1.32,strong decline,significant decrease
+UK,All species,All,Kestrel,Falco tinnunculus,short-term,2019,2024,-2.20,-0.44,little change,not significant
+UK,All species,All,Kingfisher,Alcedo atthis,long-term,1975,2024,12.88,0.25,little change,not significant
+UK,All species,All,Kingfisher,Alcedo atthis,short-term,2019,2024,-1.65,-0.33,little change,not significant
+UK,All species,All,Lapwing,Vanellus vanellus,long-term,1970,2024,-71.91,-2.32,strong decline,significant decrease
+UK,All species,All,Lapwing,Vanellus vanellus,short-term,2019,2024,-16.42,-3.52,strong decline,significant decrease
+UK,All species,All,Lesser Spotted Woodpecker,Dryobates minor,long-term,1970,2024,-89.06,-4.02,strong decline,significant decrease
+UK,All species,All,Lesser Spotted Woodpecker,Dryobates minor,short-term,2019,2024,23.61,4.33,strong increase,not significant
+UK,All species,All,Lesser Whitethroat,Curruca curruca,long-term,1970,2024,16.05,0.28,little change,not significant
+UK,All species,All,Lesser Whitethroat,Curruca curruca,short-term,2019,2024,-5.72,-1.17,weak decline,not significant
+UK,All species,All,Linnet,Linaria cannabina,long-term,1970,2024,-55.26,-1.48,strong decline,significant decrease
+UK,All species,All,Linnet,Linaria cannabina,short-term,2019,2024,3.29,0.65,little change,not significant
+UK,All species,All,Little Egret,Egretta garzetta,long-term,2006,2024,245.28,7.13,strong increase,
+UK,All species,All,Little Egret,Egretta garzetta,short-term,2019,2024,23.17,4.26,strong increase,
+UK,All species,All,Little Grebe,Tachybaptus ruficollis,long-term,1975,2024,-23.37,-0.54,little change,not significant
+UK,All species,All,Little Grebe,Tachybaptus ruficollis,short-term,2019,2024,-3.87,-0.79,little change,not significant
+UK,All species,All,Long-tailed Tit,Aegithalos caudatus,long-term,1970,2024,96.53,1.26,weak increase,significant increase
+UK,All species,All,Long-tailed Tit,Aegithalos caudatus,short-term,2019,2024,-2.35,-0.47,little change,not significant
+UK,All species,All,Magpie,Pica pica,long-term,1970,2024,99.58,1.29,weak increase,significant increase
+UK,All species,All,Magpie,Pica pica,short-term,2019,2024,2.42,0.48,little change,not significant
+UK,All species,All,Mallard,Anas platyrhynchos,long-term,1975,2024,116.99,1.59,strong increase,significant increase
+UK,All species,All,Mallard,Anas platyrhynchos,short-term,2019,2024,-5.88,-1.20,weak decline,significant decrease
+UK,All species,All,Marsh Tit,Poecile palustris,long-term,1970,2024,-80.13,-2.95,strong decline,significant decrease
+UK,All species,All,Marsh Tit,Poecile palustris,short-term,2019,2024,-20.92,-4.59,strong decline,significant decrease
+UK,All species,All,Meadow Pipit,Anthus pratensis,long-term,1970,2024,-42.26,-1.01,weak decline,significant decrease
+UK,All species,All,Meadow Pipit,Anthus pratensis,short-term,2019,2024,-6.01,-1.23,weak decline,significant decrease
+UK,All species,All,Mistle Thrush,Turdus viscivorus,long-term,1970,2024,-64.25,-1.89,strong decline,significant decrease
+UK,All species,All,Mistle Thrush,Turdus viscivorus,short-term,2019,2024,-14.25,-3.03,strong decline,significant decrease
+UK,All species,All,Moorhen,Gallinula chloropus,long-term,1975,2024,-44.54,-1.20,weak decline,significant decrease
+UK,All species,All,Moorhen,Gallinula chloropus,short-term,2019,2024,-11.37,-2.38,weak decline,significant decrease
+UK,All species,All,Mute Swan,Cygnus olor,long-term,1975,2024,42.97,0.73,weak increase,not significant
+UK,All species,All,Mute Swan,Cygnus olor,short-term,2019,2024,-10.54,-2.20,weak decline,not significant
+UK,All species,All,Nightingale,Luscinia megarhynchos,long-term,1994,2024,-33.75,-1.36,weak decline,not significant
+UK,All species,All,Nightingale,Luscinia megarhynchos,short-term,2019,2024,34.97,6.18,strong increase,significant increase
+UK,All species,All,Nuthatch,Sitta europaea,long-term,1970,2024,275.11,2.48,strong increase,significant increase
+UK,All species,All,Nuthatch,Sitta europaea,short-term,2019,2024,-4.63,-0.94,little change,not significant
+UK,All species,All,Oystercatcher,Haematopus ostralegus,long-term,1975,2024,5.89,0.12,little change,not significant
+UK,All species,All,Oystercatcher,Haematopus ostralegus,short-term,2019,2024,-1.44,-0.29,little change,not significant
+UK,All species,All,Peregrine,Falco peregrinus,long-term,1970,2024,37.70,0.59,weak increase,
+UK,All species,All,Peregrine,Falco peregrinus,short-term,2019,2024,-24.32,-5.42,strong decline,
+UK,All species,All,Pied Flycatcher,Ficedula hypoleuca,long-term,1994,2024,-52.00,-2.42,strong decline,significant decrease
+UK,All species,All,Pied Flycatcher,Ficedula hypoleuca,short-term,2019,2024,1.18,0.23,little change,not significant
+UK,All species,All,Pied/White Wagtail,Motacilla alba,long-term,1970,2024,2.56,0.05,little change,not significant
+UK,All species,All,Pied/White Wagtail,Motacilla alba,short-term,2019,2024,-10.66,-2.23,weak decline,significant decrease
+UK,All species,All,Pochard,Aythya ferina,long-term,1992,2024,73.11,1.73,weak increase,
+UK,All species,All,Pochard,Aythya ferina,short-term,2019,2024,18.20,3.40,strong increase,
+UK,All species,All,Quail,Coturnix coturnix,long-term,1989,2024,-28.38,-0.95,weak decline,
+UK,All species,All,Quail,Coturnix coturnix,short-term,2019,2024,26.29,4.78,strong increase,
+UK,All species,All,Raven,Corvus corax,long-term,1994,2024,42.22,1.18,weak increase,significant increase
+UK,All species,All,Raven,Corvus corax,short-term,2019,2024,3.86,0.76,little change,not significant
+UK,All species,All,Red Grouse,Lagopus scotica,long-term,1994,2024,-26.88,-1.04,weak decline,significant decrease
+UK,All species,All,Red Grouse,Lagopus scotica,short-term,2019,2024,-35.12,-8.29,strong decline,significant decrease
+UK,All species,All,Red Kite,Milvus milvus,long-term,2003,2024,789.43,10.97,strong increase,significant increase
+UK,All species,All,Red Kite,Milvus milvus,short-term,2019,2024,48.14,8.18,strong increase,significant increase
+UK,All species,All,Red-breasted Merganser,Mergus serrator,long-term,1970,2024,52.28,0.78,weak increase,
+UK,All species,All,Red-breasted Merganser,Mergus serrator,short-term,2019,2024,-18.38,-3.98,strong decline,
+UK,All species,All,Redpoll,Acanthis flammea,long-term,1970,2024,-87.19,-3.73,strong decline,significant decrease
+UK,All species,All,Redpoll,Acanthis flammea,short-term,2019,2024,-1.43,-0.29,little change,not significant
+UK,All species,All,Redshank,Tringa totanus,long-term,1975,2024,-67.97,-2.30,strong decline,significant decrease
+UK,All species,All,Redshank,Tringa totanus,short-term,2019,2024,11.58,2.22,weak increase,not significant
+UK,All species,All,Redstart,Phoenicurus phoenicurus,long-term,1970,2024,28.15,0.46,little change,not significant
+UK,All species,All,Redstart,Phoenicurus phoenicurus,short-term,2019,2024,8.32,1.61,weak increase,not significant
+UK,All species,All,Reed Bunting,Emberiza schoeniclus,long-term,1970,2024,-38.73,-0.90,weak decline,significant decrease
+UK,All species,All,Reed Bunting,Emberiza schoeniclus,short-term,2019,2024,-13.60,-2.88,strong decline,significant decrease
+UK,All species,All,Reed Warbler,Acrocephalus scirpaceus,long-term,1980,2024,170.79,2.29,strong increase,significant increase
+UK,All species,All,Reed Warbler,Acrocephalus scirpaceus,short-term,2019,2024,9.90,1.91,weak increase,not significant
+UK,All species,All,Ring Ouzel,Turdus torquatus,long-term,1994,2024,-44.78,-1.96,weak decline,not significant
+UK,All species,All,Ring Ouzel,Turdus torquatus,short-term,2019,2024,-22.53,-4.98,strong decline,not significant
+UK,All species,All,Robin,Erithacus rubecula,long-term,1970,2024,62.28,0.90,weak increase,significant increase
+UK,All species,All,Robin,Erithacus rubecula,short-term,2019,2024,8.62,1.67,weak increase,significant increase
+UK,All species,All,Rook,Corvus frugilegus,long-term,1975,2024,-1.90,-0.04,little change,not significant
+UK,All species,All,Rook,Corvus frugilegus,short-term,2019,2024,-5.39,-1.10,little change,not significant
+UK,All species,All,Sand Martin,Riparia riparia,long-term,1977,2024,99.07,1.48,weak increase,not significant
+UK,All species,All,Sand Martin,Riparia riparia,short-term,2019,2024,29.02,5.23,strong increase,significant increase
+UK,All species,All,Sedge Warbler,Acrocephalus schoenobaenus,long-term,1975,2024,-42.02,-1.11,weak decline,not significant
+UK,All species,All,Sedge Warbler,Acrocephalus schoenobaenus,short-term,2019,2024,17.14,3.21,strong increase,significant increase
+UK,All species,All,Shelduck,Tadorna tadorna,long-term,1994,2024,-27.10,-1.05,weak decline,not significant
+UK,All species,All,Shelduck,Tadorna tadorna,short-term,2019,2024,-22.85,-5.06,strong decline,significant decrease
+UK,All species,All,Shoveler,Spatula clypeata,long-term,2006,2024,59.56,2.63,weak increase,
+UK,All species,All,Shoveler,Spatula clypeata,short-term,2019,2024,15.66,2.95,strong increase,
+UK,All species,All,Siskin,Spinus spinus,long-term,1994,2024,54.90,1.47,weak increase,significant increase
+UK,All species,All,Siskin,Spinus spinus,short-term,2019,2024,20.17,3.74,strong increase,significant increase
+UK,All species,All,Skylark,Alauda arvensis,long-term,1970,2024,-51.83,-1.34,strong decline,significant decrease
+UK,All species,All,Skylark,Alauda arvensis,short-term,2019,2024,8.49,1.64,weak increase,significant increase
+UK,All species,All,Snipe,Gallinago gallinago,long-term,1975,2024,-61.84,-1.95,strong decline,significant decrease
+UK,All species,All,Snipe,Gallinago gallinago,short-term,2019,2024,-14.00,-2.97,strong decline,significant decrease
+UK,All species,All,Song Thrush,Turdus philomelos,long-term,1970,2024,-44.43,-1.08,weak decline,significant decrease
+UK,All species,All,Song Thrush,Turdus philomelos,short-term,2019,2024,9.39,1.81,weak increase,significant increase
+UK,All species,All,Sparrowhawk,Accipiter nisus,long-term,1974,2024,34.72,0.60,weak increase,not significant
+UK,All species,All,Sparrowhawk,Accipiter nisus,short-term,2019,2024,-7.99,-1.65,weak decline,not significant
+UK,All species,All,Spotted Flycatcher,Muscicapa striata,long-term,1970,2024,-90.56,-4.28,strong decline,significant decrease
+UK,All species,All,Spotted Flycatcher,Muscicapa striata,short-term,2019,2024,-2.50,-0.50,little change,not significant
+UK,All species,All,Starling,Sturnus vulgaris,long-term,1970,2024,-85.03,-3.46,strong decline,significant decrease
+UK,All species,All,Starling,Sturnus vulgaris,short-term,2019,2024,-18.81,-4.08,strong decline,significant decrease
+UK,All species,All,Stock Dove,Columba oenas,long-term,1970,2024,175.01,1.89,strong increase,significant increase
+UK,All species,All,Stock Dove,Columba oenas,short-term,2019,2024,18.97,3.54,strong increase,significant increase
+UK,All species,All,Stonechat,Saxicola rubicola,long-term,1994,2024,281.03,4.56,strong increase,significant increase
+UK,All species,All,Stonechat,Saxicola rubicola,short-term,2019,2024,56.39,9.36,strong increase,significant increase
+UK,All species,All,Swallow,Hirundo rustica,long-term,1970,2024,-30.45,-0.67,weak decline,significant decrease
+UK,All species,All,Swallow,Hirundo rustica,short-term,2019,2024,-10.10,-2.11,weak decline,significant decrease
+UK,All species,All,Swift,Apus apus,long-term,1994,2024,-69.90,-3.92,strong decline,significant decrease
+UK,All species,All,Swift,Apus apus,short-term,2019,2024,-26.27,-5.91,strong decline,significant decrease
+UK,All species,All,Tawny Owl,Strix aluco,long-term,1970,2024,-52.00,-1.35,strong decline,significant decrease
+UK,All species,All,Tawny Owl,Strix aluco,short-term,2019,2024,-20.07,-4.38,strong decline,not significant
+UK,All species,All,Teal,Anas crecca,long-term,1994,2024,72.15,1.83,weak increase,significant increase
+UK,All species,All,Teal,Anas crecca,short-term,2019,2024,-11.31,-2.37,weak decline,not significant
+UK,All species,All,Tree Pipit,Anthus trivialis,long-term,1970,2024,-73.29,-2.42,strong decline,significant decrease
+UK,All species,All,Tree Pipit,Anthus trivialis,short-term,2019,2024,7.15,1.39,weak increase,not significant
+UK,All species,All,Tree Sparrow,Passer montanus,long-term,1970,2024,-94.58,-5.26,strong decline,significant decrease
+UK,All species,All,Tree Sparrow,Passer montanus,short-term,2019,2024,-44.74,-11.19,strong decline,significant decrease
+UK,All species,All,Treecreeper,Certhia familiaris,long-term,1970,2024,-4.40,-0.08,little change,not significant
+UK,All species,All,Treecreeper,Certhia familiaris,short-term,2019,2024,13.20,2.51,weak increase,significant increase
+UK,All species,All,Tufted Duck,Aythya fuligula,long-term,1975,2024,64.43,1.02,weak increase,not significant
+UK,All species,All,Tufted Duck,Aythya fuligula,short-term,2019,2024,-9.65,-2.01,weak decline,not significant
+UK,All species,All,Turtle Dove,Streptopelia turtur,long-term,1970,2024,-99.26,-8.69,strong decline,significant decrease
+UK,All species,All,Turtle Dove,Streptopelia turtur,short-term,2019,2024,-52.62,-13.88,strong decline,significant decrease
+UK,All species,All,Whinchat,Saxicola rubetra,long-term,1994,2024,-63.61,-3.31,strong decline,significant decrease
+UK,All species,All,Whinchat,Saxicola rubetra,short-term,2019,2024,-18.26,-3.95,strong decline,not significant
+UK,All species,All,Whitethroat,Curruca communis,long-term,1970,2024,-16.17,-0.33,little change,not significant
+UK,All species,All,Whitethroat,Curruca communis,short-term,2019,2024,-4.40,-0.90,little change,significant decrease
+UK,All species,All,Willow Tit,Poecile montanus,long-term,1970,2024,-97.27,-6.45,strong decline,significant decrease
+UK,All species,All,Willow Tit,Poecile montanus,short-term,2019,2024,-50.84,-13.24,strong decline,significant decrease
+UK,All species,All,Willow Warbler,Phylloscopus trochilus,long-term,1970,2024,-40.18,-0.95,weak decline,significant decrease
+UK,All species,All,Willow Warbler,Phylloscopus trochilus,short-term,2019,2024,6.50,1.27,weak increase,significant increase
+UK,All species,All,Wood Warbler,Phylloscopus sibilatrix,long-term,1994,2024,-81.83,-5.53,strong decline,significant decrease
+UK,All species,All,Wood Warbler,Phylloscopus sibilatrix,short-term,2019,2024,-38.78,-9.35,strong decline,significant decrease
+UK,All species,All,Woodlark,Lullula arborea,long-term,1992,2024,69.34,1.66,weak increase,
+UK,All species,All,Woodlark,Lullula arborea,short-term,2019,2024,7.01,1.37,weak increase,
+UK,All species,All,Woodpigeon,Columba palumbus,long-term,1970,2024,118.28,1.46,strong increase,significant increase
+UK,All species,All,Woodpigeon,Columba palumbus,short-term,2019,2024,-0.45,-0.09,little change,not significant
+UK,All species,All,Wren,Troglodytes troglodytes,long-term,1970,2024,80.49,1.10,weak increase,significant increase
+UK,All species,All,Wren,Troglodytes troglodytes,short-term,2019,2024,13.40,2.55,weak increase,significant increase
+UK,All species,All,Yellow Wagtail,Motacilla flava,long-term,1970,2024,-74.83,-2.52,strong decline,significant decrease
+UK,All species,All,Yellow Wagtail,Motacilla flava,short-term,2019,2024,-25.16,-5.63,strong decline,significant decrease
+UK,All species,All,Yellowhammer,Emberiza citrinella,long-term,1970,2024,-67.23,-2.04,strong decline,significant decrease
+UK,All species,All,Yellowhammer,Emberiza citrinella,short-term,2019,2024,-17.22,-3.71,strong decline,significant decrease
+UK,Farmland,All,Corn Bunting,Emberiza calandra,long-term,1970,2024,-85.31,-3.49,strong decline,significant decrease
+UK,Farmland,All,Corn Bunting,Emberiza calandra,short-term,2019,2024,24.75,4.52,strong increase,significant increase
+UK,Farmland,All,Goldfinch,Carduelis carduelis,long-term,1970,2024,191.40,2.00,strong increase,significant increase
+UK,Farmland,All,Goldfinch,Carduelis carduelis,short-term,2019,2024,-3.75,-0.76,little change,significant decrease
+UK,Farmland,All,Greenfinch,Chloris chloris,long-term,1970,2024,-65.25,-1.94,strong decline,significant decrease
+UK,Farmland,All,Greenfinch,Chloris chloris,short-term,2019,2024,4.23,0.83,little change,not significant
+UK,Farmland,All,Grey Partridge,Perdix perdix,long-term,1970,2024,-93.17,-4.85,strong decline,significant decrease
+UK,Farmland,All,Grey Partridge,Perdix perdix,short-term,2019,2024,-8.54,-1.77,weak decline,not significant
+UK,Farmland,All,Jackdaw,Coloeus monedula,long-term,1970,2024,158.25,1.77,strong increase,significant increase
+UK,Farmland,All,Jackdaw,Coloeus monedula,short-term,2019,2024,-1.74,-0.35,little change,not significant
+UK,Farmland,All,Kestrel,Falco tinnunculus,long-term,1970,2024,-51.23,-1.32,strong decline,significant decrease
+UK,Farmland,All,Kestrel,Falco tinnunculus,short-term,2019,2024,-2.20,-0.44,little change,not significant
+UK,Farmland,All,Lapwing,Vanellus vanellus,long-term,1970,2024,-71.91,-2.32,strong decline,significant decrease
+UK,Farmland,All,Lapwing,Vanellus vanellus,short-term,2019,2024,-16.42,-3.52,strong decline,significant decrease
+UK,Farmland,All,Linnet,Linaria cannabina,long-term,1970,2024,-55.26,-1.48,strong decline,significant decrease
+UK,Farmland,All,Linnet,Linaria cannabina,short-term,2019,2024,3.29,0.65,little change,not significant
+UK,Farmland,All,Reed Bunting,Emberiza schoeniclus,long-term,1970,2024,-38.73,-0.90,weak decline,significant decrease
+UK,Farmland,All,Reed Bunting,Emberiza schoeniclus,short-term,2019,2024,-13.60,-2.88,strong decline,significant decrease
+UK,Farmland,All,Rook,Corvus frugilegus,long-term,1975,2024,-1.90,-0.04,little change,not significant
+UK,Farmland,All,Rook,Corvus frugilegus,short-term,2019,2024,-5.39,-1.10,little change,not significant
+UK,Farmland,All,Skylark,Alauda arvensis,long-term,1970,2024,-51.83,-1.34,strong decline,significant decrease
+UK,Farmland,All,Skylark,Alauda arvensis,short-term,2019,2024,8.49,1.64,weak increase,significant increase
+UK,Farmland,All,Starling,Sturnus vulgaris,long-term,1970,2024,-85.03,-3.46,strong decline,significant decrease
+UK,Farmland,All,Starling,Sturnus vulgaris,short-term,2019,2024,-18.81,-4.08,strong decline,significant decrease
+UK,Farmland,All,Stock Dove,Columba oenas,long-term,1970,2024,175.01,1.89,strong increase,significant increase
+UK,Farmland,All,Stock Dove,Columba oenas,short-term,2019,2024,18.97,3.54,strong increase,significant increase
+UK,Farmland,All,Tree Sparrow,Passer montanus,long-term,1970,2024,-94.58,-5.26,strong decline,significant decrease
+UK,Farmland,All,Tree Sparrow,Passer montanus,short-term,2019,2024,-44.74,-11.19,strong decline,significant decrease
+UK,Farmland,All,Turtle Dove,Streptopelia turtur,long-term,1970,2024,-99.26,-8.69,strong decline,significant decrease
+UK,Farmland,All,Turtle Dove,Streptopelia turtur,short-term,2019,2024,-52.62,-13.88,strong decline,significant decrease
+UK,Farmland,All,Whitethroat,Curruca communis,long-term,1970,2024,-16.17,-0.33,little change,not significant
+UK,Farmland,All,Whitethroat,Curruca communis,short-term,2019,2024,-4.40,-0.90,little change,significant decrease
+UK,Farmland,All,Woodpigeon,Columba palumbus,long-term,1970,2024,118.28,1.46,strong increase,significant increase
+UK,Farmland,All,Woodpigeon,Columba palumbus,short-term,2019,2024,-0.45,-0.09,little change,not significant
+UK,Farmland,All,Yellow Wagtail,Motacilla flava,long-term,1970,2024,-74.83,-2.52,strong decline,significant decrease
+UK,Farmland,All,Yellow Wagtail,Motacilla flava,short-term,2019,2024,-25.16,-5.63,strong decline,significant decrease
+UK,Farmland,All,Yellowhammer,Emberiza citrinella,long-term,1970,2024,-67.23,-2.04,strong decline,significant decrease
+UK,Farmland,All,Yellowhammer,Emberiza citrinella,short-term,2019,2024,-17.22,-3.71,strong decline,significant decrease
+UK,Farmland,Generalists,Greenfinch,Chloris chloris,long-term,1970,2024,-65.25,-1.94,strong decline,significant decrease
+UK,Farmland,Generalists,Greenfinch,Chloris chloris,short-term,2019,2024,4.23,0.83,little change,not significant
+UK,Farmland,Generalists,Jackdaw,Coloeus monedula,long-term,1970,2024,158.25,1.77,strong increase,significant increase
+UK,Farmland,Generalists,Jackdaw,Coloeus monedula,short-term,2019,2024,-1.74,-0.35,little change,not significant
+UK,Farmland,Generalists,Kestrel,Falco tinnunculus,long-term,1970,2024,-51.23,-1.32,strong decline,significant decrease
+UK,Farmland,Generalists,Kestrel,Falco tinnunculus,short-term,2019,2024,-2.20,-0.44,little change,not significant
+UK,Farmland,Generalists,Reed Bunting,Emberiza schoeniclus,long-term,1970,2024,-38.73,-0.90,weak decline,significant decrease
+UK,Farmland,Generalists,Reed Bunting,Emberiza schoeniclus,short-term,2019,2024,-13.60,-2.88,strong decline,significant decrease
+UK,Farmland,Generalists,Rook,Corvus frugilegus,long-term,1975,2024,-1.90,-0.04,little change,not significant
+UK,Farmland,Generalists,Rook,Corvus frugilegus,short-term,2019,2024,-5.39,-1.10,little change,not significant
+UK,Farmland,Generalists,Woodpigeon,Columba palumbus,long-term,1970,2024,118.28,1.46,strong increase,significant increase
+UK,Farmland,Generalists,Woodpigeon,Columba palumbus,short-term,2019,2024,-0.45,-0.09,little change,not significant
+UK,Farmland,Generalists,Yellow Wagtail,Motacilla flava,long-term,1970,2024,-74.83,-2.52,strong decline,significant decrease
+UK,Farmland,Generalists,Yellow Wagtail,Motacilla flava,short-term,2019,2024,-25.16,-5.63,strong decline,significant decrease
+UK,Farmland,Specialists,Corn Bunting,Emberiza calandra,long-term,1970,2024,-85.31,-3.49,strong decline,significant decrease
+UK,Farmland,Specialists,Corn Bunting,Emberiza calandra,short-term,2019,2024,24.75,4.52,strong increase,significant increase
+UK,Farmland,Specialists,Goldfinch,Carduelis carduelis,long-term,1970,2024,191.40,2.00,strong increase,significant increase
+UK,Farmland,Specialists,Goldfinch,Carduelis carduelis,short-term,2019,2024,-3.75,-0.76,little change,significant decrease
+UK,Farmland,Specialists,Grey Partridge,Perdix perdix,long-term,1970,2024,-93.17,-4.85,strong decline,significant decrease
+UK,Farmland,Specialists,Grey Partridge,Perdix perdix,short-term,2019,2024,-8.54,-1.77,weak decline,not significant
+UK,Farmland,Specialists,Lapwing,Vanellus vanellus,long-term,1970,2024,-71.91,-2.32,strong decline,significant decrease
+UK,Farmland,Specialists,Lapwing,Vanellus vanellus,short-term,2019,2024,-16.42,-3.52,strong decline,significant decrease
+UK,Farmland,Specialists,Linnet,Linaria cannabina,long-term,1970,2024,-55.26,-1.48,strong decline,significant decrease
+UK,Farmland,Specialists,Linnet,Linaria cannabina,short-term,2019,2024,3.29,0.65,little change,not significant
+UK,Farmland,Specialists,Skylark,Alauda arvensis,long-term,1970,2024,-51.83,-1.34,strong decline,significant decrease
+UK,Farmland,Specialists,Skylark,Alauda arvensis,short-term,2019,2024,8.49,1.64,weak increase,significant increase
+UK,Farmland,Specialists,Starling,Sturnus vulgaris,long-term,1970,2024,-85.03,-3.46,strong decline,significant decrease
+UK,Farmland,Specialists,Starling,Sturnus vulgaris,short-term,2019,2024,-18.81,-4.08,strong decline,significant decrease
+UK,Farmland,Specialists,Stock Dove,Columba oenas,long-term,1970,2024,175.01,1.89,strong increase,significant increase
+UK,Farmland,Specialists,Stock Dove,Columba oenas,short-term,2019,2024,18.97,3.54,strong increase,significant increase
+UK,Farmland,Specialists,Tree Sparrow,Passer montanus,long-term,1970,2024,-94.58,-5.26,strong decline,significant decrease
+UK,Farmland,Specialists,Tree Sparrow,Passer montanus,short-term,2019,2024,-44.74,-11.19,strong decline,significant decrease
+UK,Farmland,Specialists,Turtle Dove,Streptopelia turtur,long-term,1970,2024,-99.26,-8.69,strong decline,significant decrease
+UK,Farmland,Specialists,Turtle Dove,Streptopelia turtur,short-term,2019,2024,-52.62,-13.88,strong decline,significant decrease
+UK,Farmland,Specialists,Whitethroat,Curruca communis,long-term,1970,2024,-16.17,-0.33,little change,not significant
+UK,Farmland,Specialists,Whitethroat,Curruca communis,short-term,2019,2024,-4.40,-0.90,little change,significant decrease
+UK,Farmland,Specialists,Yellowhammer,Emberiza citrinella,long-term,1970,2024,-67.23,-2.04,strong decline,significant decrease
+UK,Farmland,Specialists,Yellowhammer,Emberiza citrinella,short-term,2019,2024,-17.22,-3.71,strong decline,significant decrease
+UK,Upland,All,Black Grouse,Lyrurus tetrix,long-term,1995,2024,-23.27,-0.91,little change,
+UK,Upland,All,Black Grouse,Lyrurus tetrix,short-term,2019,2024,,,,
+UK,Upland,All,Buzzard,Buteo buteo,long-term,1994,2024,-2.53,-0.09,little change,not significant
+UK,Upland,All,Buzzard,Buteo buteo,short-term,2019,2024,-13.69,-2.90,strong decline,significant decrease
+UK,Upland,All,Carrion Crow,Corvus corone,long-term,1994,2024,-20.15,-0.75,little change,not significant
+UK,Upland,All,Carrion Crow,Corvus corone,short-term,2019,2024,-14.57,-3.10,strong decline,significant decrease
+UK,Upland,All,Common Sandpiper,Actitis hypoleucos,long-term,1994,2024,-31.19,-1.24,weak decline,significant decrease
+UK,Upland,All,Common Sandpiper,Actitis hypoleucos,short-term,2019,2024,2.34,0.46,little change,not significant
+UK,Upland,All,Cuckoo,Cuculus canorus,long-term,1994,2024,45.66,1.26,weak increase,significant increase
+UK,Upland,All,Cuckoo,Cuculus canorus,short-term,2019,2024,1.61,0.32,little change,not significant
+UK,Upland,All,Curlew,Numenius arquata,long-term,1994,2024,-34.31,-1.39,weak decline,significant decrease
+UK,Upland,All,Curlew,Numenius arquata,short-term,2019,2024,1.33,0.26,little change,not significant
+UK,Upland,All,Dipper,Cinclus cinclus,long-term,1994,2024,-24.44,-0.93,little change,not significant
+UK,Upland,All,Dipper,Cinclus cinclus,short-term,2019,2024,-17.55,-3.79,strong decline,not significant
+UK,Upland,All,Dotterel,Eudromias morinellus,long-term,1994,2024,-85.09,-6.15,strong decline,
+UK,Upland,All,Dotterel,Eudromias morinellus,short-term,2019,2024,,,,
+UK,Upland,All,Golden Eagle,Aquila chrysaetos,long-term,1994,2024,17.56,0.54,little change,
+UK,Upland,All,Golden Eagle,Aquila chrysaetos,short-term,2019,2024,,,,
+UK,Upland,All,Golden Plover,Pluvialis apricaria,long-term,1994,2024,-22.97,-0.87,little change,not significant
+UK,Upland,All,Golden Plover,Pluvialis apricaria,short-term,2019,2024,-15.39,-3.29,strong decline,not significant
+UK,Upland,All,Goosander,Mergus merganser,long-term,1994,2024,58.40,1.55,weak increase,not significant
+UK,Upland,All,Goosander,Mergus merganser,short-term,2019,2024,12.73,2.43,weak increase,not significant
+UK,Upland,All,Grey Wagtail,Motacilla cinerea,long-term,1994,2024,-22.13,-0.83,little change,significant decrease
+UK,Upland,All,Grey Wagtail,Motacilla cinerea,short-term,2019,2024,-17.83,-3.85,strong decline,significant decrease
+UK,Upland,All,Hen Harrier,Circus cyaneus,long-term,1998,2024,11.42,0.42,little change,
+UK,Upland,All,Hen Harrier,Circus cyaneus,short-term,2019,2024,,,,
+UK,Upland,All,Hooded Crow,Corvus cornix,long-term,1994,2024,-31.98,-1.28,weak decline,not significant
+UK,Upland,All,Hooded Crow,Corvus cornix,short-term,2019,2024,28.07,5.07,strong increase,significant increase
+UK,Upland,All,Lapwing,Vanellus vanellus,long-term,1994,2024,-45.19,-1.98,weak decline,significant decrease
+UK,Upland,All,Lapwing,Vanellus vanellus,short-term,2019,2024,-7.36,-1.52,weak decline,not significant
+UK,Upland,All,Meadow Pipit,Anthus pratensis,long-term,1994,2024,-14.87,-0.54,little change,significant decrease
+UK,Upland,All,Meadow Pipit,Anthus pratensis,short-term,2019,2024,-4.53,-0.92,little change,not significant
+UK,Upland,All,Merlin,Falco columbarius,long-term,1994,2024,-10.95,-0.39,little change,
+UK,Upland,All,Merlin,Falco columbarius,short-term,2019,2024,,,,
+UK,Upland,All,Oystercatcher,Haematopus ostralegus,long-term,1994,2024,-6.22,-0.21,little change,not significant
+UK,Upland,All,Oystercatcher,Haematopus ostralegus,short-term,2019,2024,7.19,1.40,weak increase,not significant
+UK,Upland,All,Peregrine,Falco peregrinus,long-term,1994,2024,-85.28,-6.19,strong decline,significant decrease
+UK,Upland,All,Peregrine,Falco peregrinus,short-term,2019,2024,-29.39,-6.72,strong decline,not significant
+UK,Upland,All,Pied/White Wagtail,Motacilla alba,long-term,1994,2024,-34.08,-1.38,weak decline,significant decrease
+UK,Upland,All,Pied/White Wagtail,Motacilla alba,short-term,2019,2024,-7.19,-1.48,weak decline,not significant
+UK,Upland,All,Raven,Corvus corax,long-term,1994,2024,8.24,0.26,little change,not significant
+UK,Upland,All,Raven,Corvus corax,short-term,2019,2024,-2.67,-0.54,little change,not significant
+UK,Upland,All,Red Grouse,Lagopus scotica,long-term,1994,2024,-26.88,-1.04,weak decline,significant decrease
+UK,Upland,All,Red Grouse,Lagopus scotica,short-term,2019,2024,-35.12,-8.29,strong decline,significant decrease
+UK,Upland,All,Red Kite,Milvus milvus,long-term,1994,2024,611.82,6.76,strong increase,significant increase
+UK,Upland,All,Red Kite,Milvus milvus,short-term,2019,2024,42.84,7.39,strong increase,significant increase
+UK,Upland,All,Redshank,Tringa totanus,long-term,1994,2024,-50.42,-2.31,strong decline,significant decrease
+UK,Upland,All,Redshank,Tringa totanus,short-term,2019,2024,29.04,5.23,strong increase,not significant
+UK,Upland,All,Ring Ouzel,Turdus torquatus,long-term,1994,2024,-44.78,-1.96,weak decline,not significant
+UK,Upland,All,Ring Ouzel,Turdus torquatus,short-term,2019,2024,-22.53,-4.98,strong decline,not significant
+UK,Upland,All,Skylark,Alauda arvensis,long-term,1994,2024,8.05,0.26,little change,not significant
+UK,Upland,All,Skylark,Alauda arvensis,short-term,2019,2024,11.36,2.18,weak increase,significant increase
+UK,Upland,All,Snipe,Gallinago gallinago,long-term,1994,2024,36.34,1.04,weak increase,significant increase
+UK,Upland,All,Snipe,Gallinago gallinago,short-term,2019,2024,1.24,0.25,little change,not significant
+UK,Upland,All,Stonechat,Saxicola rubicola,long-term,1994,2024,344.05,5.09,strong increase,significant increase
+UK,Upland,All,Stonechat,Saxicola rubicola,short-term,2019,2024,47.64,8.10,strong increase,significant increase
+UK,Upland,All,Twite,Linaria flavirostris,long-term,1999,2024,-18.65,-0.82,little change,
+UK,Upland,All,Twite,Linaria flavirostris,short-term,2019,2024,,,,
+UK,Upland,All,Wheatear,Oenanthe oenanthe,long-term,1994,2024,-38.11,-1.59,weak decline,significant decrease
+UK,Upland,All,Wheatear,Oenanthe oenanthe,short-term,2019,2024,-2.46,-0.50,little change,not significant
+UK,Upland,All,Whinchat,Saxicola rubetra,long-term,1994,2024,-63.61,-3.31,strong decline,significant decrease
+UK,Upland,All,Whinchat,Saxicola rubetra,short-term,2019,2024,-18.26,-3.95,strong decline,not significant
+UK,Upland,All,Wren,Troglodytes troglodytes,long-term,1994,2024,71.62,1.82,weak increase,significant increase
+UK,Upland,All,Wren,Troglodytes troglodytes,short-term,2019,2024,25.62,4.67,strong increase,significant increase
+UK,Upland,Generalists,Buzzard,Buteo buteo,long-term,1994,2024,-2.53,-0.09,little change,not significant
+UK,Upland,Generalists,Buzzard,Buteo buteo,short-term,2019,2024,-13.69,-2.90,strong decline,significant decrease
+UK,Upland,Generalists,Carrion Crow,Corvus corone,long-term,1994,2024,-20.15,-0.75,little change,not significant
+UK,Upland,Generalists,Carrion Crow,Corvus corone,short-term,2019,2024,-14.57,-3.10,strong decline,significant decrease
+UK,Upland,Generalists,Cuckoo,Cuculus canorus,long-term,1994,2024,45.66,1.26,weak increase,significant increase
+UK,Upland,Generalists,Cuckoo,Cuculus canorus,short-term,2019,2024,1.61,0.32,little change,not significant
+UK,Upland,Generalists,Hooded Crow,Corvus cornix,long-term,1994,2024,-31.98,-1.28,weak decline,not significant
+UK,Upland,Generalists,Hooded Crow,Corvus cornix,short-term,2019,2024,28.07,5.07,strong increase,significant increase
+UK,Upland,Generalists,Lapwing,Vanellus vanellus,long-term,1994,2024,-45.19,-1.98,weak decline,significant decrease
+UK,Upland,Generalists,Lapwing,Vanellus vanellus,short-term,2019,2024,-7.36,-1.52,weak decline,not significant
+UK,Upland,Generalists,Oystercatcher,Haematopus ostralegus,long-term,1994,2024,-6.22,-0.21,little change,not significant
+UK,Upland,Generalists,Oystercatcher,Haematopus ostralegus,short-term,2019,2024,7.19,1.40,weak increase,not significant
+UK,Upland,Generalists,Peregrine,Falco peregrinus,long-term,1994,2024,-85.28,-6.19,strong decline,significant decrease
+UK,Upland,Generalists,Peregrine,Falco peregrinus,short-term,2019,2024,-29.39,-6.72,strong decline,not significant
+UK,Upland,Generalists,Pied/White Wagtail,Motacilla alba,long-term,1994,2024,-34.08,-1.38,weak decline,significant decrease
+UK,Upland,Generalists,Pied/White Wagtail,Motacilla alba,short-term,2019,2024,-7.19,-1.48,weak decline,not significant
+UK,Upland,Generalists,Red Kite,Milvus milvus,long-term,1994,2024,611.82,6.76,strong increase,significant increase
+UK,Upland,Generalists,Red Kite,Milvus milvus,short-term,2019,2024,42.84,7.39,strong increase,significant increase
+UK,Upland,Generalists,Redshank,Tringa totanus,long-term,1994,2024,-50.42,-2.31,strong decline,significant decrease
+UK,Upland,Generalists,Redshank,Tringa totanus,short-term,2019,2024,29.04,5.23,strong increase,not significant
+UK,Upland,Generalists,Skylark,Alauda arvensis,long-term,1994,2024,8.05,0.26,little change,not significant
+UK,Upland,Generalists,Skylark,Alauda arvensis,short-term,2019,2024,11.36,2.18,weak increase,significant increase
+UK,Upland,Generalists,Stonechat,Saxicola rubicola,long-term,1994,2024,344.05,5.09,strong increase,significant increase
+UK,Upland,Generalists,Stonechat,Saxicola rubicola,short-term,2019,2024,47.64,8.10,strong increase,significant increase
+UK,Upland,Generalists,Wren,Troglodytes troglodytes,long-term,1994,2024,71.62,1.82,weak increase,significant increase
+UK,Upland,Generalists,Wren,Troglodytes troglodytes,short-term,2019,2024,25.62,4.67,strong increase,significant increase
+UK,Upland,Specialists,Black Grouse,Lyrurus tetrix,long-term,1995,2024,-23.27,-0.91,little change,
+UK,Upland,Specialists,Black Grouse,Lyrurus tetrix,short-term,2019,2024,,,,
+UK,Upland,Specialists,Curlew,Numenius arquata,long-term,1994,2024,-34.31,-1.39,weak decline,significant decrease
+UK,Upland,Specialists,Curlew,Numenius arquata,short-term,2019,2024,1.33,0.26,little change,not significant
+UK,Upland,Specialists,Dotterel,Eudromias morinellus,long-term,1994,2024,-85.09,-6.15,strong decline,
+UK,Upland,Specialists,Dotterel,Eudromias morinellus,short-term,2019,2024,,,,
+UK,Upland,Specialists,Golden Eagle,Aquila chrysaetos,long-term,1994,2024,17.56,0.54,little change,
+UK,Upland,Specialists,Golden Eagle,Aquila chrysaetos,short-term,2019,2024,,,,
+UK,Upland,Specialists,Golden Plover,Pluvialis apricaria,long-term,1994,2024,-22.97,-0.87,little change,not significant
+UK,Upland,Specialists,Golden Plover,Pluvialis apricaria,short-term,2019,2024,-15.39,-3.29,strong decline,not significant
+UK,Upland,Specialists,Hen Harrier,Circus cyaneus,long-term,1998,2024,11.42,0.42,little change,
+UK,Upland,Specialists,Hen Harrier,Circus cyaneus,short-term,2019,2024,,,,
+UK,Upland,Specialists,Meadow Pipit,Anthus pratensis,long-term,1994,2024,-14.87,-0.54,little change,significant decrease
+UK,Upland,Specialists,Meadow Pipit,Anthus pratensis,short-term,2019,2024,-4.53,-0.92,little change,not significant
+UK,Upland,Specialists,Merlin,Falco columbarius,long-term,1994,2024,-10.95,-0.39,little change,
+UK,Upland,Specialists,Merlin,Falco columbarius,short-term,2019,2024,,,,
+UK,Upland,Specialists,Raven,Corvus corax,long-term,1994,2024,8.24,0.26,little change,not significant
+UK,Upland,Specialists,Raven,Corvus corax,short-term,2019,2024,-2.67,-0.54,little change,not significant
+UK,Upland,Specialists,Red Grouse,Lagopus scotica,long-term,1994,2024,-26.88,-1.04,weak decline,significant decrease
+UK,Upland,Specialists,Red Grouse,Lagopus scotica,short-term,2019,2024,-35.12,-8.29,strong decline,significant decrease
+UK,Upland,Specialists,Ring Ouzel,Turdus torquatus,long-term,1994,2024,-44.78,-1.96,weak decline,not significant
+UK,Upland,Specialists,Ring Ouzel,Turdus torquatus,short-term,2019,2024,-22.53,-4.98,strong decline,not significant
+UK,Upland,Specialists,Snipe,Gallinago gallinago,long-term,1994,2024,36.34,1.04,weak increase,significant increase
+UK,Upland,Specialists,Snipe,Gallinago gallinago,short-term,2019,2024,1.24,0.25,little change,not significant
+UK,Upland,Specialists,Twite,Linaria flavirostris,long-term,1999,2024,-18.65,-0.82,little change,
+UK,Upland,Specialists,Twite,Linaria flavirostris,short-term,2019,2024,,,,
+UK,Upland,Specialists,Wheatear,Oenanthe oenanthe,long-term,1994,2024,-38.11,-1.59,weak decline,significant decrease
+UK,Upland,Specialists,Wheatear,Oenanthe oenanthe,short-term,2019,2024,-2.46,-0.50,little change,not significant
+UK,Upland,Specialists,Whinchat,Saxicola rubetra,long-term,1994,2024,-63.61,-3.31,strong decline,significant decrease
+UK,Upland,Specialists,Whinchat,Saxicola rubetra,short-term,2019,2024,-18.26,-3.95,strong decline,not significant
+UK,Wetland,All,Cetti's Warbler,Cettia cetti,long-term,1988,2024,1275.47,7.55,strong increase,significant increase
+UK,Wetland,All,Cetti's Warbler,Cettia cetti,short-term,2019,2024,50.80,8.56,strong increase,significant increase
+UK,Wetland,All,Common Sandpiper,Actitis hypoleucos,long-term,1975,2024,-31.62,-0.77,weak decline,significant decrease
+UK,Wetland,All,Common Sandpiper,Actitis hypoleucos,short-term,2019,2024,2.34,0.46,little change,not significant
+UK,Wetland,All,Coot,Fulica atra,long-term,1975,2024,3.64,0.07,little change,not significant
+UK,Wetland,All,Coot,Fulica atra,short-term,2019,2024,-17.52,-3.78,strong decline,significant decrease
+UK,Wetland,All,Curlew,Numenius arquata,long-term,1979,2024,-32.27,-0.86,weak decline,not significant
+UK,Wetland,All,Curlew,Numenius arquata,short-term,2019,2024,-11.25,-2.36,weak decline,significant decrease
+UK,Wetland,All,Dipper,Cinclus cinclus,long-term,1975,2024,-29.43,-0.71,weak decline,not significant
+UK,Wetland,All,Dipper,Cinclus cinclus,short-term,2019,2024,-17.55,-3.79,strong decline,not significant
+UK,Wetland,All,Goosander,Mergus merganser,long-term,1980,2024,239.37,2.82,strong increase,significant increase
+UK,Wetland,All,Goosander,Mergus merganser,short-term,2019,2024,12.73,2.43,weak increase,not significant
+UK,Wetland,All,Great Crested Grebe,Podiceps cristatus,long-term,1994,2024,-35.64,-1.46,weak decline,significant decrease
+UK,Wetland,All,Great Crested Grebe,Podiceps cristatus,short-term,2019,2024,-16.18,-3.47,strong decline,significant decrease
+UK,Wetland,All,Grey Heron,Ardea cinerea,long-term,1975,2024,-19.84,-0.45,little change,significant decrease
+UK,Wetland,All,Grey Heron,Ardea cinerea,short-term,2019,2024,1.27,0.25,little change,significant increase
+UK,Wetland,All,Grey Wagtail,Motacilla cinerea,long-term,1975,2024,-42.14,-1.11,weak decline,significant decrease
+UK,Wetland,All,Grey Wagtail,Motacilla cinerea,short-term,2019,2024,-17.83,-3.85,strong decline,significant decrease
+UK,Wetland,All,Kingfisher,Alcedo atthis,long-term,1975,2024,12.88,0.25,little change,not significant
+UK,Wetland,All,Kingfisher,Alcedo atthis,short-term,2019,2024,-1.65,-0.33,little change,not significant
+UK,Wetland,All,Lapwing,Vanellus vanellus,long-term,1979,2024,-65.73,-2.35,strong decline,not significant
+UK,Wetland,All,Lapwing,Vanellus vanellus,short-term,2019,2024,-12.26,-2.58,weak decline,not significant
+UK,Wetland,All,Little Egret,Egretta garzetta,long-term,2006,2024,245.20,7.13,strong increase,significant increase
+UK,Wetland,All,Little Egret,Egretta garzetta,short-term,2019,2024,22.05,4.07,strong increase,significant increase
+UK,Wetland,All,Little Grebe,Tachybaptus ruficollis,long-term,1975,2024,-23.37,-0.54,little change,not significant
+UK,Wetland,All,Little Grebe,Tachybaptus ruficollis,short-term,2019,2024,-3.87,-0.79,little change,not significant
+UK,Wetland,All,Mallard,Anas platyrhynchos,long-term,1975,2024,116.99,1.59,strong increase,significant increase
+UK,Wetland,All,Mallard,Anas platyrhynchos,short-term,2019,2024,-5.88,-1.20,weak decline,significant decrease
+UK,Wetland,All,Moorhen,Gallinula chloropus,long-term,1975,2024,-44.54,-1.20,weak decline,significant decrease
+UK,Wetland,All,Moorhen,Gallinula chloropus,short-term,2019,2024,-11.37,-2.38,weak decline,significant decrease
+UK,Wetland,All,Mute Swan,Cygnus olor,long-term,1975,2024,42.97,0.73,weak increase,not significant
+UK,Wetland,All,Mute Swan,Cygnus olor,short-term,2019,2024,-10.54,-2.20,weak decline,not significant
+UK,Wetland,All,Oystercatcher,Haematopus ostralegus,long-term,1975,2024,5.89,0.12,little change,not significant
+UK,Wetland,All,Oystercatcher,Haematopus ostralegus,short-term,2019,2024,-1.44,-0.29,little change,not significant
+UK,Wetland,All,Redshank,Tringa totanus,long-term,1975,2024,-67.97,-2.30,strong decline,significant decrease
+UK,Wetland,All,Redshank,Tringa totanus,short-term,2019,2024,11.58,2.22,weak increase,not significant
+UK,Wetland,All,Reed Bunting,Emberiza schoeniclus,long-term,1975,2024,-69.28,-2.38,strong decline,significant decrease
+UK,Wetland,All,Reed Bunting,Emberiza schoeniclus,short-term,2019,2024,-9.33,-1.94,weak decline,not significant
+UK,Wetland,All,Reed Warbler,Acrocephalus scirpaceus,long-term,1980,2024,170.79,2.29,strong increase,significant increase
+UK,Wetland,All,Reed Warbler,Acrocephalus scirpaceus,short-term,2019,2024,9.90,1.91,weak increase,not significant
+UK,Wetland,All,Sand Martin,Riparia riparia,long-term,1977,2024,99.07,1.48,weak increase,not significant
+UK,Wetland,All,Sand Martin,Riparia riparia,short-term,2019,2024,29.02,5.23,strong increase,significant increase
+UK,Wetland,All,Sedge Warbler,Acrocephalus schoenobaenus,long-term,1975,2024,-42.02,-1.11,weak decline,not significant
+UK,Wetland,All,Sedge Warbler,Acrocephalus schoenobaenus,short-term,2019,2024,17.14,3.21,strong increase,significant increase
+UK,Wetland,All,Snipe,Gallinago gallinago,long-term,1975,2024,-61.84,-1.95,strong decline,significant decrease
+UK,Wetland,All,Snipe,Gallinago gallinago,short-term,2019,2024,-14.00,-2.97,strong decline,significant decrease
+UK,Wetland,All,Teal,Anas crecca,long-term,1994,2024,72.15,1.83,weak increase,significant increase
+UK,Wetland,All,Teal,Anas crecca,short-term,2019,2024,-11.31,-2.37,weak decline,not significant
+UK,Wetland,All,Tufted Duck,Aythya fuligula,long-term,1975,2024,64.43,1.02,weak increase,not significant
+UK,Wetland,All,Tufted Duck,Aythya fuligula,short-term,2019,2024,-9.65,-2.01,weak decline,not significant
+UK,Wetland,All,Yellow Wagtail,Motacilla flava,long-term,1975,2024,-95.36,-6.08,strong decline,significant decrease
+UK,Wetland,All,Yellow Wagtail,Motacilla flava,short-term,2019,2024,-7.34,-1.51,weak decline,not significant
+UK,Wetland,Wetmeadow,Curlew,Numenius arquata,long-term,1979,2024,-32.27,-0.86,weak decline,not significant
+UK,Wetland,Wetmeadow,Curlew,Numenius arquata,short-term,2019,2024,-11.25,-2.36,weak decline,significant decrease
+UK,Wetland,Wetmeadow,Lapwing,Vanellus vanellus,long-term,1979,2024,-65.73,-2.35,strong decline,not significant
+UK,Wetland,Wetmeadow,Lapwing,Vanellus vanellus,short-term,2019,2024,-12.26,-2.58,weak decline,not significant
+UK,Wetland,Wetmeadow,Little Egret,Egretta garzetta,long-term,2006,2024,245.20,7.13,strong increase,significant increase
+UK,Wetland,Wetmeadow,Little Egret,Egretta garzetta,short-term,2019,2024,22.05,4.07,strong increase,significant increase
+UK,Wetland,Wetmeadow,Mute Swan,Cygnus olor,long-term,1975,2024,42.97,0.73,weak increase,not significant
+UK,Wetland,Wetmeadow,Mute Swan,Cygnus olor,short-term,2019,2024,-10.54,-2.20,weak decline,not significant
+UK,Wetland,Wetmeadow,Redshank,Tringa totanus,long-term,1975,2024,-67.97,-2.30,strong decline,significant decrease
+UK,Wetland,Wetmeadow,Redshank,Tringa totanus,short-term,2019,2024,11.58,2.22,weak increase,not significant
+UK,Wetland,Wetmeadow,Snipe,Gallinago gallinago,long-term,1975,2024,-61.84,-1.95,strong decline,significant decrease
+UK,Wetland,Wetmeadow,Snipe,Gallinago gallinago,short-term,2019,2024,-14.00,-2.97,strong decline,significant decrease
+UK,Wetland,Wetmeadow,Teal,Anas crecca,long-term,1994,2024,72.15,1.83,weak increase,significant increase
+UK,Wetland,Wetmeadow,Teal,Anas crecca,short-term,2019,2024,-11.31,-2.37,weak decline,not significant
+UK,Wetland,Wetmeadow,Yellow Wagtail,Motacilla flava,long-term,1975,2024,-95.36,-6.08,strong decline,significant decrease
+UK,Wetland,Wetmeadow,Yellow Wagtail,Motacilla flava,short-term,2019,2024,-7.34,-1.51,weak decline,not significant
+UK,Wintering waterbirds,All,Avocet,Recurvirostra avosetta,long-term,1989,2023,1200.00,7.84,strong increase,
+UK,Wintering waterbirds,All,Avocet,Recurvirostra avosetta,short-term,2018,2023,10.64,2.04,weak increase,
+UK,Wintering waterbirds,All,Bar-tailed Godwit,Limosa lapponica,long-term,1975,2023,0.93,0.02,little change,
+UK,Wintering waterbirds,All,Bar-tailed Godwit,Limosa lapponica,short-term,2018,2023,0.00,0.00,little change,
+UK,Wintering waterbirds,All,Barnacle Goose (Greenland),Branta leucopsis (Greenland),long-term,1989,2023,70.00,1.57,weak increase,
+UK,Wintering waterbirds,All,Barnacle Goose (Greenland),Branta leucopsis (Greenland),short-term,2018,2023,-14.29,-3.04,strong decline,
+UK,Wintering waterbirds,All,Barnacle Goose (Svalbard),Branta leucopsis (Svalbard),long-term,1975,2023,571.43,4.05,strong increase,
+UK,Wintering waterbirds,All,Barnacle Goose (Svalbard),Branta leucopsis (Svalbard),short-term,2018,2023,-6.00,-1.23,weak decline,
+UK,Wintering waterbirds,All,Bewick's Swan,Cygnus columbianus,long-term,1975,2023,-92.46,-5.24,strong decline,
+UK,Wintering waterbirds,All,Bewick's Swan,Cygnus columbianus,short-term,2018,2023,-71.39,-22.14,strong decline,
+UK,Wintering waterbirds,All,Black-tailed Godwit,Limosa limosa,long-term,1975,2023,1062.50,5.24,strong increase,
+UK,Wintering waterbirds,All,Black-tailed Godwit,Limosa limosa,short-term,2018,2023,16.25,3.06,strong increase,
+UK,Wintering waterbirds,All,Brent Goose (Dark-bellied - bernicla),Branta bernicla bernicla,long-term,1975,2023,127.91,1.73,strong increase,
+UK,Wintering waterbirds,All,Brent Goose (Dark-bellied - bernicla),Branta bernicla bernicla,short-term,2018,2023,-4.85,-0.99,little change,
+UK,Wintering waterbirds,All,Brent Goose (Light-bellied of Nearctic origin),Branta bernicla hrota (Nearctic),long-term,1988,2023,68.52,1.50,weak increase,
+UK,Wintering waterbirds,All,Brent Goose (Light-bellied of Nearctic origin),Branta bernicla hrota (Nearctic),short-term,2018,2023,-14.15,-3.01,strong decline,
+UK,Wintering waterbirds,All,Brent Goose (Svalbard Light-bellied),Branta bernicla hrota (Svalbard),long-term,1975,2023,1600.00,6.08,strong increase,
+UK,Wintering waterbirds,All,Brent Goose (Svalbard Light-bellied),Branta bernicla hrota (Svalbard),short-term,2018,2023,21.43,3.96,strong increase,
+UK,Wintering waterbirds,All,Coot,Fulica atra,long-term,1985,2023,-10.81,-0.30,little change,
+UK,Wintering waterbirds,All,Coot,Fulica atra,short-term,2018,2023,-6.60,-1.36,weak decline,
+UK,Wintering waterbirds,All,Cormorant,Phalacrocorax carbo,long-term,1988,2023,114.89,2.21,strong increase,
+UK,Wintering waterbirds,All,Cormorant,Phalacrocorax carbo,short-term,2018,2023,1.00,0.20,little change,
+UK,Wintering waterbirds,All,Curlew,Numenius arquata,long-term,1975,2023,-8.11,-0.18,little change,
+UK,Wintering waterbirds,All,Curlew,Numenius arquata,short-term,2018,2023,-12.82,-2.71,weak decline,
+UK,Wintering waterbirds,All,Dunlin,Calidris alpina,long-term,1975,2023,-34.55,-0.88,weak decline,
+UK,Wintering waterbirds,All,Dunlin,Calidris alpina,short-term,2018,2023,17.92,3.35,strong increase,
+UK,Wintering waterbirds,All,Eider (except Shetland),Somateria mollissima (GB except Shetland),long-term,1989,2023,-37.80,-1.39,weak decline,
+UK,Wintering waterbirds,All,Eider (except Shetland),Somateria mollissima (GB except Shetland),short-term,2018,2023,-8.93,-1.85,weak decline,
+UK,Wintering waterbirds,All,Gadwall,Mareca strepera,long-term,1975,2023,1385.71,5.78,strong increase,
+UK,Wintering waterbirds,All,Gadwall,Mareca strepera,short-term,2018,2023,4.00,0.79,little change,
+UK,Wintering waterbirds,All,Golden Plover,Pluvialis apricaria,long-term,1975,2023,166.67,2.06,strong increase,
+UK,Wintering waterbirds,All,Golden Plover,Pluvialis apricaria,short-term,2018,2023,-14.29,-3.04,strong decline,
+UK,Wintering waterbirds,All,Goldeneye,Bucephala clangula,long-term,1975,2023,-2.68,-0.06,little change,
+UK,Wintering waterbirds,All,Goldeneye,Bucephala clangula,short-term,2018,2023,-9.92,-2.07,weak decline,
+UK,Wintering waterbirds,All,Goosander,Mergus merganser,long-term,1975,2023,54.17,0.91,weak increase,
+UK,Wintering waterbirds,All,Goosander,Mergus merganser,short-term,2018,2023,-9.76,-2.03,weak decline,
+UK,Wintering waterbirds,All,Great Crested Grebe,Podiceps cristatus,long-term,1985,2023,15.38,0.38,little change,
+UK,Wintering waterbirds,All,Great Crested Grebe,Podiceps cristatus,short-term,2018,2023,-13.93,-2.96,strong decline,
+UK,Wintering waterbirds,All,Grey Plover,Pluvialis squatarola,long-term,1975,2023,165.12,2.05,strong increase,
+UK,Wintering waterbirds,All,Grey Plover,Pluvialis squatarola,short-term,2018,2023,4.59,0.90,little change,
+UK,Wintering waterbirds,All,Greylag Goose (British/Irish),Anser anser (British/Irish),long-term,1975,2023,3500.00,7.75,strong increase,
+UK,Wintering waterbirds,All,Greylag Goose (British/Irish),Anser anser (British/Irish),short-term,2018,2023,9.09,1.76,weak increase,
+UK,Wintering waterbirds,All,Greylag Goose (Icelandic),Anser anser (Icelandic),long-term,1975,2023,-16.55,-0.38,little change,
+UK,Wintering waterbirds,All,Greylag Goose (Icelandic),Anser anser (Icelandic),short-term,2018,2023,-18.88,-4.10,strong decline,
+UK,Wintering waterbirds,All,Knot,Calidris canutus,long-term,1975,2023,40.58,0.71,weak increase,
+UK,Wintering waterbirds,All,Knot,Calidris canutus,short-term,2018,2023,4.30,0.85,little change,
+UK,Wintering waterbirds,All,Lapwing,Vanellus vanellus,long-term,1975,2023,80.39,1.24,weak increase,
+UK,Wintering waterbirds,All,Lapwing,Vanellus vanellus,short-term,2018,2023,-6.12,-1.26,weak decline,
+UK,Wintering waterbirds,All,Little Grebe,Tachybaptus ruficollis,long-term,1989,2023,122.73,2.38,strong increase,
+UK,Wintering waterbirds,All,Little Grebe,Tachybaptus ruficollis,short-term,2018,2023,-2.97,-0.60,little change,
+UK,Wintering waterbirds,All,Mallard,Anas platyrhynchos,long-term,1975,2023,-30.50,-0.76,weak decline,
+UK,Wintering waterbirds,All,Mallard,Anas platyrhynchos,short-term,2018,2023,-4.85,-0.99,little change,
+UK,Wintering waterbirds,All,Mute Swan,Cygnus olor,long-term,1975,2023,168.42,2.08,strong increase,
+UK,Wintering waterbirds,All,Mute Swan,Cygnus olor,short-term,2018,2023,-8.93,-1.85,weak decline,
+UK,Wintering waterbirds,All,Oystercatcher,Haematopus ostralegus,long-term,1975,2023,9.47,0.19,little change,
+UK,Wintering waterbirds,All,Oystercatcher,Haematopus ostralegus,short-term,2018,2023,2.97,0.59,little change,
+UK,Wintering waterbirds,All,Pink-footed Goose,Anser brachyrhynchus,long-term,1975,2023,488.24,3.76,strong increase,
+UK,Wintering waterbirds,All,Pink-footed Goose,Anser brachyrhynchus,short-term,2018,2023,-7.41,-1.53,weak decline,
+UK,Wintering waterbirds,All,Pintail,Anas acuta,long-term,1975,2023,-3.70,-0.08,little change,
+UK,Wintering waterbirds,All,Pintail,Anas acuta,short-term,2018,2023,26.83,4.87,strong increase,
+UK,Wintering waterbirds,All,Pochard,Aythya ferina,long-term,1975,2023,-63.85,-2.10,strong decline,
+UK,Wintering waterbirds,All,Pochard,Aythya ferina,short-term,2018,2023,-18.26,-3.95,strong decline,
+UK,Wintering waterbirds,All,Purple Sandpiper,Calidris maritima,long-term,1975,2023,74.51,1.17,weak increase,
+UK,Wintering waterbirds,All,Purple Sandpiper,Calidris maritima,short-term,2018,2023,21.92,4.04,strong increase,
+UK,Wintering waterbirds,All,Red-breasted Merganser,Mergus serrator,long-term,1975,2023,-5.94,-0.13,little change,
+UK,Wintering waterbirds,All,Red-breasted Merganser,Mergus serrator,short-term,2018,2023,-3.06,-0.62,little change,
+UK,Wintering waterbirds,All,Redshank,Tringa totanus,long-term,1975,2023,0.95,0.02,little change,
+UK,Wintering waterbirds,All,Redshank,Tringa totanus,short-term,2018,2023,-2.75,-0.56,little change,
+UK,Wintering waterbirds,All,Ringed Plover,Charadrius hiaticula,long-term,1975,2023,-28.77,-0.70,weak decline,
+UK,Wintering waterbirds,All,Ringed Plover,Charadrius hiaticula,short-term,2018,2023,2.97,0.59,little change,
+UK,Wintering waterbirds,All,Sanderling,Calidris alba,long-term,1975,2023,118.75,1.64,strong increase,
+UK,Wintering waterbirds,All,Sanderling,Calidris alba,short-term,2018,2023,17.98,3.36,strong increase,
+UK,Wintering waterbirds,All,Scaup,Aythya marila,long-term,1975,2023,-76.28,-2.95,strong decline,
+UK,Wintering waterbirds,All,Scaup,Aythya marila,short-term,2018,2023,-37.81,-9.06,strong decline,
+UK,Wintering waterbirds,All,Shelduck,Tadorna tadorna,long-term,1975,2023,28.00,0.52,little change,
+UK,Wintering waterbirds,All,Shelduck,Tadorna tadorna,short-term,2018,2023,-1.03,-0.21,little change,
+UK,Wintering waterbirds,All,Shoveler,Spatula clypeata,long-term,1975,2023,167.65,2.07,strong increase,
+UK,Wintering waterbirds,All,Shoveler,Spatula clypeata,short-term,2018,2023,22.97,4.22,strong increase,
+UK,Wintering waterbirds,All,Teal,Anas crecca,long-term,1975,2023,157.50,1.99,strong increase,
+UK,Wintering waterbirds,All,Teal,Anas crecca,short-term,2018,2023,7.29,1.42,weak increase,
+UK,Wintering waterbirds,All,Tufted Duck,Aythya fuligula,long-term,1975,2023,33.33,0.60,weak increase,
+UK,Wintering waterbirds,All,Tufted Duck,Aythya fuligula,short-term,2018,2023,-13.33,-2.82,weak decline,
+UK,Wintering waterbirds,All,Turnstone,Arenaria interpres,long-term,1975,2023,40.26,0.71,weak increase,
+UK,Wintering waterbirds,All,Turnstone,Arenaria interpres,short-term,2018,2023,10.20,1.96,weak increase,
+UK,Wintering waterbirds,All,White-fronted Goose (European - albifrons),Anser albifrons albifrons,long-term,1975,2023,-68.40,-2.37,strong decline,
+UK,Wintering waterbirds,All,White-fronted Goose (European - albifrons),Anser albifrons albifrons,short-term,2018,2023,-9.65,-2.01,weak decline,
+UK,Wintering waterbirds,All,White-fronted Goose (Greenland - flavirostris),Anser albifrons flavirostris,long-term,1983,2023,9.71,0.23,little change,
+UK,Wintering waterbirds,All,White-fronted Goose (Greenland - flavirostris),Anser albifrons flavirostris,short-term,2018,2023,-19.86,-4.33,strong decline,
+UK,Wintering waterbirds,All,Whooper Swan,Cygnus cygnus,long-term,1975,2023,955.56,5.03,strong increase,
+UK,Wintering waterbirds,All,Whooper Swan,Cygnus cygnus,short-term,2018,2023,7.95,1.54,weak increase,
+UK,Wintering waterbirds,All,Wigeon,Mareca penelope,long-term,1975,2023,92.16,1.37,weak increase,
+UK,Wintering waterbirds,All,Wigeon,Mareca penelope,short-term,2018,2023,-3.92,-0.80,little change,
+UK,Wintering waterbirds,Waders,Avocet,Recurvirostra avosetta,long-term,1989,2023,1200.00,7.84,strong increase,
+UK,Wintering waterbirds,Waders,Avocet,Recurvirostra avosetta,short-term,2018,2023,10.64,2.04,weak increase,
+UK,Wintering waterbirds,Waders,Bar-tailed Godwit,Limosa lapponica,long-term,1975,2023,0.93,0.02,little change,
+UK,Wintering waterbirds,Waders,Bar-tailed Godwit,Limosa lapponica,short-term,2018,2023,0.00,0.00,little change,
+UK,Wintering waterbirds,Waders,Black-tailed Godwit,Limosa limosa,long-term,1975,2023,1062.50,5.24,strong increase,
+UK,Wintering waterbirds,Waders,Black-tailed Godwit,Limosa limosa,short-term,2018,2023,16.25,3.06,strong increase,
+UK,Wintering waterbirds,Waders,Curlew,Numenius arquata,long-term,1975,2023,-8.11,-0.18,little change,
+UK,Wintering waterbirds,Waders,Curlew,Numenius arquata,short-term,2018,2023,-12.82,-2.71,weak decline,
+UK,Wintering waterbirds,Waders,Dunlin,Calidris alpina,long-term,1975,2023,-34.55,-0.88,weak decline,
+UK,Wintering waterbirds,Waders,Dunlin,Calidris alpina,short-term,2018,2023,17.92,3.35,strong increase,
+UK,Wintering waterbirds,Waders,Golden Plover,Pluvialis apricaria,long-term,1975,2023,166.67,2.06,strong increase,
+UK,Wintering waterbirds,Waders,Golden Plover,Pluvialis apricaria,short-term,2018,2023,-14.29,-3.04,strong decline,
+UK,Wintering waterbirds,Waders,Grey Plover,Pluvialis squatarola,long-term,1975,2023,165.12,2.05,strong increase,
+UK,Wintering waterbirds,Waders,Grey Plover,Pluvialis squatarola,short-term,2018,2023,4.59,0.90,little change,
+UK,Wintering waterbirds,Waders,Knot,Calidris canutus,long-term,1975,2023,40.58,0.71,weak increase,
+UK,Wintering waterbirds,Waders,Knot,Calidris canutus,short-term,2018,2023,4.30,0.85,little change,
+UK,Wintering waterbirds,Waders,Lapwing,Vanellus vanellus,long-term,1975,2023,80.39,1.24,weak increase,
+UK,Wintering waterbirds,Waders,Lapwing,Vanellus vanellus,short-term,2018,2023,-6.12,-1.26,weak decline,
+UK,Wintering waterbirds,Waders,Oystercatcher,Haematopus ostralegus,long-term,1975,2023,9.47,0.19,little change,
+UK,Wintering waterbirds,Waders,Oystercatcher,Haematopus ostralegus,short-term,2018,2023,2.97,0.59,little change,
+UK,Wintering waterbirds,Waders,Purple Sandpiper,Calidris maritima,long-term,1975,2023,74.51,1.17,weak increase,
+UK,Wintering waterbirds,Waders,Purple Sandpiper,Calidris maritima,short-term,2018,2023,21.92,4.04,strong increase,
+UK,Wintering waterbirds,Waders,Redshank,Tringa totanus,long-term,1975,2023,0.95,0.02,little change,
+UK,Wintering waterbirds,Waders,Redshank,Tringa totanus,short-term,2018,2023,-2.75,-0.56,little change,
+UK,Wintering waterbirds,Waders,Ringed Plover,Charadrius hiaticula,long-term,1975,2023,-28.77,-0.70,weak decline,
+UK,Wintering waterbirds,Waders,Ringed Plover,Charadrius hiaticula,short-term,2018,2023,2.97,0.59,little change,
+UK,Wintering waterbirds,Waders,Sanderling,Calidris alba,long-term,1975,2023,118.75,1.64,strong increase,
+UK,Wintering waterbirds,Waders,Sanderling,Calidris alba,short-term,2018,2023,17.98,3.36,strong increase,
+UK,Wintering waterbirds,Waders,Turnstone,Arenaria interpres,long-term,1975,2023,40.26,0.71,weak increase,
+UK,Wintering waterbirds,Waders,Turnstone,Arenaria interpres,short-term,2018,2023,10.20,1.96,weak increase,
+UK,Wintering waterbirds,Wildfowl,Barnacle Goose (Greenland),Branta leucopsis (Greenland),long-term,1989,2023,70.00,1.57,weak increase,
+UK,Wintering waterbirds,Wildfowl,Barnacle Goose (Greenland),Branta leucopsis (Greenland),short-term,2018,2023,-14.29,-3.04,strong decline,
+UK,Wintering waterbirds,Wildfowl,Barnacle Goose (Svalbard),Branta leucopsis (Svalbard),long-term,1975,2023,571.43,4.05,strong increase,
+UK,Wintering waterbirds,Wildfowl,Barnacle Goose (Svalbard),Branta leucopsis (Svalbard),short-term,2018,2023,-6.00,-1.23,weak decline,
+UK,Wintering waterbirds,Wildfowl,Bewick's Swan,Cygnus columbianus,long-term,1975,2023,-92.46,-5.24,strong decline,
+UK,Wintering waterbirds,Wildfowl,Bewick's Swan,Cygnus columbianus,short-term,2018,2023,-71.39,-22.14,strong decline,
+UK,Wintering waterbirds,Wildfowl,Brent Goose (Dark-bellied - bernicla),Branta bernicla bernicla,long-term,1975,2023,127.91,1.73,strong increase,
+UK,Wintering waterbirds,Wildfowl,Brent Goose (Dark-bellied - bernicla),Branta bernicla bernicla,short-term,2018,2023,-4.85,-0.99,little change,
+UK,Wintering waterbirds,Wildfowl,Brent Goose (Light-bellied of Nearctic origin),Branta bernicla hrota (Nearctic),long-term,1988,2023,68.52,1.50,weak increase,
+UK,Wintering waterbirds,Wildfowl,Brent Goose (Light-bellied of Nearctic origin),Branta bernicla hrota (Nearctic),short-term,2018,2023,-14.15,-3.01,strong decline,
+UK,Wintering waterbirds,Wildfowl,Brent Goose (Svalbard Light-bellied),Branta bernicla hrota (Svalbard),long-term,1975,2023,1600.00,6.08,strong increase,
+UK,Wintering waterbirds,Wildfowl,Brent Goose (Svalbard Light-bellied),Branta bernicla hrota (Svalbard),short-term,2018,2023,21.43,3.96,strong increase,
+UK,Wintering waterbirds,Wildfowl,Coot,Fulica atra,long-term,1985,2023,-10.81,-0.30,little change,
+UK,Wintering waterbirds,Wildfowl,Coot,Fulica atra,short-term,2018,2023,-6.60,-1.36,weak decline,
+UK,Wintering waterbirds,Wildfowl,Cormorant,Phalacrocorax carbo,long-term,1988,2023,114.89,2.21,strong increase,
+UK,Wintering waterbirds,Wildfowl,Cormorant,Phalacrocorax carbo,short-term,2018,2023,1.00,0.20,little change,
+UK,Wintering waterbirds,Wildfowl,Eider (except Shetland),Somateria mollissima (GB except Shetland),long-term,1989,2023,-37.80,-1.39,weak decline,
+UK,Wintering waterbirds,Wildfowl,Eider (except Shetland),Somateria mollissima (GB except Shetland),short-term,2018,2023,-8.93,-1.85,weak decline,
+UK,Wintering waterbirds,Wildfowl,Gadwall,Mareca strepera,long-term,1975,2023,1385.71,5.78,strong increase,
+UK,Wintering waterbirds,Wildfowl,Gadwall,Mareca strepera,short-term,2018,2023,4.00,0.79,little change,
+UK,Wintering waterbirds,Wildfowl,Goldeneye,Bucephala clangula,long-term,1975,2023,-2.68,-0.06,little change,
+UK,Wintering waterbirds,Wildfowl,Goldeneye,Bucephala clangula,short-term,2018,2023,-9.92,-2.07,weak decline,
+UK,Wintering waterbirds,Wildfowl,Goosander,Mergus merganser,long-term,1975,2023,54.17,0.91,weak increase,
+UK,Wintering waterbirds,Wildfowl,Goosander,Mergus merganser,short-term,2018,2023,-9.76,-2.03,weak decline,
+UK,Wintering waterbirds,Wildfowl,Great Crested Grebe,Podiceps cristatus,long-term,1985,2023,15.38,0.38,little change,
+UK,Wintering waterbirds,Wildfowl,Great Crested Grebe,Podiceps cristatus,short-term,2018,2023,-13.93,-2.96,strong decline,
+UK,Wintering waterbirds,Wildfowl,Greylag Goose (British/Irish),Anser anser (British/Irish),long-term,1975,2023,3500.00,7.75,strong increase,
+UK,Wintering waterbirds,Wildfowl,Greylag Goose (British/Irish),Anser anser (British/Irish),short-term,2018,2023,9.09,1.76,weak increase,
+UK,Wintering waterbirds,Wildfowl,Greylag Goose (Icelandic),Anser anser (Icelandic),long-term,1975,2023,-16.55,-0.38,little change,
+UK,Wintering waterbirds,Wildfowl,Greylag Goose (Icelandic),Anser anser (Icelandic),short-term,2018,2023,-18.88,-4.10,strong decline,
+UK,Wintering waterbirds,Wildfowl,Little Grebe,Tachybaptus ruficollis,long-term,1989,2023,122.73,2.38,strong increase,
+UK,Wintering waterbirds,Wildfowl,Little Grebe,Tachybaptus ruficollis,short-term,2018,2023,-2.97,-0.60,little change,
+UK,Wintering waterbirds,Wildfowl,Mallard,Anas platyrhynchos,long-term,1975,2023,-30.50,-0.76,weak decline,
+UK,Wintering waterbirds,Wildfowl,Mallard,Anas platyrhynchos,short-term,2018,2023,-4.85,-0.99,little change,
+UK,Wintering waterbirds,Wildfowl,Mute Swan,Cygnus olor,long-term,1975,2023,168.42,2.08,strong increase,
+UK,Wintering waterbirds,Wildfowl,Mute Swan,Cygnus olor,short-term,2018,2023,-8.93,-1.85,weak decline,
+UK,Wintering waterbirds,Wildfowl,Pink-footed Goose,Anser brachyrhynchus,long-term,1975,2023,488.24,3.76,strong increase,
+UK,Wintering waterbirds,Wildfowl,Pink-footed Goose,Anser brachyrhynchus,short-term,2018,2023,-7.41,-1.53,weak decline,
+UK,Wintering waterbirds,Wildfowl,Pintail,Anas acuta,long-term,1975,2023,-3.70,-0.08,little change,
+UK,Wintering waterbirds,Wildfowl,Pintail,Anas acuta,short-term,2018,2023,26.83,4.87,strong increase,
+UK,Wintering waterbirds,Wildfowl,Pochard,Aythya ferina,long-term,1975,2023,-63.85,-2.10,strong decline,
+UK,Wintering waterbirds,Wildfowl,Pochard,Aythya ferina,short-term,2018,2023,-18.26,-3.95,strong decline,
+UK,Wintering waterbirds,Wildfowl,Red-breasted Merganser,Mergus serrator,long-term,1975,2023,-5.94,-0.13,little change,
+UK,Wintering waterbirds,Wildfowl,Red-breasted Merganser,Mergus serrator,short-term,2018,2023,-3.06,-0.62,little change,
+UK,Wintering waterbirds,Wildfowl,Scaup,Aythya marila,long-term,1975,2023,-76.28,-2.95,strong decline,
+UK,Wintering waterbirds,Wildfowl,Scaup,Aythya marila,short-term,2018,2023,-37.81,-9.06,strong decline,
+UK,Wintering waterbirds,Wildfowl,Shelduck,Tadorna tadorna,long-term,1975,2023,28.00,0.52,little change,
+UK,Wintering waterbirds,Wildfowl,Shelduck,Tadorna tadorna,short-term,2018,2023,-1.03,-0.21,little change,
+UK,Wintering waterbirds,Wildfowl,Shoveler,Spatula clypeata,long-term,1975,2023,167.65,2.07,strong increase,
+UK,Wintering waterbirds,Wildfowl,Shoveler,Spatula clypeata,short-term,2018,2023,22.97,4.22,strong increase,
+UK,Wintering waterbirds,Wildfowl,Teal,Anas crecca,long-term,1975,2023,157.50,1.99,strong increase,
+UK,Wintering waterbirds,Wildfowl,Teal,Anas crecca,short-term,2018,2023,7.29,1.42,weak increase,
+UK,Wintering waterbirds,Wildfowl,Tufted Duck,Aythya fuligula,long-term,1975,2023,33.33,0.60,weak increase,
+UK,Wintering waterbirds,Wildfowl,Tufted Duck,Aythya fuligula,short-term,2018,2023,-13.33,-2.82,weak decline,
+UK,Wintering waterbirds,Wildfowl,White-fronted Goose (European - albifrons),Anser albifrons albifrons,long-term,1975,2023,-68.40,-2.37,strong decline,
+UK,Wintering waterbirds,Wildfowl,White-fronted Goose (European - albifrons),Anser albifrons albifrons,short-term,2018,2023,-9.65,-2.01,weak decline,
+UK,Wintering waterbirds,Wildfowl,White-fronted Goose (Greenland - flavirostris),Anser albifrons flavirostris,long-term,1983,2023,9.71,0.23,little change,
+UK,Wintering waterbirds,Wildfowl,White-fronted Goose (Greenland - flavirostris),Anser albifrons flavirostris,short-term,2018,2023,-19.86,-4.33,strong decline,
+UK,Wintering waterbirds,Wildfowl,Whooper Swan,Cygnus cygnus,long-term,1975,2023,955.56,5.03,strong increase,
+UK,Wintering waterbirds,Wildfowl,Whooper Swan,Cygnus cygnus,short-term,2018,2023,7.95,1.54,weak increase,
+UK,Wintering waterbirds,Wildfowl,Wigeon,Mareca penelope,long-term,1975,2023,92.16,1.37,weak increase,
+UK,Wintering waterbirds,Wildfowl,Wigeon,Mareca penelope,short-term,2018,2023,-3.92,-0.80,little change,
+UK,Woodland,All,Blackbird,Turdus merula,long-term,1970,2024,-20.93,-0.43,little change,significant decrease
+UK,Woodland,All,Blackbird,Turdus merula,short-term,2019,2024,-5.33,-1.09,little change,significant decrease
+UK,Woodland,All,Blackcap,Sylvia atricapilla,long-term,1970,2024,368.10,2.90,strong increase,significant increase
+UK,Woodland,All,Blackcap,Sylvia atricapilla,short-term,2019,2024,3.31,0.65,little change,significant increase
+UK,Woodland,All,Blue Tit,Cyanistes caeruleus,long-term,1970,2024,12.79,0.22,little change,significant increase
+UK,Woodland,All,Blue Tit,Cyanistes caeruleus,short-term,2019,2024,-7.78,-1.61,weak decline,significant decrease
+UK,Woodland,All,Bullfinch,Pyrrhula pyrrhula,long-term,1970,2024,-55.87,-1.50,strong decline,significant decrease
+UK,Woodland,All,Bullfinch,Pyrrhula pyrrhula,short-term,2019,2024,-26.27,-5.91,strong decline,significant decrease
+UK,Woodland,All,Capercaillie,Tetrao urogallus,long-term,1970,2024,-96.54,-6.04,strong decline,significant decrease
+UK,Woodland,All,Capercaillie,Tetrao urogallus,short-term,2019,2024,-46.78,-11.85,strong decline,significant decrease
+UK,Woodland,All,Chaffinch,Fringilla coelebs,long-term,1970,2024,-21.14,-0.44,little change,significant decrease
+UK,Woodland,All,Chaffinch,Fringilla coelebs,short-term,2019,2024,-17.02,-3.66,strong decline,significant decrease
+UK,Woodland,All,Chiffchaff,Phylloscopus collybita,long-term,1970,2024,218.95,2.17,strong increase,significant increase
+UK,Woodland,All,Chiffchaff,Phylloscopus collybita,short-term,2019,2024,54.49,9.09,strong increase,significant increase
+UK,Woodland,All,Coal Tit,Periparus ater,long-term,1970,2024,20.83,0.35,little change,not significant
+UK,Woodland,All,Coal Tit,Periparus ater,short-term,2019,2024,-2.51,-0.51,little change,not significant
+UK,Woodland,All,Common Crossbill,Loxia curvirostra,long-term,1994,2024,32.72,0.95,little change,not significant
+UK,Woodland,All,Common Crossbill,Loxia curvirostra,short-term,2019,2024,43.95,7.56,strong increase,significant increase
+UK,Woodland,All,Dunnock,Prunella modularis,long-term,1970,2024,-39.71,-0.93,weak decline,significant decrease
+UK,Woodland,All,Dunnock,Prunella modularis,short-term,2019,2024,-8.71,-1.81,weak decline,significant decrease
+UK,Woodland,All,Garden Warbler,Sylvia borin,long-term,1970,2024,-14.66,-0.29,little change,not significant
+UK,Woodland,All,Garden Warbler,Sylvia borin,short-term,2019,2024,0.11,0.02,little change,not significant
+UK,Woodland,All,Goldcrest,Regulus regulus,long-term,1970,2024,-9.41,-0.18,little change,not significant
+UK,Woodland,All,Goldcrest,Regulus regulus,short-term,2019,2024,14.91,2.82,strong increase,significant increase
+UK,Woodland,All,Great Spotted Woodpecker,Dendrocopos major,long-term,1970,2024,338.72,2.78,strong increase,significant increase
+UK,Woodland,All,Great Spotted Woodpecker,Dendrocopos major,short-term,2019,2024,-3.41,-0.69,little change,not significant
+UK,Woodland,All,Great Tit,Parus major,long-term,1970,2024,51.50,0.77,weak increase,significant increase
+UK,Woodland,All,Great Tit,Parus major,short-term,2019,2024,-15.35,-3.28,strong decline,significant decrease
+UK,Woodland,All,Green Woodpecker,Picus viridis,long-term,1970,2024,32.97,0.53,little change,not significant
+UK,Woodland,All,Green Woodpecker,Picus viridis,short-term,2019,2024,-20.86,-4.57,strong decline,significant decrease
+UK,Woodland,All,Jay,Garrulus glandarius,long-term,1970,2024,-1.16,-0.02,little change,not significant
+UK,Woodland,All,Jay,Garrulus glandarius,short-term,2019,2024,-12.72,-2.68,weak decline,significant decrease
+UK,Woodland,All,Lesser Spotted Woodpecker,Dryobates minor,long-term,1970,2024,-89.06,-4.02,strong decline,significant decrease
+UK,Woodland,All,Lesser Spotted Woodpecker,Dryobates minor,short-term,2019,2024,23.61,4.33,strong increase,not significant
+UK,Woodland,All,Lesser Whitethroat,Curruca curruca,long-term,1970,2024,16.05,0.28,little change,not significant
+UK,Woodland,All,Lesser Whitethroat,Curruca curruca,short-term,2019,2024,-5.72,-1.17,weak decline,not significant
+UK,Woodland,All,Long-tailed Tit,Aegithalos caudatus,long-term,1970,2024,96.53,1.26,weak increase,significant increase
+UK,Woodland,All,Long-tailed Tit,Aegithalos caudatus,short-term,2019,2024,-2.35,-0.47,little change,not significant
+UK,Woodland,All,Marsh Tit,Poecile palustris,long-term,1970,2024,-80.13,-2.95,strong decline,significant decrease
+UK,Woodland,All,Marsh Tit,Poecile palustris,short-term,2019,2024,-20.92,-4.59,strong decline,significant decrease
+UK,Woodland,All,Nightingale,Luscinia megarhynchos,long-term,1994,2024,-33.75,-1.36,weak decline,not significant
+UK,Woodland,All,Nightingale,Luscinia megarhynchos,short-term,2019,2024,34.97,6.18,strong increase,significant increase
+UK,Woodland,All,Nuthatch,Sitta europaea,long-term,1970,2024,275.11,2.48,strong increase,significant increase
+UK,Woodland,All,Nuthatch,Sitta europaea,short-term,2019,2024,-4.63,-0.94,little change,not significant
+UK,Woodland,All,Pied Flycatcher,Ficedula hypoleuca,long-term,1994,2024,-52.00,-2.42,strong decline,significant decrease
+UK,Woodland,All,Pied Flycatcher,Ficedula hypoleuca,short-term,2019,2024,1.18,0.23,little change,not significant
+UK,Woodland,All,Redpoll,Acanthis flammea,long-term,1970,2024,-87.19,-3.73,strong decline,significant decrease
+UK,Woodland,All,Redpoll,Acanthis flammea,short-term,2019,2024,-1.43,-0.29,little change,not significant
+UK,Woodland,All,Redstart,Phoenicurus phoenicurus,long-term,1970,2024,28.15,0.46,little change,not significant
+UK,Woodland,All,Redstart,Phoenicurus phoenicurus,short-term,2019,2024,8.32,1.61,weak increase,not significant
+UK,Woodland,All,Robin,Erithacus rubecula,long-term,1970,2024,62.28,0.90,weak increase,significant increase
+UK,Woodland,All,Robin,Erithacus rubecula,short-term,2019,2024,8.62,1.67,weak increase,significant increase
+UK,Woodland,All,Siskin,Spinus spinus,long-term,1994,2024,54.90,1.47,weak increase,significant increase
+UK,Woodland,All,Siskin,Spinus spinus,short-term,2019,2024,20.17,3.74,strong increase,significant increase
+UK,Woodland,All,Song Thrush,Turdus philomelos,long-term,1970,2024,-44.43,-1.08,weak decline,significant decrease
+UK,Woodland,All,Song Thrush,Turdus philomelos,short-term,2019,2024,9.39,1.81,weak increase,significant increase
+UK,Woodland,All,Sparrowhawk,Accipiter nisus,long-term,1974,2024,34.72,0.60,weak increase,not significant
+UK,Woodland,All,Sparrowhawk,Accipiter nisus,short-term,2019,2024,-7.99,-1.65,weak decline,not significant
+UK,Woodland,All,Spotted Flycatcher,Muscicapa striata,long-term,1970,2024,-90.56,-4.28,strong decline,significant decrease
+UK,Woodland,All,Spotted Flycatcher,Muscicapa striata,short-term,2019,2024,-2.50,-0.50,little change,not significant
+UK,Woodland,All,Tawny Owl,Strix aluco,long-term,1970,2024,-52.00,-1.35,strong decline,significant decrease
+UK,Woodland,All,Tawny Owl,Strix aluco,short-term,2019,2024,-20.07,-4.38,strong decline,not significant
+UK,Woodland,All,Tree Pipit,Anthus trivialis,long-term,1970,2024,-73.29,-2.42,strong decline,significant decrease
+UK,Woodland,All,Tree Pipit,Anthus trivialis,short-term,2019,2024,7.15,1.39,weak increase,not significant
+UK,Woodland,All,Treecreeper,Certhia familiaris,long-term,1970,2024,-4.40,-0.08,little change,not significant
+UK,Woodland,All,Treecreeper,Certhia familiaris,short-term,2019,2024,13.20,2.51,weak increase,significant increase
+UK,Woodland,All,Willow Tit,Poecile montanus,long-term,1970,2024,-97.27,-6.45,strong decline,significant decrease
+UK,Woodland,All,Willow Tit,Poecile montanus,short-term,2019,2024,-50.84,-13.24,strong decline,significant decrease
+UK,Woodland,All,Willow Warbler,Phylloscopus trochilus,long-term,1970,2024,-40.18,-0.95,weak decline,significant decrease
+UK,Woodland,All,Willow Warbler,Phylloscopus trochilus,short-term,2019,2024,6.50,1.27,weak increase,significant increase
+UK,Woodland,All,Wood Warbler,Phylloscopus sibilatrix,long-term,1994,2024,-81.83,-5.53,strong decline,significant decrease
+UK,Woodland,All,Wood Warbler,Phylloscopus sibilatrix,short-term,2019,2024,-38.78,-9.35,strong decline,significant decrease
+UK,Woodland,All,Wren,Troglodytes troglodytes,long-term,1970,2024,80.49,1.10,weak increase,significant increase
+UK,Woodland,All,Wren,Troglodytes troglodytes,short-term,2019,2024,13.40,2.55,weak increase,significant increase
+UK,Woodland,Generalists,Blackbird,Turdus merula,long-term,1970,2024,-20.93,-0.43,little change,significant decrease
+UK,Woodland,Generalists,Blackbird,Turdus merula,short-term,2019,2024,-5.33,-1.09,little change,significant decrease
+UK,Woodland,Generalists,Blue Tit,Cyanistes caeruleus,long-term,1970,2024,12.79,0.22,little change,significant increase
+UK,Woodland,Generalists,Blue Tit,Cyanistes caeruleus,short-term,2019,2024,-7.78,-1.61,weak decline,significant decrease
+UK,Woodland,Generalists,Bullfinch,Pyrrhula pyrrhula,long-term,1970,2024,-55.87,-1.50,strong decline,significant decrease
+UK,Woodland,Generalists,Bullfinch,Pyrrhula pyrrhula,short-term,2019,2024,-26.27,-5.91,strong decline,significant decrease
+UK,Woodland,Generalists,Chaffinch,Fringilla coelebs,long-term,1970,2024,-21.14,-0.44,little change,significant decrease
+UK,Woodland,Generalists,Chaffinch,Fringilla coelebs,short-term,2019,2024,-17.02,-3.66,strong decline,significant decrease
+UK,Woodland,Generalists,Dunnock,Prunella modularis,long-term,1970,2024,-39.71,-0.93,weak decline,significant decrease
+UK,Woodland,Generalists,Dunnock,Prunella modularis,short-term,2019,2024,-8.71,-1.81,weak decline,significant decrease
+UK,Woodland,Generalists,Great Tit,Parus major,long-term,1970,2024,51.50,0.77,weak increase,significant increase
+UK,Woodland,Generalists,Great Tit,Parus major,short-term,2019,2024,-15.35,-3.28,strong decline,significant decrease
+UK,Woodland,Generalists,Lesser Whitethroat,Curruca curruca,long-term,1970,2024,16.05,0.28,little change,not significant
+UK,Woodland,Generalists,Lesser Whitethroat,Curruca curruca,short-term,2019,2024,-5.72,-1.17,weak decline,not significant
+UK,Woodland,Generalists,Long-tailed Tit,Aegithalos caudatus,long-term,1970,2024,96.53,1.26,weak increase,significant increase
+UK,Woodland,Generalists,Long-tailed Tit,Aegithalos caudatus,short-term,2019,2024,-2.35,-0.47,little change,not significant
+UK,Woodland,Generalists,Robin,Erithacus rubecula,long-term,1970,2024,62.28,0.90,weak increase,significant increase
+UK,Woodland,Generalists,Robin,Erithacus rubecula,short-term,2019,2024,8.62,1.67,weak increase,significant increase
+UK,Woodland,Generalists,Song Thrush,Turdus philomelos,long-term,1970,2024,-44.43,-1.08,weak decline,significant decrease
+UK,Woodland,Generalists,Song Thrush,Turdus philomelos,short-term,2019,2024,9.39,1.81,weak increase,significant increase
+UK,Woodland,Generalists,Tawny Owl,Strix aluco,long-term,1970,2024,-52.00,-1.35,strong decline,significant decrease
+UK,Woodland,Generalists,Tawny Owl,Strix aluco,short-term,2019,2024,-20.07,-4.38,strong decline,not significant
+UK,Woodland,Generalists,Wren,Troglodytes troglodytes,long-term,1970,2024,80.49,1.10,weak increase,significant increase
+UK,Woodland,Generalists,Wren,Troglodytes troglodytes,short-term,2019,2024,13.40,2.55,weak increase,significant increase
+UK,Woodland,Specialists,Blackcap,Sylvia atricapilla,long-term,1970,2024,368.10,2.90,strong increase,significant increase
+UK,Woodland,Specialists,Blackcap,Sylvia atricapilla,short-term,2019,2024,3.31,0.65,little change,significant increase
+UK,Woodland,Specialists,Capercaillie,Tetrao urogallus,long-term,1970,2024,-96.54,-6.04,strong decline,significant decrease
+UK,Woodland,Specialists,Capercaillie,Tetrao urogallus,short-term,2019,2024,-46.78,-11.85,strong decline,significant decrease
+UK,Woodland,Specialists,Chiffchaff,Phylloscopus collybita,long-term,1970,2024,218.95,2.17,strong increase,significant increase
+UK,Woodland,Specialists,Chiffchaff,Phylloscopus collybita,short-term,2019,2024,54.49,9.09,strong increase,significant increase
+UK,Woodland,Specialists,Coal Tit,Periparus ater,long-term,1970,2024,20.83,0.35,little change,not significant
+UK,Woodland,Specialists,Coal Tit,Periparus ater,short-term,2019,2024,-2.51,-0.51,little change,not significant
+UK,Woodland,Specialists,Common Crossbill,Loxia curvirostra,long-term,1994,2024,32.72,0.95,little change,not significant
+UK,Woodland,Specialists,Common Crossbill,Loxia curvirostra,short-term,2019,2024,43.95,7.56,strong increase,significant increase
+UK,Woodland,Specialists,Garden Warbler,Sylvia borin,long-term,1970,2024,-14.66,-0.29,little change,not significant
+UK,Woodland,Specialists,Garden Warbler,Sylvia borin,short-term,2019,2024,0.11,0.02,little change,not significant
+UK,Woodland,Specialists,Goldcrest,Regulus regulus,long-term,1970,2024,-9.41,-0.18,little change,not significant
+UK,Woodland,Specialists,Goldcrest,Regulus regulus,short-term,2019,2024,14.91,2.82,strong increase,significant increase
+UK,Woodland,Specialists,Great Spotted Woodpecker,Dendrocopos major,long-term,1970,2024,338.72,2.78,strong increase,significant increase
+UK,Woodland,Specialists,Great Spotted Woodpecker,Dendrocopos major,short-term,2019,2024,-3.41,-0.69,little change,not significant
+UK,Woodland,Specialists,Green Woodpecker,Picus viridis,long-term,1970,2024,32.97,0.53,little change,not significant
+UK,Woodland,Specialists,Green Woodpecker,Picus viridis,short-term,2019,2024,-20.86,-4.57,strong decline,significant decrease
+UK,Woodland,Specialists,Jay,Garrulus glandarius,long-term,1970,2024,-1.16,-0.02,little change,not significant
+UK,Woodland,Specialists,Jay,Garrulus glandarius,short-term,2019,2024,-12.72,-2.68,weak decline,significant decrease
+UK,Woodland,Specialists,Lesser Spotted Woodpecker,Dryobates minor,long-term,1970,2024,-89.06,-4.02,strong decline,significant decrease
+UK,Woodland,Specialists,Lesser Spotted Woodpecker,Dryobates minor,short-term,2019,2024,23.61,4.33,strong increase,not significant
+UK,Woodland,Specialists,Marsh Tit,Poecile palustris,long-term,1970,2024,-80.13,-2.95,strong decline,significant decrease
+UK,Woodland,Specialists,Marsh Tit,Poecile palustris,short-term,2019,2024,-20.92,-4.59,strong decline,significant decrease
+UK,Woodland,Specialists,Nightingale,Luscinia megarhynchos,long-term,1994,2024,-33.75,-1.36,weak decline,not significant
+UK,Woodland,Specialists,Nightingale,Luscinia megarhynchos,short-term,2019,2024,34.97,6.18,strong increase,significant increase
+UK,Woodland,Specialists,Nuthatch,Sitta europaea,long-term,1970,2024,275.11,2.48,strong increase,significant increase
+UK,Woodland,Specialists,Nuthatch,Sitta europaea,short-term,2019,2024,-4.63,-0.94,little change,not significant
+UK,Woodland,Specialists,Pied Flycatcher,Ficedula hypoleuca,long-term,1994,2024,-52.00,-2.42,strong decline,significant decrease
+UK,Woodland,Specialists,Pied Flycatcher,Ficedula hypoleuca,short-term,2019,2024,1.18,0.23,little change,not significant
+UK,Woodland,Specialists,Redpoll,Acanthis flammea,long-term,1970,2024,-87.19,-3.73,strong decline,significant decrease
+UK,Woodland,Specialists,Redpoll,Acanthis flammea,short-term,2019,2024,-1.43,-0.29,little change,not significant
+UK,Woodland,Specialists,Redstart,Phoenicurus phoenicurus,long-term,1970,2024,28.15,0.46,little change,not significant
+UK,Woodland,Specialists,Redstart,Phoenicurus phoenicurus,short-term,2019,2024,8.32,1.61,weak increase,not significant
+UK,Woodland,Specialists,Siskin,Spinus spinus,long-term,1994,2024,54.90,1.47,weak increase,significant increase
+UK,Woodland,Specialists,Siskin,Spinus spinus,short-term,2019,2024,20.17,3.74,strong increase,significant increase
+UK,Woodland,Specialists,Sparrowhawk,Accipiter nisus,long-term,1974,2024,34.72,0.60,weak increase,not significant
+UK,Woodland,Specialists,Sparrowhawk,Accipiter nisus,short-term,2019,2024,-7.99,-1.65,weak decline,not significant
+UK,Woodland,Specialists,Spotted Flycatcher,Muscicapa striata,long-term,1970,2024,-90.56,-4.28,strong decline,significant decrease
+UK,Woodland,Specialists,Spotted Flycatcher,Muscicapa striata,short-term,2019,2024,-2.50,-0.50,little change,not significant
+UK,Woodland,Specialists,Tree Pipit,Anthus trivialis,long-term,1970,2024,-73.29,-2.42,strong decline,significant decrease
+UK,Woodland,Specialists,Tree Pipit,Anthus trivialis,short-term,2019,2024,7.15,1.39,weak increase,not significant
+UK,Woodland,Specialists,Treecreeper,Certhia familiaris,long-term,1970,2024,-4.40,-0.08,little change,not significant
+UK,Woodland,Specialists,Treecreeper,Certhia familiaris,short-term,2019,2024,13.20,2.51,weak increase,significant increase
+UK,Woodland,Specialists,Willow Tit,Poecile montanus,long-term,1970,2024,-97.27,-6.45,strong decline,significant decrease
+UK,Woodland,Specialists,Willow Tit,Poecile montanus,short-term,2019,2024,-50.84,-13.24,strong decline,significant decrease
+UK,Woodland,Specialists,Willow Warbler,Phylloscopus trochilus,long-term,1970,2024,-40.18,-0.95,weak decline,significant decrease
+UK,Woodland,Specialists,Willow Warbler,Phylloscopus trochilus,short-term,2019,2024,6.50,1.27,weak increase,significant increase
+UK,Woodland,Specialists,Wood Warbler,Phylloscopus sibilatrix,long-term,1994,2024,-81.83,-5.53,strong decline,significant decrease
+UK,Woodland,Specialists,Wood Warbler,Phylloscopus sibilatrix,short-term,2019,2024,-38.78,-9.35,strong decline,significant decrease
+England,All species,All,Avocet,Recurvirostra avosetta,long-term,1987,2024,442.25,4.68,strong increase,
+England,All species,All,Avocet,Recurvirostra avosetta,short-term,2019,2024,-0.94,-0.19,little change,
+England,All species,All,Bearded Tit,Panurus biarmicus,long-term,1998,2024,44.68,1.43,weak increase,
+England,All species,All,Bearded Tit,Panurus biarmicus,short-term,2019,2024,5.27,1.03,little change,
+England,All species,All,Blackbird,Turdus merula,long-term,1970,2024,-29.22,-0.64,weak decline,significant decrease
+England,All species,All,Blackbird,Turdus merula,short-term,2019,2024,-10.77,-2.25,weak decline,significant decrease
+England,All species,All,Blackcap,Sylvia atricapilla,long-term,1970,2024,297.69,2.59,strong increase,significant increase
+England,All species,All,Blackcap,Sylvia atricapilla,short-term,2019,2024,-0.81,-0.16,little change,not significant
+England,All species,All,Blue Tit,Cyanistes caeruleus,long-term,1970,2024,10.80,0.19,little change,not significant
+England,All species,All,Blue Tit,Cyanistes caeruleus,short-term,2019,2024,-7.46,-1.54,weak decline,significant decrease
+England,All species,All,Bullfinch,Pyrrhula pyrrhula,long-term,1970,2024,-68.96,-2.14,strong decline,significant decrease
+England,All species,All,Bullfinch,Pyrrhula pyrrhula,short-term,2019,2024,-44.34,-11.06,strong decline,significant decrease
+England,All species,All,Buzzard,Buteo buteo,long-term,1970,2024,974.17,4.49,strong increase,significant increase
+England,All species,All,Buzzard,Buteo buteo,short-term,2019,2024,-6.54,-1.34,weak decline,significant decrease
+England,All species,All,Carrion Crow,Corvus corone,long-term,1970,2024,101.35,1.30,strong increase,significant increase
+England,All species,All,Carrion Crow,Corvus corone,short-term,2019,2024,-2.01,-0.41,little change,not significant
+England,All species,All,Cetti's Warbler,Cettia cetti,long-term,1988,2024,1275.47,7.55,strong increase,
+England,All species,All,Cetti's Warbler,Cettia cetti,short-term,2019,2024,50.80,8.56,strong increase,
+England,All species,All,Chaffinch,Fringilla coelebs,long-term,1970,2024,-35.09,-0.80,weak decline,significant decrease
+England,All species,All,Chaffinch,Fringilla coelebs,short-term,2019,2024,-26.00,-5.84,strong decline,significant decrease
+England,All species,All,Chiffchaff,Phylloscopus collybita,long-term,1970,2024,208.73,2.11,strong increase,significant increase
+England,All species,All,Chiffchaff,Phylloscopus collybita,short-term,2019,2024,52.24,8.77,strong increase,significant increase
+England,All species,All,Cirl Bunting,Emberiza cirlus,long-term,2000,2024,74.20,2.34,weak increase,
+England,All species,All,Cirl Bunting,Emberiza cirlus,short-term,2019,2024,-1.72,-0.35,little change,
+England,All species,All,Coal Tit,Periparus ater,long-term,1970,2024,22.09,0.37,little change,not significant
+England,All species,All,Coal Tit,Periparus ater,short-term,2019,2024,-8.47,-1.75,weak decline,significant decrease
+England,All species,All,Collared Dove,Streptopelia decaocto,long-term,1971,2024,157.09,1.80,strong increase,significant increase
+England,All species,All,Collared Dove,Streptopelia decaocto,short-term,2019,2024,-24.09,-5.36,strong decline,significant decrease
+England,All species,All,Common Sandpiper,Actitis hypoleucos,long-term,1975,2024,-43.81,-1.17,weak decline,significant decrease
+England,All species,All,Common Sandpiper,Actitis hypoleucos,short-term,2019,2024,-8.29,-1.72,weak decline,not significant
+England,All species,All,Coot,Fulica atra,long-term,1975,2024,19.59,0.37,little change,not significant
+England,All species,All,Coot,Fulica atra,short-term,2019,2024,-16.35,-3.51,strong decline,significant decrease
+England,All species,All,Corn Bunting,Emberiza calandra,long-term,1970,2024,-85.01,-3.45,strong decline,significant decrease
+England,All species,All,Corn Bunting,Emberiza calandra,short-term,2019,2024,23.99,4.39,strong increase,significant increase
+England,All species,All,Cuckoo,Cuculus canorus,long-term,1970,2024,-76.00,-2.61,strong decline,significant decrease
+England,All species,All,Cuckoo,Cuculus canorus,short-term,2019,2024,4.74,0.93,little change,not significant
+England,All species,All,Curlew,Numenius arquata,long-term,1979,2024,-8.73,-0.20,little change,not significant
+England,All species,All,Curlew,Numenius arquata,short-term,2019,2024,-6.86,-1.41,weak decline,not significant
+England,All species,All,Dartford Warbler,Curruca undata,long-term,1974,2024,412.78,3.32,strong increase,
+England,All species,All,Dartford Warbler,Curruca undata,short-term,2019,2024,63.33,10.31,strong increase,
+England,All species,All,Dipper,Cinclus cinclus,long-term,1975,2024,-50.08,-1.41,strong decline,significant decrease
+England,All species,All,Dipper,Cinclus cinclus,short-term,2019,2024,-20.45,-4.47,strong decline,significant decrease
+England,All species,All,Dunnock,Prunella modularis,long-term,1970,2024,-45.69,-1.12,weak decline,significant decrease
+England,All species,All,Dunnock,Prunella modularis,short-term,2019,2024,-13.67,-2.90,strong decline,significant decrease
+England,All species,All,Firecrest,Regulus ignicapilla,long-term,2006,2024,495.01,10.42,strong increase,
+England,All species,All,Firecrest,Regulus ignicapilla,short-term,2019,2024,249.08,28.41,strong increase,
+England,All species,All,Garden Warbler,Sylvia borin,long-term,1970,2024,-27.84,-0.60,weak decline,not significant
+England,All species,All,Garden Warbler,Sylvia borin,short-term,2019,2024,-6.42,-1.32,weak decline,not significant
+England,All species,All,Goldcrest,Regulus regulus,long-term,1970,2024,-13.61,-0.27,little change,not significant
+England,All species,All,Goldcrest,Regulus regulus,short-term,2019,2024,13.55,2.57,weak increase,significant increase
+England,All species,All,Goldfinch,Carduelis carduelis,long-term,1970,2024,164.57,1.82,strong increase,significant increase
+England,All species,All,Goldfinch,Carduelis carduelis,short-term,2019,2024,-6.91,-1.42,weak decline,significant decrease
+England,All species,All,Goosander,Mergus merganser,long-term,1980,2024,61.99,1.10,weak increase,not significant
+England,All species,All,Goosander,Mergus merganser,short-term,2019,2024,7.98,1.55,weak increase,not significant
+England,All species,All,Great Crested Grebe,Podiceps cristatus,long-term,1994,2024,-35.89,-1.47,weak decline,significant decrease
+England,All species,All,Great Crested Grebe,Podiceps cristatus,short-term,2019,2024,-20.38,-4.45,strong decline,significant decrease
+England,All species,All,Great Spotted Woodpecker,Dendrocopos major,long-term,1970,2024,268.04,2.44,strong increase,significant increase
+England,All species,All,Great Spotted Woodpecker,Dendrocopos major,short-term,2019,2024,-9.98,-2.08,weak decline,significant decrease
+England,All species,All,Great Tit,Parus major,long-term,1970,2024,38.74,0.61,weak increase,significant increase
+England,All species,All,Great Tit,Parus major,short-term,2019,2024,-17.85,-3.86,strong decline,significant decrease
+England,All species,All,Green Woodpecker,Picus viridis,long-term,1970,2024,52.46,0.78,weak increase,significant increase
+England,All species,All,Green Woodpecker,Picus viridis,short-term,2019,2024,-22.21,-4.90,strong decline,significant decrease
+England,All species,All,Greenfinch,Chloris chloris,long-term,1970,2024,-62.26,-1.79,strong decline,significant decrease
+England,All species,All,Greenfinch,Chloris chloris,short-term,2019,2024,5.07,0.99,little change,not significant
+England,All species,All,Grey Heron,Ardea cinerea,long-term,1970,2024,-10.32,-0.20,little change,
+England,All species,All,Grey Heron,Ardea cinerea,short-term,2019,2024,0.64,0.13,little change,
+England,All species,All,Grey Partridge,Perdix perdix,long-term,1970,2024,-93.53,-4.94,strong decline,significant decrease
+England,All species,All,Grey Partridge,Perdix perdix,short-term,2019,2024,-13.83,-2.93,strong decline,not significant
+England,All species,All,Grey Wagtail,Motacilla cinerea,long-term,1975,2024,-25.92,-0.61,weak decline,significant decrease
+England,All species,All,Grey Wagtail,Motacilla cinerea,short-term,2019,2024,-5.88,-1.21,weak decline,not significant
+England,All species,All,Hobby,Falco subbuteo,long-term,1994,2024,-14.23,-0.51,little change,not significant
+England,All species,All,Hobby,Falco subbuteo,short-term,2019,2024,-4.27,-0.87,little change,not significant
+England,All species,All,House Martin,Delichon urbicum,long-term,1994,2024,-57.53,-2.81,strong decline,significant decrease
+England,All species,All,House Martin,Delichon urbicum,short-term,2019,2024,-25.73,-5.77,strong decline,significant decrease
+England,All species,All,House Sparrow,Passer domesticus,long-term,1976,2024,-75.44,-2.88,strong decline,significant decrease
+England,All species,All,House Sparrow,Passer domesticus,short-term,2019,2024,-22.05,-4.86,strong decline,significant decrease
+England,All species,All,Jackdaw,Coloeus monedula,long-term,1970,2024,156.01,1.76,strong increase,significant increase
+England,All species,All,Jackdaw,Coloeus monedula,short-term,2019,2024,0.16,0.03,little change,not significant
+England,All species,All,Jay,Garrulus glandarius,long-term,1970,2024,-17.72,-0.36,little change,not significant
+England,All species,All,Jay,Garrulus glandarius,short-term,2019,2024,-14.93,-3.18,strong decline,significant decrease
+England,All species,All,Kestrel,Falco tinnunculus,long-term,1970,2024,-36.20,-0.83,weak decline,significant decrease
+England,All species,All,Kestrel,Falco tinnunculus,short-term,2019,2024,-5.87,-1.20,weak decline,not significant
+England,All species,All,Kingfisher,Alcedo atthis,long-term,1975,2024,-29.91,-0.72,weak decline,not significant
+England,All species,All,Kingfisher,Alcedo atthis,short-term,2019,2024,-8.18,-1.69,weak decline,not significant
+England,All species,All,Lapwing,Vanellus vanellus,long-term,1970,2024,-64.49,-1.90,strong decline,significant decrease
+England,All species,All,Lapwing,Vanellus vanellus,short-term,2019,2024,-20.44,-4.47,strong decline,significant decrease
+England,All species,All,Lesser Spotted Woodpecker,Dryobates minor,long-term,1970,2024,-88.01,-3.85,strong decline,significant decrease
+England,All species,All,Lesser Spotted Woodpecker,Dryobates minor,short-term,2019,2024,17.36,3.25,strong increase,not significant
+England,All species,All,Lesser Whitethroat,Curruca curruca,long-term,1970,2024,9.47,0.17,little change,not significant
+England,All species,All,Lesser Whitethroat,Curruca curruca,short-term,2019,2024,-7.91,-1.63,weak decline,significant decrease
+England,All species,All,Linnet,Linaria cannabina,long-term,1970,2024,-64.32,-1.89,strong decline,significant decrease
+England,All species,All,Linnet,Linaria cannabina,short-term,2019,2024,-0.53,-0.11,little change,not significant
+England,All species,All,Little Egret,Egretta garzetta,long-term,2004,2024,336.58,7.65,strong increase,
+England,All species,All,Little Egret,Egretta garzetta,short-term,2019,2024,24.65,4.51,strong increase,
+England,All species,All,Little Grebe,Tachybaptus ruficollis,long-term,1975,2024,-27.36,-0.65,weak decline,not significant
+England,All species,All,Little Grebe,Tachybaptus ruficollis,short-term,2019,2024,-14.83,-3.16,strong decline,not significant
+England,All species,All,Long-tailed Tit,Aegithalos caudatus,long-term,1970,2024,54.66,0.81,weak increase,significant increase
+England,All species,All,Long-tailed Tit,Aegithalos caudatus,short-term,2019,2024,-7.83,-1.62,weak decline,significant decrease
+England,All species,All,Magpie,Pica pica,long-term,1970,2024,112.74,1.41,strong increase,significant increase
+England,All species,All,Magpie,Pica pica,short-term,2019,2024,3.25,0.64,little change,significant increase
+England,All species,All,Mallard,Anas platyrhynchos,long-term,1975,2024,107.06,1.50,strong increase,significant increase
+England,All species,All,Mallard,Anas platyrhynchos,short-term,2019,2024,-6.98,-1.44,weak decline,significant decrease
+England,All species,All,Marsh Tit,Poecile palustris,long-term,1970,2024,-79.38,-2.88,strong decline,significant decrease
+England,All species,All,Marsh Tit,Poecile palustris,short-term,2019,2024,-23.30,-5.17,strong decline,significant decrease
+England,All species,All,Meadow Pipit,Anthus pratensis,long-term,1970,2024,-57.04,-1.55,strong decline,significant decrease
+England,All species,All,Meadow Pipit,Anthus pratensis,short-term,2019,2024,-9.86,-2.05,weak decline,significant decrease
+England,All species,All,Mistle Thrush,Turdus viscivorus,long-term,1970,2024,-71.63,-2.31,strong decline,significant decrease
+England,All species,All,Mistle Thrush,Turdus viscivorus,short-term,2019,2024,-20.04,-4.37,strong decline,significant decrease
+England,All species,All,Moorhen,Gallinula chloropus,long-term,1975,2024,-36.32,-0.92,weak decline,significant decrease
+England,All species,All,Moorhen,Gallinula chloropus,short-term,2019,2024,-12.56,-2.65,weak decline,significant decrease
+England,All species,All,Mute Swan,Cygnus olor,long-term,1975,2024,69.50,1.08,weak increase,significant increase
+England,All species,All,Mute Swan,Cygnus olor,short-term,2019,2024,-7.49,-1.54,weak decline,not significant
+England,All species,All,Nightingale,Luscinia megarhynchos,long-term,1994,2024,-32.68,-1.31,weak decline,not significant
+England,All species,All,Nightingale,Luscinia megarhynchos,short-term,2019,2024,33.86,6.01,strong increase,significant increase
+England,All species,All,Nuthatch,Sitta europaea,long-term,1970,2024,263.73,2.42,strong increase,significant increase
+England,All species,All,Nuthatch,Sitta europaea,short-term,2019,2024,-11.66,-2.45,weak decline,significant decrease
+England,All species,All,Oystercatcher,Haematopus ostralegus,long-term,1975,2024,214.64,2.37,strong increase,significant increase
+England,All species,All,Oystercatcher,Haematopus ostralegus,short-term,2019,2024,16.48,3.10,strong increase,significant increase
+England,All species,All,Pied/White Wagtail,Motacilla alba,long-term,1970,2024,3.26,0.06,little change,not significant
+England,All species,All,Pied/White Wagtail,Motacilla alba,short-term,2019,2024,-10.21,-2.13,weak decline,significant decrease
+England,All species,All,Pochard,Aythya ferina,long-term,1988,2024,171.20,2.81,strong increase,
+England,All species,All,Pochard,Aythya ferina,short-term,2019,2024,21.69,4.00,strong increase,
+England,All species,All,Quail,Coturnix coturnix,long-term,1989,2024,-37.80,-1.35,weak decline,
+England,All species,All,Quail,Coturnix coturnix,short-term,2019,2024,11.01,2.11,weak increase,
+England,All species,All,Raven,Corvus corax,long-term,1994,2024,23.90,0.72,little change,not significant
+England,All species,All,Raven,Corvus corax,short-term,2019,2024,-3.83,-0.78,little change,not significant
+England,All species,All,Red Grouse,Lagopus scotica,long-term,1994,2024,-11.44,-0.40,little change,not significant
+England,All species,All,Red Grouse,Lagopus scotica,short-term,2019,2024,-20.59,-4.51,strong decline,significant decrease
+England,All species,All,Red Kite,Milvus milvus,long-term,2005,2024,803.28,12.28,strong increase,significant increase
+England,All species,All,Red Kite,Milvus milvus,short-term,2019,2024,54.79,9.13,strong increase,significant increase
+England,All species,All,Redpoll,Acanthis flammea,long-term,1970,2024,-95.84,-5.72,strong decline,significant decrease
+England,All species,All,Redpoll,Acanthis flammea,short-term,2019,2024,-16.95,-3.65,strong decline,not significant
+England,All species,All,Redshank,Tringa totanus,long-term,1975,2024,-62.74,-1.99,strong decline,significant decrease
+England,All species,All,Redshank,Tringa totanus,short-term,2019,2024,-6.80,-1.40,weak decline,not significant
+England,All species,All,Redstart,Phoenicurus phoenicurus,long-term,1970,2024,38.61,0.61,weak increase,not significant
+England,All species,All,Redstart,Phoenicurus phoenicurus,short-term,2019,2024,15.52,2.93,strong increase,significant increase
+England,All species,All,Reed Bunting,Emberiza schoeniclus,long-term,1970,2024,-39.19,-0.92,weak decline,significant decrease
+England,All species,All,Reed Bunting,Emberiza schoeniclus,short-term,2019,2024,-16.84,-3.62,strong decline,significant decrease
+England,All species,All,Reed Warbler,Acrocephalus scirpaceus,long-term,1980,2024,73.38,1.26,weak increase,significant increase
+England,All species,All,Reed Warbler,Acrocephalus scirpaceus,short-term,2019,2024,9.65,1.86,weak increase,not significant
+England,All species,All,Robin,Erithacus rubecula,long-term,1970,2024,79.29,1.09,weak increase,significant increase
+England,All species,All,Robin,Erithacus rubecula,short-term,2019,2024,9.50,1.83,weak increase,significant increase
+England,All species,All,Rook,Corvus frugilegus,long-term,1975,2024,10.36,0.20,little change,not significant
+England,All species,All,Rook,Corvus frugilegus,short-term,2019,2024,-5.89,-1.21,weak decline,not significant
+England,All species,All,Sand Martin,Riparia riparia,long-term,1977,2024,-6.06,-0.13,little change,not significant
+England,All species,All,Sand Martin,Riparia riparia,short-term,2019,2024,1.01,0.20,little change,not significant
+England,All species,All,Sedge Warbler,Acrocephalus schoenobaenus,long-term,1975,2024,-54.31,-1.59,strong decline,significant decrease
+England,All species,All,Sedge Warbler,Acrocephalus schoenobaenus,short-term,2019,2024,8.73,1.69,weak increase,not significant
+England,All species,All,Shelduck,Tadorna tadorna,long-term,1994,2024,-5.74,-0.20,little change,not significant
+England,All species,All,Shelduck,Tadorna tadorna,short-term,2019,2024,-25.15,-5.63,strong decline,significant decrease
+England,All species,All,Shoveler,Spatula clypeata,long-term,2006,2024,53.04,2.39,weak increase,
+England,All species,All,Shoveler,Spatula clypeata,short-term,2019,2024,13.19,2.51,weak increase,
+England,All species,All,Siskin,Spinus spinus,long-term,1994,2024,87.34,2.11,weak increase,significant increase
+England,All species,All,Siskin,Spinus spinus,short-term,2019,2024,23.06,4.24,strong increase,significant increase
+England,All species,All,Skylark,Alauda arvensis,long-term,1970,2024,-55.06,-1.47,strong decline,significant decrease
+England,All species,All,Skylark,Alauda arvensis,short-term,2019,2024,10.81,2.07,weak increase,significant increase
+England,All species,All,Snipe,Gallinago gallinago,long-term,1975,2024,-60.21,-1.86,strong decline,significant decrease
+England,All species,All,Snipe,Gallinago gallinago,short-term,2019,2024,-28.64,-6.53,strong decline,significant decrease
+England,All species,All,Song Thrush,Turdus philomelos,long-term,1970,2024,-49.97,-1.27,weak decline,significant decrease
+England,All species,All,Song Thrush,Turdus philomelos,short-term,2019,2024,5.38,1.05,little change,significant increase
+England,All species,All,Sparrowhawk,Accipiter nisus,long-term,1974,2024,60.63,0.95,weak increase,not significant
+England,All species,All,Sparrowhawk,Accipiter nisus,short-term,2019,2024,-9.27,-1.93,weak decline,significant decrease
+England,All species,All,Spotted Flycatcher,Muscicapa striata,long-term,1970,2024,-92.71,-4.73,strong decline,significant decrease
+England,All species,All,Spotted Flycatcher,Muscicapa striata,short-term,2019,2024,16.36,3.08,strong increase,not significant
+England,All species,All,Starling,Sturnus vulgaris,long-term,1970,2024,-90.44,-4.25,strong decline,significant decrease
+England,All species,All,Starling,Sturnus vulgaris,short-term,2019,2024,-22.14,-4.88,strong decline,significant decrease
+England,All species,All,Stock Dove,Columba oenas,long-term,1970,2024,169.52,1.85,strong increase,significant increase
+England,All species,All,Stock Dove,Columba oenas,short-term,2019,2024,20.88,3.86,strong increase,significant increase
+England,All species,All,Stone-curlew,Burhinus oedicnemus,long-term,2005,2024,-1.08,-0.06,little change,
+England,All species,All,Stone-curlew,Burhinus oedicnemus,short-term,2019,2024,7.44,1.44,weak increase,
+England,All species,All,Stonechat,Saxicola rubicola,long-term,1994,2024,357.77,5.20,strong increase,significant increase
+England,All species,All,Stonechat,Saxicola rubicola,short-term,2019,2024,77.74,12.19,strong increase,significant increase
+England,All species,All,Swallow,Hirundo rustica,long-term,1970,2024,-40.71,-0.96,weak decline,significant decrease
+England,All species,All,Swallow,Hirundo rustica,short-term,2019,2024,-16.16,-3.46,strong decline,significant decrease
+England,All species,All,Swift,Apus apus,long-term,1994,2024,-70.61,-4.00,strong decline,significant decrease
+England,All species,All,Swift,Apus apus,short-term,2019,2024,-28.08,-6.38,strong decline,significant decrease
+England,All species,All,Tawny Owl,Strix aluco,long-term,1970,2024,-53.47,-1.41,strong decline,significant decrease
+England,All species,All,Tawny Owl,Strix aluco,short-term,2019,2024,-35.62,-8.43,strong decline,significant decrease
+England,All species,All,Teal,Anas crecca,long-term,1994,2024,137.81,2.93,strong increase,not significant
+England,All species,All,Teal,Anas crecca,short-term,2019,2024,-13.34,-2.82,strong decline,not significant
+England,All species,All,Tree Pipit,Anthus trivialis,long-term,1970,2024,-91.05,-4.37,strong decline,significant decrease
+England,All species,All,Tree Pipit,Anthus trivialis,short-term,2019,2024,4.77,0.94,little change,not significant
+England,All species,All,Tree Sparrow,Passer montanus,long-term,1970,2024,-97.82,-6.84,strong decline,significant decrease
+England,All species,All,Tree Sparrow,Passer montanus,short-term,2019,2024,-53.74,-14.29,strong decline,significant decrease
+England,All species,All,Treecreeper,Certhia familiaris,long-term,1970,2024,-18.63,-0.38,little change,not significant
+England,All species,All,Treecreeper,Certhia familiaris,short-term,2019,2024,0.93,0.19,little change,not significant
+England,All species,All,Tufted Duck,Aythya fuligula,long-term,1975,2024,109.84,1.52,strong increase,not significant
+England,All species,All,Tufted Duck,Aythya fuligula,short-term,2019,2024,-11.41,-2.39,weak decline,significant decrease
+England,All species,All,Turtle Dove,Streptopelia turtur,long-term,1970,2024,-99.25,-8.66,strong decline,significant decrease
+England,All species,All,Turtle Dove,Streptopelia turtur,short-term,2019,2024,-52.44,-13.81,strong decline,significant decrease
+England,All species,All,Whinchat,Saxicola rubetra,long-term,1994,2024,-71.48,-4.10,strong decline,significant decrease
+England,All species,All,Whinchat,Saxicola rubetra,short-term,2019,2024,-44.58,-11.14,strong decline,not significant
+England,All species,All,Whitethroat,Curruca communis,long-term,1970,2024,-20.37,-0.42,little change,not significant
+England,All species,All,Whitethroat,Curruca communis,short-term,2019,2024,-7.11,-1.46,weak decline,significant decrease
+England,All species,All,Willow Tit,Poecile montanus,long-term,1970,2024,-97.61,-6.68,strong decline,significant decrease
+England,All species,All,Willow Tit,Poecile montanus,short-term,2019,2024,-52.37,-13.79,strong decline,significant decrease
+England,All species,All,Willow Warbler,Phylloscopus trochilus,long-term,1970,2024,-68.14,-2.10,strong decline,significant decrease
+England,All species,All,Willow Warbler,Phylloscopus trochilus,short-term,2019,2024,-0.24,-0.05,little change,not significant
+England,All species,All,Wood Warbler,Phylloscopus sibilatrix,long-term,1994,2024,-89.26,-7.17,strong decline,significant decrease
+England,All species,All,Wood Warbler,Phylloscopus sibilatrix,short-term,2019,2024,-35.09,-8.28,strong decline,significant decrease
+England,All species,All,Woodlark,Lullula arborea,long-term,1990,2024,152.17,2.76,strong increase,
+England,All species,All,Woodlark,Lullula arborea,short-term,2019,2024,7.32,1.42,weak increase,
+England,All species,All,Woodpigeon,Columba palumbus,long-term,1970,2024,127.70,1.54,strong increase,significant increase
+England,All species,All,Woodpigeon,Columba palumbus,short-term,2019,2024,-1.95,-0.39,little change,not significant
+England,All species,All,Wren,Troglodytes troglodytes,long-term,1970,2024,74.42,1.04,weak increase,significant increase
+England,All species,All,Wren,Troglodytes troglodytes,short-term,2019,2024,10.52,2.02,weak increase,significant increase
+England,All species,All,Yellow Wagtail,Motacilla flava,long-term,1970,2024,-73.09,-2.40,strong decline,significant decrease
+England,All species,All,Yellow Wagtail,Motacilla flava,short-term,2019,2024,-25.16,-5.63,strong decline,significant decrease
+England,All species,All,Yellowhammer,Emberiza citrinella,long-term,1970,2024,-71.55,-2.30,strong decline,significant decrease
+England,All species,All,Yellowhammer,Emberiza citrinella,short-term,2019,2024,-18.09,-3.91,strong decline,significant decrease
+England,Farmland,All,Corn Bunting,Emberiza calandra,long-term,1970,2024,-85.01,-3.45,strong decline,significant decrease
+England,Farmland,All,Corn Bunting,Emberiza calandra,short-term,2019,2024,23.99,4.39,strong increase,significant increase
+England,Farmland,All,Goldfinch,Carduelis carduelis,long-term,1970,2024,164.57,1.82,strong increase,significant increase
+England,Farmland,All,Goldfinch,Carduelis carduelis,short-term,2019,2024,-6.91,-1.42,weak decline,significant decrease
+England,Farmland,All,Greenfinch,Chloris chloris,long-term,1970,2024,-62.26,-1.79,strong decline,significant decrease
+England,Farmland,All,Greenfinch,Chloris chloris,short-term,2019,2024,5.07,0.99,little change,not significant
+England,Farmland,All,Grey Partridge,Perdix perdix,long-term,1970,2024,-93.53,-4.94,strong decline,significant decrease
+England,Farmland,All,Grey Partridge,Perdix perdix,short-term,2019,2024,-13.83,-2.93,strong decline,not significant
+England,Farmland,All,Jackdaw,Coloeus monedula,long-term,1970,2024,156.01,1.76,strong increase,significant increase
+England,Farmland,All,Jackdaw,Coloeus monedula,short-term,2019,2024,0.16,0.03,little change,not significant
+England,Farmland,All,Kestrel,Falco tinnunculus,long-term,1970,2024,-36.20,-0.83,weak decline,significant decrease
+England,Farmland,All,Kestrel,Falco tinnunculus,short-term,2019,2024,-5.87,-1.20,weak decline,not significant
+England,Farmland,All,Lapwing,Vanellus vanellus,long-term,1970,2024,-64.49,-1.90,strong decline,significant decrease
+England,Farmland,All,Lapwing,Vanellus vanellus,short-term,2019,2024,-20.44,-4.47,strong decline,significant decrease
+England,Farmland,All,Linnet,Linaria cannabina,long-term,1970,2024,-64.32,-1.89,strong decline,significant decrease
+England,Farmland,All,Linnet,Linaria cannabina,short-term,2019,2024,-0.53,-0.11,little change,not significant
+England,Farmland,All,Reed Bunting,Emberiza schoeniclus,long-term,1970,2024,-39.19,-0.92,weak decline,significant decrease
+England,Farmland,All,Reed Bunting,Emberiza schoeniclus,short-term,2019,2024,-16.84,-3.62,strong decline,significant decrease
+England,Farmland,All,Rook,Corvus frugilegus,long-term,1975,2024,10.36,0.20,little change,not significant
+England,Farmland,All,Rook,Corvus frugilegus,short-term,2019,2024,-5.89,-1.21,weak decline,not significant
+England,Farmland,All,Skylark,Alauda arvensis,long-term,1970,2024,-55.06,-1.47,strong decline,significant decrease
+England,Farmland,All,Skylark,Alauda arvensis,short-term,2019,2024,10.81,2.07,weak increase,significant increase
+England,Farmland,All,Starling,Sturnus vulgaris,long-term,1970,2024,-90.44,-4.25,strong decline,significant decrease
+England,Farmland,All,Starling,Sturnus vulgaris,short-term,2019,2024,-22.14,-4.88,strong decline,significant decrease
+England,Farmland,All,Stock Dove,Columba oenas,long-term,1970,2024,169.52,1.85,strong increase,significant increase
+England,Farmland,All,Stock Dove,Columba oenas,short-term,2019,2024,20.88,3.86,strong increase,significant increase
+England,Farmland,All,Tree Sparrow,Passer montanus,long-term,1970,2024,-97.82,-6.84,strong decline,significant decrease
+England,Farmland,All,Tree Sparrow,Passer montanus,short-term,2019,2024,-53.74,-14.29,strong decline,significant decrease
+England,Farmland,All,Turtle Dove,Streptopelia turtur,long-term,1970,2024,-99.25,-8.66,strong decline,significant decrease
+England,Farmland,All,Turtle Dove,Streptopelia turtur,short-term,2019,2024,-52.44,-13.81,strong decline,significant decrease
+England,Farmland,All,Whitethroat,Curruca communis,long-term,1970,2024,-20.37,-0.42,little change,not significant
+England,Farmland,All,Whitethroat,Curruca communis,short-term,2019,2024,-7.11,-1.46,weak decline,significant decrease
+England,Farmland,All,Woodpigeon,Columba palumbus,long-term,1970,2024,127.70,1.54,strong increase,significant increase
+England,Farmland,All,Woodpigeon,Columba palumbus,short-term,2019,2024,-1.95,-0.39,little change,not significant
+England,Farmland,All,Yellow Wagtail,Motacilla flava,long-term,1970,2024,-73.09,-2.40,strong decline,significant decrease
+England,Farmland,All,Yellow Wagtail,Motacilla flava,short-term,2019,2024,-25.16,-5.63,strong decline,significant decrease
+England,Farmland,All,Yellowhammer,Emberiza citrinella,long-term,1970,2024,-71.55,-2.30,strong decline,significant decrease
+England,Farmland,All,Yellowhammer,Emberiza citrinella,short-term,2019,2024,-18.09,-3.91,strong decline,significant decrease
+England,Farmland,Generalists,Greenfinch,Chloris chloris,long-term,1970,2024,-62.26,-1.79,strong decline,significant decrease
+England,Farmland,Generalists,Greenfinch,Chloris chloris,short-term,2019,2024,5.07,0.99,little change,not significant
+England,Farmland,Generalists,Jackdaw,Coloeus monedula,long-term,1970,2024,156.01,1.76,strong increase,significant increase
+England,Farmland,Generalists,Jackdaw,Coloeus monedula,short-term,2019,2024,0.16,0.03,little change,not significant
+England,Farmland,Generalists,Kestrel,Falco tinnunculus,long-term,1970,2024,-36.20,-0.83,weak decline,significant decrease
+England,Farmland,Generalists,Kestrel,Falco tinnunculus,short-term,2019,2024,-5.87,-1.20,weak decline,not significant
+England,Farmland,Generalists,Reed Bunting,Emberiza schoeniclus,long-term,1970,2024,-39.19,-0.92,weak decline,significant decrease
+England,Farmland,Generalists,Reed Bunting,Emberiza schoeniclus,short-term,2019,2024,-16.84,-3.62,strong decline,significant decrease
+England,Farmland,Generalists,Rook,Corvus frugilegus,long-term,1975,2024,10.36,0.20,little change,not significant
+England,Farmland,Generalists,Rook,Corvus frugilegus,short-term,2019,2024,-5.89,-1.21,weak decline,not significant
+England,Farmland,Generalists,Woodpigeon,Columba palumbus,long-term,1970,2024,127.70,1.54,strong increase,significant increase
+England,Farmland,Generalists,Woodpigeon,Columba palumbus,short-term,2019,2024,-1.95,-0.39,little change,not significant
+England,Farmland,Generalists,Yellow Wagtail,Motacilla flava,long-term,1970,2024,-73.09,-2.40,strong decline,significant decrease
+England,Farmland,Generalists,Yellow Wagtail,Motacilla flava,short-term,2019,2024,-25.16,-5.63,strong decline,significant decrease
+England,Farmland,Specialists,Corn Bunting,Emberiza calandra,long-term,1970,2024,-85.01,-3.45,strong decline,significant decrease
+England,Farmland,Specialists,Corn Bunting,Emberiza calandra,short-term,2019,2024,23.99,4.39,strong increase,significant increase
+England,Farmland,Specialists,Goldfinch,Carduelis carduelis,long-term,1970,2024,164.57,1.82,strong increase,significant increase
+England,Farmland,Specialists,Goldfinch,Carduelis carduelis,short-term,2019,2024,-6.91,-1.42,weak decline,significant decrease
+England,Farmland,Specialists,Grey Partridge,Perdix perdix,long-term,1970,2024,-93.53,-4.94,strong decline,significant decrease
+England,Farmland,Specialists,Grey Partridge,Perdix perdix,short-term,2019,2024,-13.83,-2.93,strong decline,not significant
+England,Farmland,Specialists,Lapwing,Vanellus vanellus,long-term,1970,2024,-64.49,-1.90,strong decline,significant decrease
+England,Farmland,Specialists,Lapwing,Vanellus vanellus,short-term,2019,2024,-20.44,-4.47,strong decline,significant decrease
+England,Farmland,Specialists,Linnet,Linaria cannabina,long-term,1970,2024,-64.32,-1.89,strong decline,significant decrease
+England,Farmland,Specialists,Linnet,Linaria cannabina,short-term,2019,2024,-0.53,-0.11,little change,not significant
+England,Farmland,Specialists,Skylark,Alauda arvensis,long-term,1970,2024,-55.06,-1.47,strong decline,significant decrease
+England,Farmland,Specialists,Skylark,Alauda arvensis,short-term,2019,2024,10.81,2.07,weak increase,significant increase
+England,Farmland,Specialists,Starling,Sturnus vulgaris,long-term,1970,2024,-90.44,-4.25,strong decline,significant decrease
+England,Farmland,Specialists,Starling,Sturnus vulgaris,short-term,2019,2024,-22.14,-4.88,strong decline,significant decrease
+England,Farmland,Specialists,Stock Dove,Columba oenas,long-term,1970,2024,169.52,1.85,strong increase,significant increase
+England,Farmland,Specialists,Stock Dove,Columba oenas,short-term,2019,2024,20.88,3.86,strong increase,significant increase
+England,Farmland,Specialists,Tree Sparrow,Passer montanus,long-term,1970,2024,-97.82,-6.84,strong decline,significant decrease
+England,Farmland,Specialists,Tree Sparrow,Passer montanus,short-term,2019,2024,-53.74,-14.29,strong decline,significant decrease
+England,Farmland,Specialists,Turtle Dove,Streptopelia turtur,long-term,1970,2024,-99.25,-8.66,strong decline,significant decrease
+England,Farmland,Specialists,Turtle Dove,Streptopelia turtur,short-term,2019,2024,-52.44,-13.81,strong decline,significant decrease
+England,Farmland,Specialists,Whitethroat,Curruca communis,long-term,1970,2024,-20.37,-0.42,little change,not significant
+England,Farmland,Specialists,Whitethroat,Curruca communis,short-term,2019,2024,-7.11,-1.46,weak decline,significant decrease
+England,Farmland,Specialists,Yellowhammer,Emberiza citrinella,long-term,1970,2024,-71.55,-2.30,strong decline,significant decrease
+England,Farmland,Specialists,Yellowhammer,Emberiza citrinella,short-term,2019,2024,-18.09,-3.91,strong decline,significant decrease
+England,Upland,All,Black Grouse,Lyrurus tetrix,long-term,1995,2024,5.27,0.18,little change,
+England,Upland,All,Black Grouse,Lyrurus tetrix,short-term,2019,2024,,,,
+England,Upland,All,Buzzard,Buteo buteo,long-term,1994,2024,-4.39,-0.15,little change,not significant
+England,Upland,All,Buzzard,Buteo buteo,short-term,2019,2024,-9.90,-2.06,weak decline,not significant
+England,Upland,All,Carrion Crow,Corvus corone,long-term,1994,2024,-16.75,-0.61,little change,not significant
+England,Upland,All,Carrion Crow,Corvus corone,short-term,2019,2024,-14.42,-3.07,strong decline,significant decrease
+England,Upland,All,Common Sandpiper,Actitis hypoleucos,long-term,1994,2024,-37.30,-1.54,weak decline,significant decrease
+England,Upland,All,Common Sandpiper,Actitis hypoleucos,short-term,2019,2024,-8.29,-1.72,weak decline,not significant
+England,Upland,All,Cuckoo,Cuculus canorus,long-term,1994,2024,7.51,0.24,little change,not significant
+England,Upland,All,Cuckoo,Cuculus canorus,short-term,2019,2024,-0.91,-0.18,little change,not significant
+England,Upland,All,Curlew,Numenius arquata,long-term,1994,2024,-9.58,-0.33,little change,not significant
+England,Upland,All,Curlew,Numenius arquata,short-term,2019,2024,-2.74,-0.55,little change,not significant
+England,Upland,All,Dipper,Cinclus cinclus,long-term,1994,2024,-34.01,-1.38,weak decline,significant decrease
+England,Upland,All,Dipper,Cinclus cinclus,short-term,2019,2024,-20.45,-4.47,strong decline,significant decrease
+England,Upland,All,Golden Plover,Pluvialis apricaria,long-term,1994,2024,-24.87,-0.95,little change,not significant
+England,Upland,All,Golden Plover,Pluvialis apricaria,short-term,2019,2024,-28.95,-6.61,strong decline,significant decrease
+England,Upland,All,Goosander,Mergus merganser,long-term,1994,2024,3.31,0.11,little change,not significant
+England,Upland,All,Goosander,Mergus merganser,short-term,2019,2024,7.98,1.55,weak increase,not significant
+England,Upland,All,Grey Wagtail,Motacilla cinerea,long-term,1994,2024,4.99,0.16,little change,not significant
+England,Upland,All,Grey Wagtail,Motacilla cinerea,short-term,2019,2024,-5.88,-1.21,weak decline,not significant
+England,Upland,All,Lapwing,Vanellus vanellus,long-term,1994,2024,-23.58,-0.89,little change,significant decrease
+England,Upland,All,Lapwing,Vanellus vanellus,short-term,2019,2024,-13.38,-2.83,strong decline,significant decrease
+England,Upland,All,Meadow Pipit,Anthus pratensis,long-term,1994,2024,-18.45,-0.68,little change,significant decrease
+England,Upland,All,Meadow Pipit,Anthus pratensis,short-term,2019,2024,-6.04,-1.24,weak decline,not significant
+England,Upland,All,Merlin,Falco columbarius,long-term,1994,2024,-21.80,-0.82,little change,
+England,Upland,All,Merlin,Falco columbarius,short-term,2019,2024,,,,
+England,Upland,All,Oystercatcher,Haematopus ostralegus,long-term,1994,2024,136.46,2.91,strong increase,significant increase
+England,Upland,All,Oystercatcher,Haematopus ostralegus,short-term,2019,2024,30.10,5.40,strong increase,significant increase
+England,Upland,All,Peregrine,Falco peregrinus,long-term,1994,2024,-79.28,-5.11,strong decline,significant decrease
+England,Upland,All,Peregrine,Falco peregrinus,short-term,2019,2024,16.19,3.05,strong increase,not significant
+England,Upland,All,Pied/White Wagtail,Motacilla alba,long-term,1994,2024,-25.61,-0.98,weak decline,not significant
+England,Upland,All,Pied/White Wagtail,Motacilla alba,short-term,2019,2024,-3.67,-0.75,little change,not significant
+England,Upland,All,Raven,Corvus corax,long-term,1994,2024,-30.50,-1.21,weak decline,not significant
+England,Upland,All,Raven,Corvus corax,short-term,2019,2024,-27.46,-6.22,strong decline,significant decrease
+England,Upland,All,Red Grouse,Lagopus scotica,long-term,1994,2024,-11.44,-0.40,little change,not significant
+England,Upland,All,Red Grouse,Lagopus scotica,short-term,2019,2024,-20.59,-4.51,strong decline,significant decrease
+England,Upland,All,Red Kite,Milvus milvus,long-term,1994,2024,441.50,5.79,strong increase,significant increase
+England,Upland,All,Red Kite,Milvus milvus,short-term,2019,2024,30.96,5.54,strong increase,significant increase
+England,Upland,All,Redshank,Tringa totanus,long-term,1994,2024,-53.46,-2.52,strong decline,significant decrease
+England,Upland,All,Redshank,Tringa totanus,short-term,2019,2024,-8.42,-1.74,weak decline,not significant
+England,Upland,All,Ring Ouzel,Turdus torquatus,long-term,1994,2024,-55.36,-2.65,strong decline,significant decrease
+England,Upland,All,Ring Ouzel,Turdus torquatus,short-term,2019,2024,-18.33,-3.97,strong decline,not significant
+England,Upland,All,Skylark,Alauda arvensis,long-term,1994,2024,6.07,0.20,little change,not significant
+England,Upland,All,Skylark,Alauda arvensis,short-term,2019,2024,21.39,3.95,strong increase,significant increase
+England,Upland,All,Snipe,Gallinago gallinago,long-term,1994,2024,19.92,0.61,little change,not significant
+England,Upland,All,Snipe,Gallinago gallinago,short-term,2019,2024,-19.19,-4.17,strong decline,significant decrease
+England,Upland,All,Stonechat,Saxicola rubicola,long-term,1994,2024,787.50,7.55,strong increase,significant increase
+England,Upland,All,Stonechat,Saxicola rubicola,short-term,2019,2024,78.01,12.22,strong increase,significant increase
+England,Upland,All,Twite,Linaria flavirostris,long-term,1999,2024,-66.48,-4.28,strong decline,
+England,Upland,All,Twite,Linaria flavirostris,short-term,2019,2024,,,,
+England,Upland,All,Wheatear,Oenanthe oenanthe,long-term,1994,2024,-47.34,-2.11,weak decline,significant decrease
+England,Upland,All,Wheatear,Oenanthe oenanthe,short-term,2019,2024,-10.93,-2.29,weak decline,not significant
+England,Upland,All,Whinchat,Saxicola rubetra,long-term,1994,2024,-71.48,-4.10,strong decline,significant decrease
+England,Upland,All,Whinchat,Saxicola rubetra,short-term,2019,2024,-44.58,-11.14,strong decline,not significant
+England,Upland,All,Wren,Troglodytes troglodytes,long-term,1994,2024,80.10,1.98,weak increase,significant increase
+England,Upland,All,Wren,Troglodytes troglodytes,short-term,2019,2024,26.28,4.78,strong increase,significant increase
+England,Upland,Generalists,Buzzard,Buteo buteo,long-term,1994,2024,-4.39,-0.15,little change,not significant
+England,Upland,Generalists,Buzzard,Buteo buteo,short-term,2019,2024,-9.90,-2.06,weak decline,not significant
+England,Upland,Generalists,Carrion Crow,Corvus corone,long-term,1994,2024,-16.75,-0.61,little change,not significant
+England,Upland,Generalists,Carrion Crow,Corvus corone,short-term,2019,2024,-14.42,-3.07,strong decline,significant decrease
+England,Upland,Generalists,Cuckoo,Cuculus canorus,long-term,1994,2024,7.51,0.24,little change,not significant
+England,Upland,Generalists,Cuckoo,Cuculus canorus,short-term,2019,2024,-0.91,-0.18,little change,not significant
+England,Upland,Generalists,Lapwing,Vanellus vanellus,long-term,1994,2024,-23.58,-0.89,little change,significant decrease
+England,Upland,Generalists,Lapwing,Vanellus vanellus,short-term,2019,2024,-13.38,-2.83,strong decline,significant decrease
+England,Upland,Generalists,Oystercatcher,Haematopus ostralegus,long-term,1994,2024,136.46,2.91,strong increase,significant increase
+England,Upland,Generalists,Oystercatcher,Haematopus ostralegus,short-term,2019,2024,30.10,5.40,strong increase,significant increase
+England,Upland,Generalists,Peregrine,Falco peregrinus,long-term,1994,2024,-79.28,-5.11,strong decline,significant decrease
+England,Upland,Generalists,Peregrine,Falco peregrinus,short-term,2019,2024,16.19,3.05,strong increase,not significant
+England,Upland,Generalists,Pied/White Wagtail,Motacilla alba,long-term,1994,2024,-25.61,-0.98,weak decline,not significant
+England,Upland,Generalists,Pied/White Wagtail,Motacilla alba,short-term,2019,2024,-3.67,-0.75,little change,not significant
+England,Upland,Generalists,Red Kite,Milvus milvus,long-term,1994,2024,441.50,5.79,strong increase,significant increase
+England,Upland,Generalists,Red Kite,Milvus milvus,short-term,2019,2024,30.96,5.54,strong increase,significant increase
+England,Upland,Generalists,Redshank,Tringa totanus,long-term,1994,2024,-53.46,-2.52,strong decline,significant decrease
+England,Upland,Generalists,Redshank,Tringa totanus,short-term,2019,2024,-8.42,-1.74,weak decline,not significant
+England,Upland,Generalists,Skylark,Alauda arvensis,long-term,1994,2024,6.07,0.20,little change,not significant
+England,Upland,Generalists,Skylark,Alauda arvensis,short-term,2019,2024,21.39,3.95,strong increase,significant increase
+England,Upland,Generalists,Stonechat,Saxicola rubicola,long-term,1994,2024,787.50,7.55,strong increase,significant increase
+England,Upland,Generalists,Stonechat,Saxicola rubicola,short-term,2019,2024,78.01,12.22,strong increase,significant increase
+England,Upland,Generalists,Wren,Troglodytes troglodytes,long-term,1994,2024,80.10,1.98,weak increase,significant increase
+England,Upland,Generalists,Wren,Troglodytes troglodytes,short-term,2019,2024,26.28,4.78,strong increase,significant increase
+England,Upland,Specialists,Black Grouse,Lyrurus tetrix,long-term,1995,2024,5.27,0.18,little change,
+England,Upland,Specialists,Black Grouse,Lyrurus tetrix,short-term,2019,2024,,,,
+England,Upland,Specialists,Curlew,Numenius arquata,long-term,1994,2024,-9.58,-0.33,little change,not significant
+England,Upland,Specialists,Curlew,Numenius arquata,short-term,2019,2024,-2.74,-0.55,little change,not significant
+England,Upland,Specialists,Golden Plover,Pluvialis apricaria,long-term,1994,2024,-24.87,-0.95,little change,not significant
+England,Upland,Specialists,Golden Plover,Pluvialis apricaria,short-term,2019,2024,-28.95,-6.61,strong decline,significant decrease
+England,Upland,Specialists,Meadow Pipit,Anthus pratensis,long-term,1994,2024,-18.45,-0.68,little change,significant decrease
+England,Upland,Specialists,Meadow Pipit,Anthus pratensis,short-term,2019,2024,-6.04,-1.24,weak decline,not significant
+England,Upland,Specialists,Merlin,Falco columbarius,long-term,1994,2024,-21.80,-0.82,little change,
+England,Upland,Specialists,Merlin,Falco columbarius,short-term,2019,2024,,,,
+England,Upland,Specialists,Raven,Corvus corax,long-term,1994,2024,-30.50,-1.21,weak decline,not significant
+England,Upland,Specialists,Raven,Corvus corax,short-term,2019,2024,-27.46,-6.22,strong decline,significant decrease
+England,Upland,Specialists,Red Grouse,Lagopus scotica,long-term,1994,2024,-11.44,-0.40,little change,not significant
+England,Upland,Specialists,Red Grouse,Lagopus scotica,short-term,2019,2024,-20.59,-4.51,strong decline,significant decrease
+England,Upland,Specialists,Ring Ouzel,Turdus torquatus,long-term,1994,2024,-55.36,-2.65,strong decline,significant decrease
+England,Upland,Specialists,Ring Ouzel,Turdus torquatus,short-term,2019,2024,-18.33,-3.97,strong decline,not significant
+England,Upland,Specialists,Snipe,Gallinago gallinago,long-term,1994,2024,19.92,0.61,little change,not significant
+England,Upland,Specialists,Snipe,Gallinago gallinago,short-term,2019,2024,-19.19,-4.17,strong decline,significant decrease
+England,Upland,Specialists,Twite,Linaria flavirostris,long-term,1999,2024,-66.48,-4.28,strong decline,
+England,Upland,Specialists,Twite,Linaria flavirostris,short-term,2019,2024,,,,
+England,Upland,Specialists,Wheatear,Oenanthe oenanthe,long-term,1994,2024,-47.34,-2.11,weak decline,significant decrease
+England,Upland,Specialists,Wheatear,Oenanthe oenanthe,short-term,2019,2024,-10.93,-2.29,weak decline,not significant
+England,Upland,Specialists,Whinchat,Saxicola rubetra,long-term,1994,2024,-71.48,-4.10,strong decline,significant decrease
+England,Upland,Specialists,Whinchat,Saxicola rubetra,short-term,2019,2024,-44.58,-11.14,strong decline,not significant
+England,Wetland,All,Cetti's Warbler,Cettia cetti,long-term,1988,2024,1275.47,7.55,strong increase,significant increase
+England,Wetland,All,Cetti's Warbler,Cettia cetti,short-term,2019,2024,50.80,8.56,strong increase,significant increase
+England,Wetland,All,Common Sandpiper,Actitis hypoleucos,long-term,1975,2024,-43.81,-1.17,weak decline,significant decrease
+England,Wetland,All,Common Sandpiper,Actitis hypoleucos,short-term,2019,2024,-8.29,-1.72,weak decline,not significant
+England,Wetland,All,Coot,Fulica atra,long-term,1975,2024,19.59,0.37,little change,not significant
+England,Wetland,All,Coot,Fulica atra,short-term,2019,2024,-16.35,-3.51,strong decline,significant decrease
+England,Wetland,All,Curlew,Numenius arquata,long-term,1979,2024,-8.73,-0.20,little change,not significant
+England,Wetland,All,Curlew,Numenius arquata,short-term,2019,2024,-6.86,-1.41,weak decline,not significant
+England,Wetland,All,Dipper,Cinclus cinclus,long-term,1975,2024,-50.08,-1.41,strong decline,significant decrease
+England,Wetland,All,Dipper,Cinclus cinclus,short-term,2019,2024,-20.45,-4.47,strong decline,significant decrease
+England,Wetland,All,Goosander,Mergus merganser,long-term,1980,2024,61.99,1.10,weak increase,not significant
+England,Wetland,All,Goosander,Mergus merganser,short-term,2019,2024,7.98,1.55,weak increase,not significant
+England,Wetland,All,Great Crested Grebe,Podiceps cristatus,long-term,1994,2024,-35.89,-1.47,weak decline,significant decrease
+England,Wetland,All,Great Crested Grebe,Podiceps cristatus,short-term,2019,2024,-20.38,-4.45,strong decline,significant decrease
+England,Wetland,All,Grey Heron,Ardea cinerea,long-term,1975,2024,-18.23,-0.41,little change,significant decrease
+England,Wetland,All,Grey Heron,Ardea cinerea,short-term,2019,2024,0.68,0.14,little change,significant increase
+England,Wetland,All,Grey Wagtail,Motacilla cinerea,long-term,1975,2024,-25.92,-0.61,weak decline,significant decrease
+England,Wetland,All,Grey Wagtail,Motacilla cinerea,short-term,2019,2024,-5.88,-1.21,weak decline,not significant
+England,Wetland,All,Kingfisher,Alcedo atthis,long-term,1975,2024,-29.91,-0.72,weak decline,not significant
+England,Wetland,All,Kingfisher,Alcedo atthis,short-term,2019,2024,-8.18,-1.69,weak decline,not significant
+England,Wetland,All,Lapwing,Vanellus vanellus,long-term,1979,2024,-49.58,-1.51,weak decline,significant decrease
+England,Wetland,All,Lapwing,Vanellus vanellus,short-term,2019,2024,-24.27,-5.41,strong decline,significant decrease
+England,Wetland,All,Little Egret,Egretta garzetta,long-term,2004,2024,337.22,7.66,strong increase,significant increase
+England,Wetland,All,Little Egret,Egretta garzetta,short-term,2019,2024,23.42,4.30,strong increase,significant increase
+England,Wetland,All,Little Grebe,Tachybaptus ruficollis,long-term,1975,2024,-27.36,-0.65,weak decline,not significant
+England,Wetland,All,Little Grebe,Tachybaptus ruficollis,short-term,2019,2024,-14.83,-3.16,strong decline,not significant
+England,Wetland,All,Mallard,Anas platyrhynchos,long-term,1975,2024,107.06,1.50,strong increase,significant increase
+England,Wetland,All,Mallard,Anas platyrhynchos,short-term,2019,2024,-6.98,-1.44,weak decline,significant decrease
+England,Wetland,All,Moorhen,Gallinula chloropus,long-term,1975,2024,-36.32,-0.92,weak decline,significant decrease
+England,Wetland,All,Moorhen,Gallinula chloropus,short-term,2019,2024,-12.56,-2.65,weak decline,significant decrease
+England,Wetland,All,Mute Swan,Cygnus olor,long-term,1975,2024,69.50,1.08,weak increase,significant increase
+England,Wetland,All,Mute Swan,Cygnus olor,short-term,2019,2024,-7.49,-1.54,weak decline,not significant
+England,Wetland,All,Oystercatcher,Haematopus ostralegus,long-term,1975,2024,214.64,2.37,strong increase,significant increase
+England,Wetland,All,Oystercatcher,Haematopus ostralegus,short-term,2019,2024,16.48,3.10,strong increase,significant increase
+England,Wetland,All,Redshank,Tringa totanus,long-term,1975,2024,-62.74,-1.99,strong decline,significant decrease
+England,Wetland,All,Redshank,Tringa totanus,short-term,2019,2024,-6.80,-1.40,weak decline,not significant
+England,Wetland,All,Reed Bunting,Emberiza schoeniclus,long-term,1975,2024,-71.98,-2.56,strong decline,significant decrease
+England,Wetland,All,Reed Bunting,Emberiza schoeniclus,short-term,2019,2024,-18.60,-4.03,strong decline,significant decrease
+England,Wetland,All,Reed Warbler,Acrocephalus scirpaceus,long-term,1980,2024,73.38,1.26,weak increase,significant increase
+England,Wetland,All,Reed Warbler,Acrocephalus scirpaceus,short-term,2019,2024,9.65,1.86,weak increase,not significant
+England,Wetland,All,Sand Martin,Riparia riparia,long-term,1977,2024,-6.06,-0.13,little change,not significant
+England,Wetland,All,Sand Martin,Riparia riparia,short-term,2019,2024,1.01,0.20,little change,not significant
+England,Wetland,All,Sedge Warbler,Acrocephalus schoenobaenus,long-term,1975,2024,-54.31,-1.59,strong decline,significant decrease
+England,Wetland,All,Sedge Warbler,Acrocephalus schoenobaenus,short-term,2019,2024,8.73,1.69,weak increase,not significant
+England,Wetland,All,Snipe,Gallinago gallinago,long-term,1975,2024,-60.21,-1.86,strong decline,significant decrease
+England,Wetland,All,Snipe,Gallinago gallinago,short-term,2019,2024,-28.64,-6.53,strong decline,significant decrease
+England,Wetland,All,Teal,Anas crecca,long-term,1994,2024,137.81,2.93,strong increase,not significant
+England,Wetland,All,Teal,Anas crecca,short-term,2019,2024,-13.34,-2.82,strong decline,not significant
+England,Wetland,All,Tufted Duck,Aythya fuligula,long-term,1975,2024,109.84,1.52,strong increase,not significant
+England,Wetland,All,Tufted Duck,Aythya fuligula,short-term,2019,2024,-11.41,-2.39,weak decline,significant decrease
+England,Wetland,All,Yellow Wagtail,Motacilla flava,long-term,1975,2024,-96.58,-6.66,strong decline,significant decrease
+England,Wetland,All,Yellow Wagtail,Motacilla flava,short-term,2019,2024,-12.30,-2.59,weak decline,not significant
+England,Wetland,Wetmeadow,Curlew,Numenius arquata,long-term,1979,2024,-8.73,-0.20,little change,not significant
+England,Wetland,Wetmeadow,Curlew,Numenius arquata,short-term,2019,2024,-6.86,-1.41,weak decline,not significant
+England,Wetland,Wetmeadow,Lapwing,Vanellus vanellus,long-term,1979,2024,-49.58,-1.51,weak decline,significant decrease
+England,Wetland,Wetmeadow,Lapwing,Vanellus vanellus,short-term,2019,2024,-24.27,-5.41,strong decline,significant decrease
+England,Wetland,Wetmeadow,Little Egret,Egretta garzetta,long-term,2004,2024,337.22,7.66,strong increase,significant increase
+England,Wetland,Wetmeadow,Little Egret,Egretta garzetta,short-term,2019,2024,23.42,4.30,strong increase,significant increase
+England,Wetland,Wetmeadow,Mute Swan,Cygnus olor,long-term,1975,2024,69.50,1.08,weak increase,significant increase
+England,Wetland,Wetmeadow,Mute Swan,Cygnus olor,short-term,2019,2024,-7.49,-1.54,weak decline,not significant
+England,Wetland,Wetmeadow,Redshank,Tringa totanus,long-term,1975,2024,-62.74,-1.99,strong decline,significant decrease
+England,Wetland,Wetmeadow,Redshank,Tringa totanus,short-term,2019,2024,-6.80,-1.40,weak decline,not significant
+England,Wetland,Wetmeadow,Snipe,Gallinago gallinago,long-term,1975,2024,-60.21,-1.86,strong decline,significant decrease
+England,Wetland,Wetmeadow,Snipe,Gallinago gallinago,short-term,2019,2024,-28.64,-6.53,strong decline,significant decrease
+England,Wetland,Wetmeadow,Teal,Anas crecca,long-term,1994,2024,137.81,2.93,strong increase,not significant
+England,Wetland,Wetmeadow,Teal,Anas crecca,short-term,2019,2024,-13.34,-2.82,strong decline,not significant
+England,Wetland,Wetmeadow,Yellow Wagtail,Motacilla flava,long-term,1975,2024,-96.58,-6.66,strong decline,significant decrease
+England,Wetland,Wetmeadow,Yellow Wagtail,Motacilla flava,short-term,2019,2024,-12.30,-2.59,weak decline,not significant
+England,Wintering waterbirds,All,Avocet,Recurvirostra avosetta,long-term,1989,2023,1414.29,8.32,strong increase,
+England,Wintering waterbirds,All,Avocet,Recurvirostra avosetta,short-term,2018,2023,12.77,2.43,weak increase,
+England,Wintering waterbirds,All,Bar-tailed Godwit,Limosa lapponica,long-term,1975,2023,7.37,0.15,little change,
+England,Wintering waterbirds,All,Bar-tailed Godwit,Limosa lapponica,short-term,2018,2023,9.68,1.86,weak increase,
+England,Wintering waterbirds,All,Bewick's Swan,Cygnus columbianus,long-term,1975,2023,-90.76,-4.84,strong decline,
+England,Wintering waterbirds,All,Bewick's Swan,Cygnus columbianus,short-term,2018,2023,-65.00,-18.94,strong decline,
+England,Wintering waterbirds,All,Black-tailed Godwit,Limosa limosa,long-term,1975,2023,977.78,5.08,strong increase,
+England,Wintering waterbirds,All,Black-tailed Godwit,Limosa limosa,short-term,2018,2023,15.48,2.92,strong increase,
+England,Wintering waterbirds,All,Brent Goose (Dark-bellied - bernicla),Branta bernicla bernicla,long-term,1975,2023,127.91,1.73,strong increase,
+England,Wintering waterbirds,All,Brent Goose (Dark-bellied - bernicla),Branta bernicla bernicla,short-term,2018,2023,-4.85,-0.99,little change,
+England,Wintering waterbirds,All,Brent Goose (Svalbard Light-bellied),Branta bernicla hrota (Svalbard),long-term,1975,2023,1600.00,6.08,strong increase,
+England,Wintering waterbirds,All,Brent Goose (Svalbard Light-bellied),Branta bernicla hrota (Svalbard),short-term,2018,2023,20.00,3.71,strong increase,
+England,Wintering waterbirds,All,Coot,Fulica atra,long-term,1985,2023,-5.71,-0.15,little change,
+England,Wintering waterbirds,All,Coot,Fulica atra,short-term,2018,2023,-4.81,-0.98,little change,
+England,Wintering waterbirds,All,Cormorant,Phalacrocorax carbo,long-term,1988,2023,155.26,2.71,strong increase,
+England,Wintering waterbirds,All,Cormorant,Phalacrocorax carbo,short-term,2018,2023,2.11,0.42,little change,
+England,Wintering waterbirds,All,Curlew,Numenius arquata,long-term,1975,2023,-22.39,-0.53,little change,
+England,Wintering waterbirds,All,Curlew,Numenius arquata,short-term,2018,2023,-12.61,-2.66,weak decline,
+England,Wintering waterbirds,All,Dunlin,Calidris alpina,long-term,1975,2023,-34.04,-0.86,weak decline,
+England,Wintering waterbirds,All,Dunlin,Calidris alpina,short-term,2018,2023,19.23,3.58,strong increase,
+England,Wintering waterbirds,All,Eider (except Shetland),Somateria mollissima (GB except Shetland),long-term,1989,2023,-61.99,-2.80,strong decline,
+England,Wintering waterbirds,All,Eider (except Shetland),Somateria mollissima (GB except Shetland),short-term,2018,2023,13.74,2.61,weak increase,
+England,Wintering waterbirds,All,Gadwall,Mareca strepera,long-term,1975,2023,1400.00,5.80,strong increase,
+England,Wintering waterbirds,All,Gadwall,Mareca strepera,short-term,2018,2023,1.94,0.39,little change,
+England,Wintering waterbirds,All,Golden Plover,Pluvialis apricaria,long-term,1975,2023,200.00,2.32,strong increase,
+England,Wintering waterbirds,All,Golden Plover,Pluvialis apricaria,short-term,2018,2023,-13.16,-2.78,weak decline,
+England,Wintering waterbirds,All,Goldeneye,Bucephala clangula,long-term,1975,2023,18.28,0.35,little change,
+England,Wintering waterbirds,All,Goldeneye,Bucephala clangula,short-term,2018,2023,-7.56,-1.56,weak decline,
+England,Wintering waterbirds,All,Goosander,Mergus merganser,long-term,1975,2023,121.57,1.67,strong increase,
+England,Wintering waterbirds,All,Goosander,Mergus merganser,short-term,2018,2023,-4.24,-0.86,little change,
+England,Wintering waterbirds,All,Great Crested Grebe,Podiceps cristatus,long-term,1985,2023,25.88,0.61,little change,
+England,Wintering waterbirds,All,Great Crested Grebe,Podiceps cristatus,short-term,2018,2023,-15.75,-3.37,strong decline,
+England,Wintering waterbirds,All,Grey Plover,Pluvialis squatarola,long-term,1975,2023,175.61,2.13,strong increase,
+England,Wintering waterbirds,All,Grey Plover,Pluvialis squatarola,short-term,2018,2023,5.61,1.10,little change,
+England,Wintering waterbirds,All,Greylag Goose (British/Irish),Anser anser (British/Irish),long-term,1975,2023,2625.00,7.13,strong increase,
+England,Wintering waterbirds,All,Greylag Goose (British/Irish),Anser anser (British/Irish),short-term,2018,2023,3.81,0.75,little change,
+England,Wintering waterbirds,All,Knot,Calidris canutus,long-term,1975,2023,52.38,0.88,weak increase,
+England,Wintering waterbirds,All,Knot,Calidris canutus,short-term,2018,2023,4.35,0.85,little change,
+England,Wintering waterbirds,All,Lapwing,Vanellus vanellus,long-term,1975,2023,93.62,1.39,weak increase,
+England,Wintering waterbirds,All,Lapwing,Vanellus vanellus,short-term,2018,2023,-6.19,-1.27,weak decline,
+England,Wintering waterbirds,All,Little Grebe,Tachybaptus ruficollis,long-term,1989,2023,117.78,2.32,strong increase,
+England,Wintering waterbirds,All,Little Grebe,Tachybaptus ruficollis,short-term,2018,2023,-3.92,-0.80,little change,
+England,Wintering waterbirds,All,Mallard,Anas platyrhynchos,long-term,1975,2023,-32.41,-0.81,weak decline,
+England,Wintering waterbirds,All,Mallard,Anas platyrhynchos,short-term,2018,2023,-5.77,-1.18,weak decline,
+England,Wintering waterbirds,All,Mute Swan,Cygnus olor,long-term,1975,2023,176.32,2.14,strong increase,
+England,Wintering waterbirds,All,Mute Swan,Cygnus olor,short-term,2018,2023,-10.26,-2.14,weak decline,
+England,Wintering waterbirds,All,Oystercatcher,Haematopus ostralegus,long-term,1975,2023,-0.92,-0.02,little change,
+England,Wintering waterbirds,All,Oystercatcher,Haematopus ostralegus,short-term,2018,2023,6.93,1.35,weak increase,
+England,Wintering waterbirds,All,Pink-footed Goose,Anser brachyrhynchus,long-term,1975,2023,445.00,3.60,strong increase,
+England,Wintering waterbirds,All,Pink-footed Goose,Anser brachyrhynchus,short-term,2018,2023,12.37,2.36,weak increase,
+England,Wintering waterbirds,All,Pintail,Anas acuta,long-term,1975,2023,-12.93,-0.29,little change,
+England,Wintering waterbirds,All,Pintail,Anas acuta,short-term,2018,2023,27.85,5.04,strong increase,
+England,Wintering waterbirds,All,Pochard,Aythya ferina,long-term,1975,2023,-52.38,-1.53,strong decline,
+England,Wintering waterbirds,All,Pochard,Aythya ferina,short-term,2018,2023,-5.26,-1.08,little change,
+England,Wintering waterbirds,All,Purple Sandpiper,Calidris maritima,long-term,1975,2023,15.38,0.30,little change,
+England,Wintering waterbirds,All,Purple Sandpiper,Calidris maritima,short-term,2018,2023,20.00,3.71,strong increase,
+England,Wintering waterbirds,All,Red-breasted Merganser,Mergus serrator,long-term,1975,2023,-18.12,-0.42,little change,
+England,Wintering waterbirds,All,Red-breasted Merganser,Mergus serrator,short-term,2018,2023,-16.91,-3.64,strong decline,
+England,Wintering waterbirds,All,Redshank,Tringa totanus,long-term,1975,2023,16.48,0.32,little change,
+England,Wintering waterbirds,All,Redshank,Tringa totanus,short-term,2018,2023,-0.93,-0.19,little change,
+England,Wintering waterbirds,All,Ringed Plover,Charadrius hiaticula,long-term,1975,2023,-47.96,-1.35,weak decline,
+England,Wintering waterbirds,All,Ringed Plover,Charadrius hiaticula,short-term,2018,2023,2.00,0.40,little change,
+England,Wintering waterbirds,All,Sanderling,Calidris alba,long-term,1975,2023,112.77,1.59,strong increase,
+England,Wintering waterbirds,All,Sanderling,Calidris alba,short-term,2018,2023,12.36,2.36,weak increase,
+England,Wintering waterbirds,All,Scaup,Aythya marila,long-term,1975,2023,-88.25,-4.36,strong decline,
+England,Wintering waterbirds,All,Scaup,Aythya marila,short-term,2018,2023,-40.71,-9.93,strong decline,
+England,Wintering waterbirds,All,Shelduck,Tadorna tadorna,long-term,1975,2023,23.29,0.44,little change,
+England,Wintering waterbirds,All,Shelduck,Tadorna tadorna,short-term,2018,2023,2.27,0.45,little change,
+England,Wintering waterbirds,All,Shoveler,Spatula clypeata,long-term,1975,2023,184.38,2.20,strong increase,
+England,Wintering waterbirds,All,Shoveler,Spatula clypeata,short-term,2018,2023,24.66,4.51,strong increase,
+England,Wintering waterbirds,All,Teal,Anas crecca,long-term,1975,2023,151.22,1.94,strong increase,
+England,Wintering waterbirds,All,Teal,Anas crecca,short-term,2018,2023,8.42,1.63,weak increase,
+England,Wintering waterbirds,All,Tufted Duck,Aythya fuligula,long-term,1975,2023,47.83,0.82,weak increase,
+England,Wintering waterbirds,All,Tufted Duck,Aythya fuligula,short-term,2018,2023,-8.11,-1.68,weak decline,
+England,Wintering waterbirds,All,Turnstone,Arenaria interpres,long-term,1975,2023,31.40,0.57,little change,
+England,Wintering waterbirds,All,Turnstone,Arenaria interpres,short-term,2018,2023,11.88,2.27,weak increase,
+England,Wintering waterbirds,All,White-fronted Goose (European - albifrons),Anser albifrons albifrons,long-term,1975,2023,-76.47,-2.97,strong decline,
+England,Wintering waterbirds,All,White-fronted Goose (European - albifrons),Anser albifrons albifrons,short-term,2018,2023,-6.67,-1.37,weak decline,
+England,Wintering waterbirds,All,Whooper Swan,Cygnus cygnus,long-term,1975,2023,2175.00,6.73,strong increase,
+England,Wintering waterbirds,All,Whooper Swan,Cygnus cygnus,short-term,2018,2023,12.35,2.36,weak increase,
+England,Wintering waterbirds,All,Wigeon,Mareca penelope,long-term,1975,2023,108.70,1.54,strong increase,
+England,Wintering waterbirds,All,Wigeon,Mareca penelope,short-term,2018,2023,0.00,0.00,little change,
+England,Wintering waterbirds,Waders,Avocet,Recurvirostra avosetta,long-term,1989,2023,1414.29,8.32,strong increase,
+England,Wintering waterbirds,Waders,Avocet,Recurvirostra avosetta,short-term,2018,2023,12.77,2.43,weak increase,
+England,Wintering waterbirds,Waders,Bar-tailed Godwit,Limosa lapponica,long-term,1975,2023,7.37,0.15,little change,
+England,Wintering waterbirds,Waders,Bar-tailed Godwit,Limosa lapponica,short-term,2018,2023,9.68,1.86,weak increase,
+England,Wintering waterbirds,Waders,Black-tailed Godwit,Limosa limosa,long-term,1975,2023,977.78,5.08,strong increase,
+England,Wintering waterbirds,Waders,Black-tailed Godwit,Limosa limosa,short-term,2018,2023,15.48,2.92,strong increase,
+England,Wintering waterbirds,Waders,Curlew,Numenius arquata,long-term,1975,2023,-22.39,-0.53,little change,
+England,Wintering waterbirds,Waders,Curlew,Numenius arquata,short-term,2018,2023,-12.61,-2.66,weak decline,
+England,Wintering waterbirds,Waders,Dunlin,Calidris alpina,long-term,1975,2023,-34.04,-0.86,weak decline,
+England,Wintering waterbirds,Waders,Dunlin,Calidris alpina,short-term,2018,2023,19.23,3.58,strong increase,
+England,Wintering waterbirds,Waders,Golden Plover,Pluvialis apricaria,long-term,1975,2023,200.00,2.32,strong increase,
+England,Wintering waterbirds,Waders,Golden Plover,Pluvialis apricaria,short-term,2018,2023,-13.16,-2.78,weak decline,
+England,Wintering waterbirds,Waders,Grey Plover,Pluvialis squatarola,long-term,1975,2023,175.61,2.13,strong increase,
+England,Wintering waterbirds,Waders,Grey Plover,Pluvialis squatarola,short-term,2018,2023,5.61,1.10,little change,
+England,Wintering waterbirds,Waders,Knot,Calidris canutus,long-term,1975,2023,52.38,0.88,weak increase,
+England,Wintering waterbirds,Waders,Knot,Calidris canutus,short-term,2018,2023,4.35,0.85,little change,
+England,Wintering waterbirds,Waders,Lapwing,Vanellus vanellus,long-term,1975,2023,93.62,1.39,weak increase,
+England,Wintering waterbirds,Waders,Lapwing,Vanellus vanellus,short-term,2018,2023,-6.19,-1.27,weak decline,
+England,Wintering waterbirds,Waders,Oystercatcher,Haematopus ostralegus,long-term,1975,2023,-0.92,-0.02,little change,
+England,Wintering waterbirds,Waders,Oystercatcher,Haematopus ostralegus,short-term,2018,2023,6.93,1.35,weak increase,
+England,Wintering waterbirds,Waders,Purple Sandpiper,Calidris maritima,long-term,1975,2023,15.38,0.30,little change,
+England,Wintering waterbirds,Waders,Purple Sandpiper,Calidris maritima,short-term,2018,2023,20.00,3.71,strong increase,
+England,Wintering waterbirds,Waders,Redshank,Tringa totanus,long-term,1975,2023,16.48,0.32,little change,
+England,Wintering waterbirds,Waders,Redshank,Tringa totanus,short-term,2018,2023,-0.93,-0.19,little change,
+England,Wintering waterbirds,Waders,Ringed Plover,Charadrius hiaticula,long-term,1975,2023,-47.96,-1.35,weak decline,
+England,Wintering waterbirds,Waders,Ringed Plover,Charadrius hiaticula,short-term,2018,2023,2.00,0.40,little change,
+England,Wintering waterbirds,Waders,Sanderling,Calidris alba,long-term,1975,2023,112.77,1.59,strong increase,
+England,Wintering waterbirds,Waders,Sanderling,Calidris alba,short-term,2018,2023,12.36,2.36,weak increase,
+England,Wintering waterbirds,Waders,Turnstone,Arenaria interpres,long-term,1975,2023,31.40,0.57,little change,
+England,Wintering waterbirds,Waders,Turnstone,Arenaria interpres,short-term,2018,2023,11.88,2.27,weak increase,
+England,Wintering waterbirds,Wildfowl,Bewick's Swan,Cygnus columbianus,long-term,1975,2023,-90.76,-4.84,strong decline,
+England,Wintering waterbirds,Wildfowl,Bewick's Swan,Cygnus columbianus,short-term,2018,2023,-65.00,-18.94,strong decline,
+England,Wintering waterbirds,Wildfowl,Brent Goose (Dark-bellied - bernicla),Branta bernicla bernicla,long-term,1975,2023,127.91,1.73,strong increase,
+England,Wintering waterbirds,Wildfowl,Brent Goose (Dark-bellied - bernicla),Branta bernicla bernicla,short-term,2018,2023,-4.85,-0.99,little change,
+England,Wintering waterbirds,Wildfowl,Brent Goose (Svalbard Light-bellied),Branta bernicla hrota (Svalbard),long-term,1975,2023,1600.00,6.08,strong increase,
+England,Wintering waterbirds,Wildfowl,Brent Goose (Svalbard Light-bellied),Branta bernicla hrota (Svalbard),short-term,2018,2023,20.00,3.71,strong increase,
+England,Wintering waterbirds,Wildfowl,Coot,Fulica atra,long-term,1985,2023,-5.71,-0.15,little change,
+England,Wintering waterbirds,Wildfowl,Coot,Fulica atra,short-term,2018,2023,-4.81,-0.98,little change,
+England,Wintering waterbirds,Wildfowl,Cormorant,Phalacrocorax carbo,long-term,1988,2023,155.26,2.71,strong increase,
+England,Wintering waterbirds,Wildfowl,Cormorant,Phalacrocorax carbo,short-term,2018,2023,2.11,0.42,little change,
+England,Wintering waterbirds,Wildfowl,Eider (except Shetland),Somateria mollissima (GB except Shetland),long-term,1989,2023,-61.99,-2.80,strong decline,
+England,Wintering waterbirds,Wildfowl,Eider (except Shetland),Somateria mollissima (GB except Shetland),short-term,2018,2023,13.74,2.61,weak increase,
+England,Wintering waterbirds,Wildfowl,Gadwall,Mareca strepera,long-term,1975,2023,1400.00,5.80,strong increase,
+England,Wintering waterbirds,Wildfowl,Gadwall,Mareca strepera,short-term,2018,2023,1.94,0.39,little change,
+England,Wintering waterbirds,Wildfowl,Goldeneye,Bucephala clangula,long-term,1975,2023,18.28,0.35,little change,
+England,Wintering waterbirds,Wildfowl,Goldeneye,Bucephala clangula,short-term,2018,2023,-7.56,-1.56,weak decline,
+England,Wintering waterbirds,Wildfowl,Goosander,Mergus merganser,long-term,1975,2023,121.57,1.67,strong increase,
+England,Wintering waterbirds,Wildfowl,Goosander,Mergus merganser,short-term,2018,2023,-4.24,-0.86,little change,
+England,Wintering waterbirds,Wildfowl,Great Crested Grebe,Podiceps cristatus,long-term,1985,2023,25.88,0.61,little change,
+England,Wintering waterbirds,Wildfowl,Great Crested Grebe,Podiceps cristatus,short-term,2018,2023,-15.75,-3.37,strong decline,
+England,Wintering waterbirds,Wildfowl,Greylag Goose (British/Irish),Anser anser (British/Irish),long-term,1975,2023,2625.00,7.13,strong increase,
+England,Wintering waterbirds,Wildfowl,Greylag Goose (British/Irish),Anser anser (British/Irish),short-term,2018,2023,3.81,0.75,little change,
+England,Wintering waterbirds,Wildfowl,Little Grebe,Tachybaptus ruficollis,long-term,1989,2023,117.78,2.32,strong increase,
+England,Wintering waterbirds,Wildfowl,Little Grebe,Tachybaptus ruficollis,short-term,2018,2023,-3.92,-0.80,little change,
+England,Wintering waterbirds,Wildfowl,Mallard,Anas platyrhynchos,long-term,1975,2023,-32.41,-0.81,weak decline,
+England,Wintering waterbirds,Wildfowl,Mallard,Anas platyrhynchos,short-term,2018,2023,-5.77,-1.18,weak decline,
+England,Wintering waterbirds,Wildfowl,Mute Swan,Cygnus olor,long-term,1975,2023,176.32,2.14,strong increase,
+England,Wintering waterbirds,Wildfowl,Mute Swan,Cygnus olor,short-term,2018,2023,-10.26,-2.14,weak decline,
+England,Wintering waterbirds,Wildfowl,Pink-footed Goose,Anser brachyrhynchus,long-term,1975,2023,445.00,3.60,strong increase,
+England,Wintering waterbirds,Wildfowl,Pink-footed Goose,Anser brachyrhynchus,short-term,2018,2023,12.37,2.36,weak increase,
+England,Wintering waterbirds,Wildfowl,Pintail,Anas acuta,long-term,1975,2023,-12.93,-0.29,little change,
+England,Wintering waterbirds,Wildfowl,Pintail,Anas acuta,short-term,2018,2023,27.85,5.04,strong increase,
+England,Wintering waterbirds,Wildfowl,Pochard,Aythya ferina,long-term,1975,2023,-52.38,-1.53,strong decline,
+England,Wintering waterbirds,Wildfowl,Pochard,Aythya ferina,short-term,2018,2023,-5.26,-1.08,little change,
+England,Wintering waterbirds,Wildfowl,Red-breasted Merganser,Mergus serrator,long-term,1975,2023,-18.12,-0.42,little change,
+England,Wintering waterbirds,Wildfowl,Red-breasted Merganser,Mergus serrator,short-term,2018,2023,-16.91,-3.64,strong decline,
+England,Wintering waterbirds,Wildfowl,Scaup,Aythya marila,long-term,1975,2023,-88.25,-4.36,strong decline,
+England,Wintering waterbirds,Wildfowl,Scaup,Aythya marila,short-term,2018,2023,-40.71,-9.93,strong decline,
+England,Wintering waterbirds,Wildfowl,Shelduck,Tadorna tadorna,long-term,1975,2023,23.29,0.44,little change,
+England,Wintering waterbirds,Wildfowl,Shelduck,Tadorna tadorna,short-term,2018,2023,2.27,0.45,little change,
+England,Wintering waterbirds,Wildfowl,Shoveler,Spatula clypeata,long-term,1975,2023,184.38,2.20,strong increase,
+England,Wintering waterbirds,Wildfowl,Shoveler,Spatula clypeata,short-term,2018,2023,24.66,4.51,strong increase,
+England,Wintering waterbirds,Wildfowl,Teal,Anas crecca,long-term,1975,2023,151.22,1.94,strong increase,
+England,Wintering waterbirds,Wildfowl,Teal,Anas crecca,short-term,2018,2023,8.42,1.63,weak increase,
+England,Wintering waterbirds,Wildfowl,Tufted Duck,Aythya fuligula,long-term,1975,2023,47.83,0.82,weak increase,
+England,Wintering waterbirds,Wildfowl,Tufted Duck,Aythya fuligula,short-term,2018,2023,-8.11,-1.68,weak decline,
+England,Wintering waterbirds,Wildfowl,White-fronted Goose (European - albifrons),Anser albifrons albifrons,long-term,1975,2023,-76.47,-2.97,strong decline,
+England,Wintering waterbirds,Wildfowl,White-fronted Goose (European - albifrons),Anser albifrons albifrons,short-term,2018,2023,-6.67,-1.37,weak decline,
+England,Wintering waterbirds,Wildfowl,Whooper Swan,Cygnus cygnus,long-term,1975,2023,2175.00,6.73,strong increase,
+England,Wintering waterbirds,Wildfowl,Whooper Swan,Cygnus cygnus,short-term,2018,2023,12.35,2.36,weak increase,
+England,Wintering waterbirds,Wildfowl,Wigeon,Mareca penelope,long-term,1975,2023,108.70,1.54,strong increase,
+England,Wintering waterbirds,Wildfowl,Wigeon,Mareca penelope,short-term,2018,2023,0.00,0.00,little change,
+England,Woodland,All,Blackbird,Turdus merula,long-term,1970,2024,-29.22,-0.64,weak decline,significant decrease
+England,Woodland,All,Blackbird,Turdus merula,short-term,2019,2024,-10.77,-2.25,weak decline,significant decrease
+England,Woodland,All,Blackcap,Sylvia atricapilla,long-term,1970,2024,297.69,2.59,strong increase,significant increase
+England,Woodland,All,Blackcap,Sylvia atricapilla,short-term,2019,2024,-0.81,-0.16,little change,not significant
+England,Woodland,All,Blue Tit,Cyanistes caeruleus,long-term,1970,2024,10.80,0.19,little change,not significant
+England,Woodland,All,Blue Tit,Cyanistes caeruleus,short-term,2019,2024,-7.46,-1.54,weak decline,significant decrease
+England,Woodland,All,Bullfinch,Pyrrhula pyrrhula,long-term,1970,2024,-68.96,-2.14,strong decline,significant decrease
+England,Woodland,All,Bullfinch,Pyrrhula pyrrhula,short-term,2019,2024,-44.34,-11.06,strong decline,significant decrease
+England,Woodland,All,Chaffinch,Fringilla coelebs,long-term,1970,2024,-35.09,-0.80,weak decline,significant decrease
+England,Woodland,All,Chaffinch,Fringilla coelebs,short-term,2019,2024,-26.00,-5.84,strong decline,significant decrease
+England,Woodland,All,Chiffchaff,Phylloscopus collybita,long-term,1970,2024,208.73,2.11,strong increase,significant increase
+England,Woodland,All,Chiffchaff,Phylloscopus collybita,short-term,2019,2024,52.24,8.77,strong increase,significant increase
+England,Woodland,All,Coal Tit,Periparus ater,long-term,1970,2024,22.09,0.37,little change,not significant
+England,Woodland,All,Coal Tit,Periparus ater,short-term,2019,2024,-8.47,-1.75,weak decline,significant decrease
+England,Woodland,All,Dunnock,Prunella modularis,long-term,1970,2024,-45.69,-1.12,weak decline,significant decrease
+England,Woodland,All,Dunnock,Prunella modularis,short-term,2019,2024,-13.67,-2.90,strong decline,significant decrease
+England,Woodland,All,Garden Warbler,Sylvia borin,long-term,1970,2024,-27.84,-0.60,weak decline,not significant
+England,Woodland,All,Garden Warbler,Sylvia borin,short-term,2019,2024,-6.42,-1.32,weak decline,not significant
+England,Woodland,All,Goldcrest,Regulus regulus,long-term,1970,2024,-13.61,-0.27,little change,not significant
+England,Woodland,All,Goldcrest,Regulus regulus,short-term,2019,2024,13.55,2.57,weak increase,significant increase
+England,Woodland,All,Great Spotted Woodpecker,Dendrocopos major,long-term,1970,2024,268.04,2.44,strong increase,significant increase
+England,Woodland,All,Great Spotted Woodpecker,Dendrocopos major,short-term,2019,2024,-9.98,-2.08,weak decline,significant decrease
+England,Woodland,All,Great Tit,Parus major,long-term,1970,2024,38.74,0.61,weak increase,significant increase
+England,Woodland,All,Great Tit,Parus major,short-term,2019,2024,-17.85,-3.86,strong decline,significant decrease
+England,Woodland,All,Green Woodpecker,Picus viridis,long-term,1970,2024,52.46,0.78,weak increase,significant increase
+England,Woodland,All,Green Woodpecker,Picus viridis,short-term,2019,2024,-22.21,-4.90,strong decline,significant decrease
+England,Woodland,All,Jay,Garrulus glandarius,long-term,1970,2024,-17.72,-0.36,little change,not significant
+England,Woodland,All,Jay,Garrulus glandarius,short-term,2019,2024,-14.93,-3.18,strong decline,significant decrease
+England,Woodland,All,Lesser Spotted Woodpecker,Dryobates minor,long-term,1970,2024,-88.01,-3.85,strong decline,significant decrease
+England,Woodland,All,Lesser Spotted Woodpecker,Dryobates minor,short-term,2019,2024,17.36,3.25,strong increase,not significant
+England,Woodland,All,Lesser Whitethroat,Curruca curruca,long-term,1970,2024,9.47,0.17,little change,not significant
+England,Woodland,All,Lesser Whitethroat,Curruca curruca,short-term,2019,2024,-7.91,-1.63,weak decline,significant decrease
+England,Woodland,All,Long-tailed Tit,Aegithalos caudatus,long-term,1970,2024,54.66,0.81,weak increase,significant increase
+England,Woodland,All,Long-tailed Tit,Aegithalos caudatus,short-term,2019,2024,-7.83,-1.62,weak decline,significant decrease
+England,Woodland,All,Marsh Tit,Poecile palustris,long-term,1970,2024,-79.38,-2.88,strong decline,significant decrease
+England,Woodland,All,Marsh Tit,Poecile palustris,short-term,2019,2024,-23.30,-5.17,strong decline,significant decrease
+England,Woodland,All,Nightingale,Luscinia megarhynchos,long-term,1994,2024,-32.68,-1.31,weak decline,not significant
+England,Woodland,All,Nightingale,Luscinia megarhynchos,short-term,2019,2024,33.86,6.01,strong increase,significant increase
+England,Woodland,All,Nuthatch,Sitta europaea,long-term,1970,2024,263.73,2.42,strong increase,significant increase
+England,Woodland,All,Nuthatch,Sitta europaea,short-term,2019,2024,-11.66,-2.45,weak decline,significant decrease
+England,Woodland,All,Redpoll,Acanthis flammea,long-term,1970,2024,-95.84,-5.72,strong decline,significant decrease
+England,Woodland,All,Redpoll,Acanthis flammea,short-term,2019,2024,-16.95,-3.65,strong decline,not significant
+England,Woodland,All,Redstart,Phoenicurus phoenicurus,long-term,1970,2024,38.61,0.61,weak increase,not significant
+England,Woodland,All,Redstart,Phoenicurus phoenicurus,short-term,2019,2024,15.52,2.93,strong increase,significant increase
+England,Woodland,All,Robin,Erithacus rubecula,long-term,1970,2024,79.29,1.09,weak increase,significant increase
+England,Woodland,All,Robin,Erithacus rubecula,short-term,2019,2024,9.50,1.83,weak increase,significant increase
+England,Woodland,All,Siskin,Spinus spinus,long-term,1994,2024,87.34,2.11,weak increase,significant increase
+England,Woodland,All,Siskin,Spinus spinus,short-term,2019,2024,23.06,4.24,strong increase,significant increase
+England,Woodland,All,Song Thrush,Turdus philomelos,long-term,1970,2024,-49.97,-1.27,weak decline,significant decrease
+England,Woodland,All,Song Thrush,Turdus philomelos,short-term,2019,2024,5.38,1.05,little change,significant increase
+England,Woodland,All,Sparrowhawk,Accipiter nisus,long-term,1974,2024,60.63,0.95,weak increase,not significant
+England,Woodland,All,Sparrowhawk,Accipiter nisus,short-term,2019,2024,-9.27,-1.93,weak decline,significant decrease
+England,Woodland,All,Spotted Flycatcher,Muscicapa striata,long-term,1970,2024,-92.71,-4.73,strong decline,significant decrease
+England,Woodland,All,Spotted Flycatcher,Muscicapa striata,short-term,2019,2024,16.36,3.08,strong increase,not significant
+England,Woodland,All,Tawny Owl,Strix aluco,long-term,1970,2024,-53.47,-1.41,strong decline,significant decrease
+England,Woodland,All,Tawny Owl,Strix aluco,short-term,2019,2024,-35.62,-8.43,strong decline,significant decrease
+England,Woodland,All,Tree Pipit,Anthus trivialis,long-term,1970,2024,-91.05,-4.37,strong decline,significant decrease
+England,Woodland,All,Tree Pipit,Anthus trivialis,short-term,2019,2024,4.77,0.94,little change,not significant
+England,Woodland,All,Treecreeper,Certhia familiaris,long-term,1970,2024,-18.63,-0.38,little change,not significant
+England,Woodland,All,Treecreeper,Certhia familiaris,short-term,2019,2024,0.93,0.19,little change,not significant
+England,Woodland,All,Willow Tit,Poecile montanus,long-term,1970,2024,-97.61,-6.68,strong decline,significant decrease
+England,Woodland,All,Willow Tit,Poecile montanus,short-term,2019,2024,-52.37,-13.79,strong decline,significant decrease
+England,Woodland,All,Willow Warbler,Phylloscopus trochilus,long-term,1970,2024,-68.14,-2.10,strong decline,significant decrease
+England,Woodland,All,Willow Warbler,Phylloscopus trochilus,short-term,2019,2024,-0.24,-0.05,little change,not significant
+England,Woodland,All,Wood Warbler,Phylloscopus sibilatrix,long-term,1994,2024,-89.26,-7.17,strong decline,significant decrease
+England,Woodland,All,Wood Warbler,Phylloscopus sibilatrix,short-term,2019,2024,-35.09,-8.28,strong decline,significant decrease
+England,Woodland,All,Wren,Troglodytes troglodytes,long-term,1970,2024,74.42,1.04,weak increase,significant increase
+England,Woodland,All,Wren,Troglodytes troglodytes,short-term,2019,2024,10.52,2.02,weak increase,significant increase
+England,Woodland,Generalists,Blackbird,Turdus merula,long-term,1970,2024,-29.22,-0.64,weak decline,significant decrease
+England,Woodland,Generalists,Blackbird,Turdus merula,short-term,2019,2024,-10.77,-2.25,weak decline,significant decrease
+England,Woodland,Generalists,Blue Tit,Cyanistes caeruleus,long-term,1970,2024,10.80,0.19,little change,not significant
+England,Woodland,Generalists,Blue Tit,Cyanistes caeruleus,short-term,2019,2024,-7.46,-1.54,weak decline,significant decrease
+England,Woodland,Generalists,Bullfinch,Pyrrhula pyrrhula,long-term,1970,2024,-68.96,-2.14,strong decline,significant decrease
+England,Woodland,Generalists,Bullfinch,Pyrrhula pyrrhula,short-term,2019,2024,-44.34,-11.06,strong decline,significant decrease
+England,Woodland,Generalists,Chaffinch,Fringilla coelebs,long-term,1970,2024,-35.09,-0.80,weak decline,significant decrease
+England,Woodland,Generalists,Chaffinch,Fringilla coelebs,short-term,2019,2024,-26.00,-5.84,strong decline,significant decrease
+England,Woodland,Generalists,Dunnock,Prunella modularis,long-term,1970,2024,-45.69,-1.12,weak decline,significant decrease
+England,Woodland,Generalists,Dunnock,Prunella modularis,short-term,2019,2024,-13.67,-2.90,strong decline,significant decrease
+England,Woodland,Generalists,Great Tit,Parus major,long-term,1970,2024,38.74,0.61,weak increase,significant increase
+England,Woodland,Generalists,Great Tit,Parus major,short-term,2019,2024,-17.85,-3.86,strong decline,significant decrease
+England,Woodland,Generalists,Lesser Whitethroat,Curruca curruca,long-term,1970,2024,9.47,0.17,little change,not significant
+England,Woodland,Generalists,Lesser Whitethroat,Curruca curruca,short-term,2019,2024,-7.91,-1.63,weak decline,significant decrease
+England,Woodland,Generalists,Long-tailed Tit,Aegithalos caudatus,long-term,1970,2024,54.66,0.81,weak increase,significant increase
+England,Woodland,Generalists,Long-tailed Tit,Aegithalos caudatus,short-term,2019,2024,-7.83,-1.62,weak decline,significant decrease
+England,Woodland,Generalists,Robin,Erithacus rubecula,long-term,1970,2024,79.29,1.09,weak increase,significant increase
+England,Woodland,Generalists,Robin,Erithacus rubecula,short-term,2019,2024,9.50,1.83,weak increase,significant increase
+England,Woodland,Generalists,Song Thrush,Turdus philomelos,long-term,1970,2024,-49.97,-1.27,weak decline,significant decrease
+England,Woodland,Generalists,Song Thrush,Turdus philomelos,short-term,2019,2024,5.38,1.05,little change,significant increase
+England,Woodland,Generalists,Tawny Owl,Strix aluco,long-term,1970,2024,-53.47,-1.41,strong decline,significant decrease
+England,Woodland,Generalists,Tawny Owl,Strix aluco,short-term,2019,2024,-35.62,-8.43,strong decline,significant decrease
+England,Woodland,Generalists,Wren,Troglodytes troglodytes,long-term,1970,2024,74.42,1.04,weak increase,significant increase
+England,Woodland,Generalists,Wren,Troglodytes troglodytes,short-term,2019,2024,10.52,2.02,weak increase,significant increase
+England,Woodland,Specialists,Blackcap,Sylvia atricapilla,long-term,1970,2024,297.69,2.59,strong increase,significant increase
+England,Woodland,Specialists,Blackcap,Sylvia atricapilla,short-term,2019,2024,-0.81,-0.16,little change,not significant
+England,Woodland,Specialists,Chiffchaff,Phylloscopus collybita,long-term,1970,2024,208.73,2.11,strong increase,significant increase
+England,Woodland,Specialists,Chiffchaff,Phylloscopus collybita,short-term,2019,2024,52.24,8.77,strong increase,significant increase
+England,Woodland,Specialists,Coal Tit,Periparus ater,long-term,1970,2024,22.09,0.37,little change,not significant
+England,Woodland,Specialists,Coal Tit,Periparus ater,short-term,2019,2024,-8.47,-1.75,weak decline,significant decrease
+England,Woodland,Specialists,Garden Warbler,Sylvia borin,long-term,1970,2024,-27.84,-0.60,weak decline,not significant
+England,Woodland,Specialists,Garden Warbler,Sylvia borin,short-term,2019,2024,-6.42,-1.32,weak decline,not significant
+England,Woodland,Specialists,Goldcrest,Regulus regulus,long-term,1970,2024,-13.61,-0.27,little change,not significant
+England,Woodland,Specialists,Goldcrest,Regulus regulus,short-term,2019,2024,13.55,2.57,weak increase,significant increase
+England,Woodland,Specialists,Great Spotted Woodpecker,Dendrocopos major,long-term,1970,2024,268.04,2.44,strong increase,significant increase
+England,Woodland,Specialists,Great Spotted Woodpecker,Dendrocopos major,short-term,2019,2024,-9.98,-2.08,weak decline,significant decrease
+England,Woodland,Specialists,Green Woodpecker,Picus viridis,long-term,1970,2024,52.46,0.78,weak increase,significant increase
+England,Woodland,Specialists,Green Woodpecker,Picus viridis,short-term,2019,2024,-22.21,-4.90,strong decline,significant decrease
+England,Woodland,Specialists,Jay,Garrulus glandarius,long-term,1970,2024,-17.72,-0.36,little change,not significant
+England,Woodland,Specialists,Jay,Garrulus glandarius,short-term,2019,2024,-14.93,-3.18,strong decline,significant decrease
+England,Woodland,Specialists,Lesser Spotted Woodpecker,Dryobates minor,long-term,1970,2024,-88.01,-3.85,strong decline,significant decrease
+England,Woodland,Specialists,Lesser Spotted Woodpecker,Dryobates minor,short-term,2019,2024,17.36,3.25,strong increase,not significant
+England,Woodland,Specialists,Marsh Tit,Poecile palustris,long-term,1970,2024,-79.38,-2.88,strong decline,significant decrease
+England,Woodland,Specialists,Marsh Tit,Poecile palustris,short-term,2019,2024,-23.30,-5.17,strong decline,significant decrease
+England,Woodland,Specialists,Nightingale,Luscinia megarhynchos,long-term,1994,2024,-32.68,-1.31,weak decline,not significant
+England,Woodland,Specialists,Nightingale,Luscinia megarhynchos,short-term,2019,2024,33.86,6.01,strong increase,significant increase
+England,Woodland,Specialists,Nuthatch,Sitta europaea,long-term,1970,2024,263.73,2.42,strong increase,significant increase
+England,Woodland,Specialists,Nuthatch,Sitta europaea,short-term,2019,2024,-11.66,-2.45,weak decline,significant decrease
+England,Woodland,Specialists,Redpoll,Acanthis flammea,long-term,1970,2024,-95.84,-5.72,strong decline,significant decrease
+England,Woodland,Specialists,Redpoll,Acanthis flammea,short-term,2019,2024,-16.95,-3.65,strong decline,not significant
+England,Woodland,Specialists,Redstart,Phoenicurus phoenicurus,long-term,1970,2024,38.61,0.61,weak increase,not significant
+England,Woodland,Specialists,Redstart,Phoenicurus phoenicurus,short-term,2019,2024,15.52,2.93,strong increase,significant increase
+England,Woodland,Specialists,Siskin,Spinus spinus,long-term,1994,2024,87.34,2.11,weak increase,significant increase
+England,Woodland,Specialists,Siskin,Spinus spinus,short-term,2019,2024,23.06,4.24,strong increase,significant increase
+England,Woodland,Specialists,Sparrowhawk,Accipiter nisus,long-term,1974,2024,60.63,0.95,weak increase,not significant
+England,Woodland,Specialists,Sparrowhawk,Accipiter nisus,short-term,2019,2024,-9.27,-1.93,weak decline,significant decrease
+England,Woodland,Specialists,Spotted Flycatcher,Muscicapa striata,long-term,1970,2024,-92.71,-4.73,strong decline,significant decrease
+England,Woodland,Specialists,Spotted Flycatcher,Muscicapa striata,short-term,2019,2024,16.36,3.08,strong increase,not significant
+England,Woodland,Specialists,Tree Pipit,Anthus trivialis,long-term,1970,2024,-91.05,-4.37,strong decline,significant decrease
+England,Woodland,Specialists,Tree Pipit,Anthus trivialis,short-term,2019,2024,4.77,0.94,little change,not significant
+England,Woodland,Specialists,Treecreeper,Certhia familiaris,long-term,1970,2024,-18.63,-0.38,little change,not significant
+England,Woodland,Specialists,Treecreeper,Certhia familiaris,short-term,2019,2024,0.93,0.19,little change,not significant
+England,Woodland,Specialists,Willow Tit,Poecile montanus,long-term,1970,2024,-97.61,-6.68,strong decline,significant decrease
+England,Woodland,Specialists,Willow Tit,Poecile montanus,short-term,2019,2024,-52.37,-13.79,strong decline,significant decrease
+England,Woodland,Specialists,Willow Warbler,Phylloscopus trochilus,long-term,1970,2024,-68.14,-2.10,strong decline,significant decrease
+England,Woodland,Specialists,Willow Warbler,Phylloscopus trochilus,short-term,2019,2024,-0.24,-0.05,little change,not significant
+England,Woodland,Specialists,Wood Warbler,Phylloscopus sibilatrix,long-term,1994,2024,-89.26,-7.17,strong decline,significant decrease
+England,Woodland,Specialists,Wood Warbler,Phylloscopus sibilatrix,short-term,2019,2024,-35.09,-8.28,strong decline,significant decrease

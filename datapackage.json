@@ -1,0 +1,475 @@
+{
+  "name": "uk-wild-bird-populations",
+  "title": "Wild Bird Populations in the UK and England, 1970 to 2025",
+  "description": "How the UK's common breeding birds have fared since 1970: farmland birds are down 63% and seabirds have halved since 1986, while wintering ducks, geese and waders have almost doubled. Yearly population indices by bird group for the UK and England, and long and short-term trends for 148 species and populations, from DEFRA's wild bird indicator.",
+  "status": "enriched",
+  "version": "2026.10.0",
+  "keywords": [
+    "UK bird populations",
+    "farmland bird index",
+    "wild bird indicator",
+    "bird decline UK",
+    "UK biodiversity",
+    "seabird decline",
+    "turtle dove decline",
+    "starling decline",
+    "woodland birds",
+    "England birds since 1970",
+    "DEFRA wild bird populations",
+    "BTO RSPB JNCC bird trends"
+  ],
+  "licenses": [
+    {
+      "name": "OGL-UK-3.0",
+      "title": "Open Government Licence v3.0: \"All content is available under the Open Government Licence v3.0, except where otherwise stated\" (DEFRA workbook cover sheet); attribution required",
+      "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "DEFRA, Wild bird populations in the UK and England, 1970 to 2025 (Accredited Official Statistics, published 13 October 2026)",
+      "path": "https://www.gov.uk/government/statistics/wild-bird-populations-in-the-uk"
+    },
+    {
+      "title": "DEFRA, data tables: Wild_bird_populations_in_the_UK_and_England.ods",
+      "path": "https://assets.publishing.service.gov.uk/media/6ac76df3f1ba855cc196a901/Wild_bird_populations_in_the_UK_and_England.ods"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-12"
+  },
+  "resources": [
+    {
+      "path": "data/bird-population-indices.csv",
+      "name": "population-indices",
+      "title": "Population index by bird group and year, UK and England",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "UK or England.",
+            "constraints": {
+              "enum": [
+                "UK",
+                "England"
+              ]
+            }
+          },
+          {
+            "name": "group",
+            "type": "string",
+            "description": "Bird group (DEFRA's indicator): All species, Farmland, Woodland, Wetland (water and wetland birds), Seabirds, Upland or Wintering waterbirds.",
+            "constraints": {
+              "enum": [
+                "All species",
+                "Farmland",
+                "Woodland",
+                "Wetland",
+                "Seabirds",
+                "Upland",
+                "Wintering waterbirds"
+              ]
+            }
+          },
+          {
+            "name": "subgroup",
+            "type": "string",
+            "description": "All for the whole group; otherwise a sub-indicator: Generalists or Specialists (farmland, woodland, upland), Wetmeadow (wetland), Wildfowl or Waders (wintering waterbirds).",
+            "constraints": {
+              "enum": [
+                "All",
+                "Generalists",
+                "Specialists",
+                "Wetmeadow",
+                "Wildfowl",
+                "Waders"
+              ]
+            }
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Breeding season year. For wintering waterbirds the winter starting that year (1975 is winter 1975/76)."
+          },
+          {
+            "name": "index",
+            "type": "number",
+            "description": "Population index for the year, first year of the series = 100 (1970 for all species, farmland and woodland; 1975 wetland and wintering waterbirds; 1986 seabirds; 1994 upland). Blank in 2020 (COVID-19) and, except for seabirds and wintering waterbirds, in 2001 (foot-and-mouth disease), when most fieldwork stopped. 3 decimals."
+          },
+          {
+            "name": "index_smoothed",
+            "type": "number",
+            "description": "Smoothed index (DEFRA's trend line through the yearly values), first year = 100. DEFRA's headline changes use this value. 3 decimals."
+          },
+          {
+            "name": "index_smoothed_lower",
+            "type": "number",
+            "description": "Lower bound of the 95% confidence interval of the smoothed index (2.5%). Blank where DEFRA gives none."
+          },
+          {
+            "name": "index_smoothed_upper",
+            "type": "number",
+            "description": "Upper bound of the 95% confidence interval of the smoothed index (97.5%). Blank where DEFRA gives none."
+          }
+        ],
+        "primaryKey": [
+          "country",
+          "group",
+          "subgroup",
+          "year"
+        ]
+      }
+    },
+    {
+      "path": "data/group-trends.csv",
+      "name": "group-trends",
+      "title": "Long and short-term change by bird group, UK and England",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "UK or England.",
+            "constraints": {
+              "enum": [
+                "UK",
+                "England"
+              ]
+            }
+          },
+          {
+            "name": "group",
+            "type": "string",
+            "description": "Bird group (DEFRA's indicator): All species, Farmland, Woodland, Wetland (water and wetland birds), Seabirds, Upland or Wintering waterbirds.",
+            "constraints": {
+              "enum": [
+                "All species",
+                "Farmland",
+                "Woodland",
+                "Wetland",
+                "Seabirds",
+                "Upland",
+                "Wintering waterbirds"
+              ]
+            }
+          },
+          {
+            "name": "subgroup",
+            "type": "string",
+            "description": "All for the whole group; otherwise a sub-indicator: Generalists or Specialists (farmland, woodland, upland), Wetmeadow (wetland), Wildfowl or Waders (wintering waterbirds).",
+            "constraints": {
+              "enum": [
+                "All",
+                "Generalists",
+                "Specialists",
+                "Wetmeadow",
+                "Wildfowl",
+                "Waders"
+              ]
+            }
+          },
+          {
+            "name": "period",
+            "type": "string",
+            "description": "long-term (from the first year of the series to 2025; winter 2024/25 for wintering waterbirds) or short-term (2020 to 2025; winter 2019/20 to 2024/25).",
+            "constraints": {
+              "enum": [
+                "long-term",
+                "short-term"
+              ]
+            }
+          },
+          {
+            "name": "start_year",
+            "type": "string",
+            "description": "First year of the period, as DEFRA gives it (a winter such as 1975/76 for wintering waterbirds)."
+          },
+          {
+            "name": "change_ratio",
+            "type": "number",
+            "description": "Smoothed index at the end of the period divided by its value at the start (0.37 = 63% lower). 4 decimals."
+          },
+          {
+            "name": "change_ratio_lower",
+            "type": "number",
+            "description": "Lower bound of DEFRA's credible interval for the change. Blank for wintering waterbirds."
+          },
+          {
+            "name": "change_ratio_upper",
+            "type": "number",
+            "description": "Upper bound of DEFRA's credible interval for the change. Blank for wintering waterbirds."
+          },
+          {
+            "name": "percent_change",
+            "type": "number",
+            "description": "Change over the period in percent ((change_ratio - 1) x 100), 2 decimals."
+          },
+          {
+            "name": "significance",
+            "type": "string",
+            "description": "significant if the credible interval excludes no change, not significant otherwise; blank for wintering waterbirds.",
+            "constraints": {
+              "enum": [
+                "significant",
+                "not significant",
+                ""
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "country",
+          "group",
+          "subgroup",
+          "period"
+        ]
+      }
+    },
+    {
+      "path": "data/species-trends.csv",
+      "name": "species-trends",
+      "title": "Long and short-term trends for each species, UK and England",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "UK or England.",
+            "constraints": {
+              "enum": [
+                "UK",
+                "England"
+              ]
+            }
+          },
+          {
+            "name": "group",
+            "type": "string",
+            "description": "Bird group (DEFRA's indicator): All species, Farmland, Woodland, Wetland (water and wetland birds), Seabirds, Upland or Wintering waterbirds.",
+            "constraints": {
+              "enum": [
+                "All species",
+                "Farmland",
+                "Woodland",
+                "Wetland",
+                "Seabirds",
+                "Upland",
+                "Wintering waterbirds"
+              ]
+            }
+          },
+          {
+            "name": "subgroup",
+            "type": "string",
+            "description": "All for the whole group; otherwise a sub-indicator: Generalists or Specialists (farmland, woodland, upland), Wetmeadow (wetland), Wildfowl or Waders (wintering waterbirds).",
+            "constraints": {
+              "enum": [
+                "All",
+                "Generalists",
+                "Specialists",
+                "Wetmeadow",
+                "Wildfowl",
+                "Waders"
+              ]
+            }
+          },
+          {
+            "name": "common_name",
+            "type": "string",
+            "description": "Species or population common name (some species are split into races or populations). Usually listed under All species and again under each group and subgroup it counts towards."
+          },
+          {
+            "name": "scientific_name",
+            "type": "string",
+            "description": "Scientific name."
+          },
+          {
+            "name": "period",
+            "type": "string",
+            "description": "long-term (from the first year of the species' series to 2024; to 2023, meaning winter 2023/24, for wintering waterbirds) or short-term (2019 to 2024; 2018 to 2023 for wintering waterbirds).",
+            "constraints": {
+              "enum": [
+                "long-term",
+                "short-term"
+              ]
+            }
+          },
+          {
+            "name": "start_year",
+            "type": "integer",
+            "description": "First year of the period (for wintering waterbirds, the winter starting that year)."
+          },
+          {
+            "name": "end_year",
+            "type": "integer",
+            "description": "Last year of the period: 2024 for breeding species, 2023 (winter 2023/24) for wintering waterbirds."
+          },
+          {
+            "name": "percent_change",
+            "type": "number",
+            "description": "Population change over the period in percent, 2 decimals. Blank where no trend can be calculated (six upland species, short term)."
+          },
+          {
+            "name": "annual_percent_change",
+            "type": "number",
+            "description": "Average yearly change over the period in percent, compounded, 2 decimals. DEFRA's value for breeding species; for wintering waterbirds recomputed from the unrounded percent change and the period, because DEFRA's column there is total change divided by years, as a fraction."
+          },
+          {
+            "name": "trend",
+            "type": "string",
+            "description": "DEFRA's classification: strong or weak increase, little change, strong or weak decline (thresholds from the Birds of Conservation Concern assessment). Blank where no trend can be calculated.",
+            "constraints": {
+              "enum": [
+                "strong increase",
+                "weak increase",
+                "little change",
+                "weak decline",
+                "strong decline",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "trend_significance",
+            "type": "string",
+            "description": "significant increase, significant decrease or not significant (DEFRA's test on the trend); blank where DEFRA gives no test.",
+            "constraints": {
+              "enum": [
+                "significant increase",
+                "significant decrease",
+                "not significant",
+                ""
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "country",
+          "group",
+          "subgroup",
+          "common_name",
+          "period"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "uk-farmland-birds",
+      "title": "UK farmland birds are down by almost two thirds since 1970",
+      "description": "Smoothed population index for UK farmland birds and for all common breeding birds, 1970 = 100. Farmland birds fell to 37 by 2025, all species to 81.",
+      "resourceName": "population-indices",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 56,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            0,
+            110
+          ],
+          "label": "Population index (1970 = 100)"
+        },
+        "marks": [
+          {
+            "type": "ruleY",
+            "staticData": [
+              {
+                "v": 100
+              }
+            ],
+            "y": "v",
+            "stroke": "#8b929d",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "index_smoothed",
+            "stroke": "#8b929d",
+            "filter": [
+              {
+                "field": "country",
+                "eq": "UK"
+              },
+              {
+                "field": "group",
+                "eq": "All species"
+              },
+              {
+                "field": "subgroup",
+                "eq": "All"
+              }
+            ]
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "index_smoothed",
+            "stroke": "#111827",
+            "filter": [
+              {
+                "field": "country",
+                "eq": "UK"
+              },
+              {
+                "field": "group",
+                "eq": "Farmland"
+              },
+              {
+                "field": "subgroup",
+                "eq": "All"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "v": 81.1,
+                "label": "All species: 81"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": -12,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "v": 37.0,
+                "label": "Farmland birds: 37"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": -12,
+            "textAnchor": "end"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1561 @@
+country,group,subgroup,year,index,index_smoothed,index_smoothed_lower,index_smoothed_upper
+UK,All species,All,1970,100.000,100.000,100.000,100.000
+UK,All species,All,1971,104.644,101.637,101.074,102.514
+UK,All species,All,1972,108.032,104.053,102.971,106.342
+UK,All species,All,1973,108.260,105.918,104.221,109.158
+UK,All species,All,1974,109.859,107.341,105.333,110.937
+UK,All species,All,1975,112.976,108.063,106.291,111.272
+UK,All species,All,1976,110.297,108.051,106.351,111.606
+UK,All species,All,1977,112.330,107.215,105.403,110.367
+UK,All species,All,1978,107.479,105.436,103.350,109.038
+UK,All species,All,1979,102.067,103.716,101.399,107.212
+UK,All species,All,1980,107.422,102.579,99.955,106.055
+UK,All species,All,1981,107.363,101.365,98.504,105.171
+UK,All species,All,1982,98.598,99.581,96.710,103.414
+UK,All species,All,1983,100.038,97.912,95.028,101.821
+UK,All species,All,1984,100.999,96.284,93.161,100.596
+UK,All species,All,1985,98.247,94.489,91.734,98.851
+UK,All species,All,1986,92.659,93.101,90.590,96.974
+UK,All species,All,1987,92.281,92.944,90.327,97.078
+UK,All species,All,1988,97.015,93.780,91.169,98.018
+UK,All species,All,1989,100.275,94.275,91.552,98.458
+UK,All species,All,1990,96.528,93.268,90.578,97.343
+UK,All species,All,1991,90.330,91.457,88.669,95.735
+UK,All species,All,1992,91.300,89.968,87.102,93.953
+UK,All species,All,1993,89.569,89.586,86.417,93.386
+UK,All species,All,1994,91.396,90.041,87.161,92.836
+UK,All species,All,1995,94.218,90.835,87.803,94.135
+UK,All species,All,1996,92.710,91.308,87.783,94.662
+UK,All species,All,1997,92.833,91.682,88.422,95.315
+UK,All species,All,1998,93.785,92.142,88.838,95.795
+UK,All species,All,1999,93.510,92.562,89.185,96.561
+UK,All species,All,2000,96.085,92.779,89.264,96.600
+UK,All species,All,2001,,92.697,89.176,96.681
+UK,All species,All,2002,93.364,92.476,88.763,96.466
+UK,All species,All,2003,93.796,92.395,89.151,96.105
+UK,All species,All,2004,94.151,92.577,89.250,96.151
+UK,All species,All,2005,95.563,92.609,89.155,96.101
+UK,All species,All,2006,93.797,92.297,89.124,95.995
+UK,All species,All,2007,93.102,92.076,88.701,95.768
+UK,All species,All,2008,95.228,91.614,88.422,95.540
+UK,All species,All,2009,89.860,90.793,87.655,94.545
+UK,All species,All,2010,92.004,89.888,86.719,93.626
+UK,All species,All,2011,90.327,88.957,85.830,92.626
+UK,All species,All,2012,91.549,88.267,85.105,92.094
+UK,All species,All,2013,84.569,88.010,85.053,91.825
+UK,All species,All,2014,90.550,88.467,85.313,92.592
+UK,All species,All,2015,93.422,88.905,85.675,93.005
+UK,All species,All,2016,90.576,88.647,85.567,92.517
+UK,All species,All,2017,91.051,87.797,84.458,91.580
+UK,All species,All,2018,85.408,86.678,83.510,89.906
+UK,All species,All,2019,88.766,85.809,82.845,89.051
+UK,All species,All,2020,,85.065,81.867,88.525
+UK,All species,All,2021,85.956,84.422,81.500,88.023
+UK,All species,All,2022,84.718,83.924,80.870,87.288
+UK,All species,All,2023,86.958,83.390,80.481,86.846
+UK,All species,All,2024,82.953,82.454,79.495,85.789
+UK,All species,All,2025,83.223,81.130,77.947,83.861
+UK,Farmland,All,1970,100.000,100.000,100.000,100.000
+UK,Farmland,All,1971,103.394,98.650,97.330,100.174
+UK,Farmland,All,1972,103.480,98.050,95.204,100.907
+UK,Farmland,All,1973,100.300,98.268,94.287,102.336
+UK,Farmland,All,1974,101.377,99.674,94.920,105.450
+UK,Farmland,All,1975,106.512,101.840,96.739,107.582
+UK,Farmland,All,1976,108.931,103.371,97.844,109.675
+UK,Farmland,All,1977,111.590,103.098,97.129,109.594
+UK,Farmland,All,1978,103.833,100.610,94.142,107.326
+UK,Farmland,All,1979,97.781,96.789,89.875,103.432
+UK,Farmland,All,1980,97.111,92.470,85.409,98.777
+UK,Farmland,All,1981,93.193,87.712,80.778,93.894
+UK,Farmland,All,1982,82.114,82.786,76.254,88.507
+UK,Farmland,All,1983,81.339,78.489,71.856,84.108
+UK,Farmland,All,1984,80.541,74.654,68.212,80.482
+UK,Farmland,All,1985,74.238,70.818,64.368,76.540
+UK,Farmland,All,1986,68.601,67.360,60.732,73.183
+UK,Farmland,All,1987,65.147,65.016,58.616,71.065
+UK,Farmland,All,1988,65.438,64.026,57.915,69.921
+UK,Farmland,All,1989,67.723,63.770,57.482,69.386
+UK,Farmland,All,1990,68.984,63.237,57.131,68.855
+UK,Farmland,All,1991,65.036,61.849,55.911,67.648
+UK,Farmland,All,1992,61.510,59.965,53.938,65.386
+UK,Farmland,All,1993,57.582,58.313,52.073,63.830
+UK,Farmland,All,1994,58.938,57.393,50.610,62.791
+UK,Farmland,All,1995,60.892,56.924,50.053,62.205
+UK,Farmland,All,1996,59.768,56.298,49.228,61.643
+UK,Farmland,All,1997,58.398,55.365,48.439,60.669
+UK,Farmland,All,1998,54.957,54.424,47.619,59.578
+UK,Farmland,All,1999,54.780,53.934,47.093,59.017
+UK,Farmland,All,2000,57.297,53.923,47.083,58.580
+UK,Farmland,All,2001,,54.053,47.299,58.756
+UK,Farmland,All,2002,56.181,54.172,47.581,58.836
+UK,Farmland,All,2003,56.687,54.178,47.469,58.705
+UK,Farmland,All,2004,56.423,53.915,47.282,58.793
+UK,Farmland,All,2005,55.676,53.290,46.908,58.697
+UK,Farmland,All,2006,55.189,52.305,45.969,57.926
+UK,Farmland,All,2007,51.638,51.134,44.664,56.560
+UK,Farmland,All,2008,52.581,50.105,43.744,55.440
+UK,Farmland,All,2009,50.878,49.163,42.672,54.508
+UK,Farmland,All,2010,49.672,48.255,41.825,53.376
+UK,Farmland,All,2011,49.354,47.334,41.012,52.180
+UK,Farmland,All,2012,49.816,46.344,40.023,51.144
+UK,Farmland,All,2013,45.225,45.390,39.079,50.346
+UK,Farmland,All,2014,45.941,44.818,38.730,49.764
+UK,Farmland,All,2015,48.432,44.477,38.415,49.291
+UK,Farmland,All,2016,44.421,44.059,38.075,48.805
+UK,Farmland,All,2017,46.405,43.675,37.584,48.487
+UK,Farmland,All,2018,44.378,43.212,37.221,48.020
+UK,Farmland,All,2019,44.467,42.702,36.885,47.453
+UK,Farmland,All,2020,,42.099,36.456,46.689
+UK,Farmland,All,2021,43.448,41.340,35.914,45.707
+UK,Farmland,All,2022,41.644,40.422,35.286,44.740
+UK,Farmland,All,2023,41.564,39.416,34.242,43.686
+UK,Farmland,All,2024,39.443,38.284,33.251,42.418
+UK,Farmland,All,2025,38.762,37.046,32.015,40.791
+UK,Farmland,Generalists,1970,100.000,100.000,100.000,100.000
+UK,Farmland,Generalists,1971,100.026,98.814,95.422,103.028
+UK,Farmland,Generalists,1972,104.502,98.840,92.422,106.749
+UK,Farmland,Generalists,1973,105.189,99.888,90.845,111.075
+UK,Farmland,Generalists,1974,101.730,101.947,89.447,114.992
+UK,Farmland,Generalists,1975,114.199,104.687,93.738,116.876
+UK,Farmland,Generalists,1976,112.851,106.457,95.337,119.030
+UK,Farmland,Generalists,1977,114.989,106.738,95.464,120.401
+UK,Farmland,Generalists,1978,111.661,105.495,92.845,120.297
+UK,Farmland,Generalists,1979,107.633,103.507,90.804,118.102
+UK,Farmland,Generalists,1980,104.233,101.820,87.399,117.562
+UK,Farmland,Generalists,1981,107.978,100.899,87.198,116.507
+UK,Farmland,Generalists,1982,105.791,100.213,85.690,115.874
+UK,Farmland,Generalists,1983,105.901,99.488,85.532,116.884
+UK,Farmland,Generalists,1984,105.366,98.640,85.640,116.673
+UK,Farmland,Generalists,1985,103.248,97.741,84.222,113.479
+UK,Farmland,Generalists,1986,103.014,97.206,82.957,114.366
+UK,Farmland,Generalists,1987,99.216,97.597,81.795,114.415
+UK,Farmland,Generalists,1988,104.250,99.293,82.986,116.640
+UK,Farmland,Generalists,1989,107.534,101.520,84.729,118.720
+UK,Farmland,Generalists,1990,110.849,103.093,85.554,122.897
+UK,Farmland,Generalists,1991,115.032,102.971,85.513,120.033
+UK,Farmland,Generalists,1992,104.458,100.911,83.382,119.553
+UK,Farmland,Generalists,1993,96.171,98.511,81.783,115.969
+UK,Farmland,Generalists,1994,103.315,97.370,79.506,115.182
+UK,Farmland,Generalists,1995,103.401,97.271,79.327,114.308
+UK,Farmland,Generalists,1996,103.611,97.510,78.840,114.966
+UK,Farmland,Generalists,1997,104.313,97.682,79.467,114.512
+UK,Farmland,Generalists,1998,102.662,97.660,80.045,116.187
+UK,Farmland,Generalists,1999,101.534,97.730,78.721,114.963
+UK,Farmland,Generalists,2000,104.916,98.241,80.999,116.751
+UK,Farmland,Generalists,2001,,99.146,81.843,116.711
+UK,Farmland,Generalists,2002,102.489,100.447,81.592,119.079
+UK,Farmland,Generalists,2003,112.589,101.905,83.303,119.079
+UK,Farmland,Generalists,2004,106.045,102.599,83.528,121.368
+UK,Farmland,Generalists,2005,109.143,102.541,84.023,120.833
+UK,Farmland,Generalists,2006,109.082,101.554,83.611,118.758
+UK,Farmland,Generalists,2007,102.990,99.703,82.233,117.190
+UK,Farmland,Generalists,2008,105.757,97.511,81.386,114.451
+UK,Farmland,Generalists,2009,98.030,95.189,77.627,112.590
+UK,Farmland,Generalists,2010,96.701,93.369,77.105,110.484
+UK,Farmland,Generalists,2011,96.047,92.134,75.938,109.310
+UK,Farmland,Generalists,2012,102.183,90.990,75.548,107.424
+UK,Farmland,Generalists,2013,89.906,89.448,74.166,105.929
+UK,Farmland,Generalists,2014,91.719,88.217,72.525,104.676
+UK,Farmland,Generalists,2015,95.659,87.144,71.408,102.874
+UK,Farmland,Generalists,2016,88.836,85.714,70.174,101.522
+UK,Farmland,Generalists,2017,88.716,84.284,69.588,99.942
+UK,Farmland,Generalists,2018,86.739,83.081,68.502,99.357
+UK,Farmland,Generalists,2019,86.993,82.127,67.602,97.735
+UK,Farmland,Generalists,2020,,81.246,66.564,95.796
+UK,Farmland,Generalists,2021,86.675,80.291,66.191,95.070
+UK,Farmland,Generalists,2022,80.869,79.139,65.256,94.293
+UK,Farmland,Generalists,2023,83.926,77.949,64.094,92.738
+UK,Farmland,Generalists,2024,80.170,76.526,63.692,92.109
+UK,Farmland,Generalists,2025,79.203,75.002,62.071,88.923
+UK,Farmland,Specialists,1970,100.000,100.000,100.000,100.000
+UK,Farmland,Specialists,1971,105.120,98.568,96.935,99.739
+UK,Farmland,Specialists,1972,102.973,97.657,94.970,99.790
+UK,Farmland,Specialists,1973,97.941,97.467,93.675,100.460
+UK,Farmland,Specialists,1974,101.201,98.557,93.939,102.465
+UK,Farmland,Specialists,1975,102.866,100.446,95.244,104.804
+UK,Farmland,Specialists,1976,107.329,101.847,95.704,107.214
+UK,Farmland,Specialists,1977,110.292,101.264,93.986,107.109
+UK,Farmland,Specialists,1978,100.103,98.090,90.191,103.807
+UK,Farmland,Specialists,1979,92.995,93.288,85.975,99.028
+UK,Farmland,Specialists,1980,93.727,87.619,79.924,93.694
+UK,Farmland,Specialists,1981,86.020,81.016,73.858,87.183
+UK,Farmland,Specialists,1982,71.245,74.227,67.761,80.115
+UK,Farmland,Specialists,1983,70.141,68.509,61.819,74.135
+UK,Farmland,Specialists,1984,69.259,63.601,57.356,69.382
+UK,Farmland,Specialists,1985,61.600,58.819,53.069,64.943
+UK,Farmland,Specialists,1986,54.432,54.511,48.867,60.514
+UK,Farmland,Specialists,1987,51.268,51.417,45.956,57.101
+UK,Farmland,Specialists,1988,50.162,49.681,43.991,55.109
+UK,Farmland,Specialists,1989,52.013,48.732,42.841,53.868
+UK,Farmland,Specialists,1990,52.615,47.660,41.758,52.963
+UK,Farmland,Specialists,1991,46.904,46.046,40.145,51.208
+UK,Farmland,Specialists,1992,45.425,44.365,38.625,49.705
+UK,Farmland,Specialists,1993,42.940,43.045,37.178,48.479
+UK,Farmland,Specialists,1994,42.729,42.262,36.343,47.394
+UK,Farmland,Specialists,1995,44.971,41.741,35.984,46.876
+UK,Farmland,Specialists,1996,43.613,40.957,35.345,46.017
+UK,Farmland,Specialists,1997,41.875,39.847,34.330,44.728
+UK,Farmland,Specialists,1998,38.392,38.785,33.174,43.558
+UK,Farmland,Specialists,1999,38.443,38.217,32.678,43.015
+UK,Farmland,Specialists,2000,40.495,38.089,32.738,42.875
+UK,Farmland,Specialists,2001,,38.031,32.860,42.681
+UK,Farmland,Specialists,2002,39.793,37.875,32.693,42.463
+UK,Farmland,Specialists,2003,38.209,37.564,32.436,42.167
+UK,Farmland,Specialists,2004,39.275,37.129,31.931,41.707
+UK,Farmland,Specialists,2005,37.815,36.461,31.062,40.967
+UK,Farmland,Specialists,2006,37.305,35.600,30.348,40.012
+UK,Farmland,Specialists,2007,34.722,34.717,29.555,39.012
+UK,Farmland,Specialists,2008,35.182,34.056,28.782,38.198
+UK,Farmland,Specialists,2009,34.906,33.516,28.267,37.428
+UK,Farmland,Specialists,2010,33.873,32.910,27.899,36.606
+UK,Farmland,Specialists,2011,33.664,32.169,27.430,35.778
+UK,Farmland,Specialists,2012,32.952,31.339,26.647,34.818
+UK,Farmland,Specialists,2013,30.467,30.627,25.799,33.903
+UK,Farmland,Specialists,2014,30.872,30.262,25.503,33.642
+UK,Farmland,Specialists,2015,32.751,30.112,25.326,33.023
+UK,Farmland,Specialists,2016,29.821,29.953,25.090,32.668
+UK,Farmland,Specialists,2017,31.983,29.832,25.076,32.523
+UK,Farmland,Specialists,2018,30.193,29.580,25.078,32.226
+UK,Farmland,Specialists,2019,30.238,29.225,24.705,32.132
+UK,Farmland,Specialists,2020,,28.755,24.155,31.934
+UK,Farmland,Specialists,2021,29.210,28.131,23.407,31.495
+UK,Farmland,Specialists,2022,28.441,27.379,22.644,30.784
+UK,Farmland,Specialists,2023,27.747,26.542,22.030,29.872
+UK,Farmland,Specialists,2024,26.230,25.618,21.253,28.898
+UK,Farmland,Specialists,2025,25.698,24.606,20.480,27.726
+UK,Seabirds,All,1986,100.000,100.000,100.000,100.000
+UK,Seabirds,All,1987,105.580,100.550,98.391,104.158
+UK,Seabirds,All,1988,102.161,100.252,95.755,107.016
+UK,Seabirds,All,1989,101.238,99.343,93.094,108.598
+UK,Seabirds,All,1990,98.838,98.235,90.817,108.798
+UK,Seabirds,All,1991,99.934,97.156,88.744,108.536
+UK,Seabirds,All,1992,99.023,95.953,87.246,107.830
+UK,Seabirds,All,1993,95.410,94.622,86.299,106.835
+UK,Seabirds,All,1994,94.032,93.478,84.602,105.401
+UK,Seabirds,All,1995,96.374,92.605,83.723,104.827
+UK,Seabirds,All,1996,92.663,91.777,82.987,103.447
+UK,Seabirds,All,1997,93.274,91.034,82.031,103.035
+UK,Seabirds,All,1998,90.371,90.271,81.241,102.515
+UK,Seabirds,All,1999,93.228,89.295,80.331,101.645
+UK,Seabirds,All,2000,90.297,87.632,78.586,99.758
+UK,Seabirds,All,2001,85.975,85.282,76.530,96.939
+UK,Seabirds,All,2002,85.148,82.547,73.930,94.006
+UK,Seabirds,All,2003,80.561,79.663,71.407,90.793
+UK,Seabirds,All,2004,77.525,77.045,69.152,87.531
+UK,Seabirds,All,2005,75.980,74.909,67.496,85.008
+UK,Seabirds,All,2006,75.793,73.128,65.967,82.890
+UK,Seabirds,All,2007,73.040,71.444,64.463,81.113
+UK,Seabirds,All,2008,68.843,69.864,62.897,79.411
+UK,Seabirds,All,2009,72.458,68.376,61.717,77.911
+UK,Seabirds,All,2010,68.459,66.542,60.022,76.076
+UK,Seabirds,All,2011,65.015,64.476,58.006,73.698
+UK,Seabirds,All,2012,64.232,62.598,56.250,71.416
+UK,Seabirds,All,2013,60.179,61.291,55.328,69.521
+UK,Seabirds,All,2014,61.776,60.876,54.934,69.153
+UK,Seabirds,All,2015,63.488,61.032,55.182,69.482
+UK,Seabirds,All,2016,62.806,61.242,55.324,69.687
+UK,Seabirds,All,2017,63.663,61.298,55.201,70.180
+UK,Seabirds,All,2018,60.854,61.227,55.274,70.099
+UK,Seabirds,All,2019,61.478,61.254,55.138,70.175
+UK,Seabirds,All,2020,,61.200,54.842,70.317
+UK,Seabirds,All,2021,62.444,60.537,54.020,69.764
+UK,Seabirds,All,2022,63.067,58.725,51.989,68.000
+UK,Seabirds,All,2023,56.918,55.575,49.250,64.322
+UK,Seabirds,All,2024,49.146,51.715,45.602,59.862
+UK,Seabirds,All,2025,49.760,47.797,41.548,55.321
+UK,Upland,All,1994,100.000,100.000,100.000,100.000
+UK,Upland,All,1995,109.431,100.709,99.266,103.180
+UK,Upland,All,1996,99.770,100.163,97.731,104.566
+UK,Upland,All,1997,96.630,99.714,96.198,105.659
+UK,Upland,All,1998,105.515,99.979,96.200,106.111
+UK,Upland,All,1999,99.672,100.279,96.031,106.216
+UK,Upland,All,2000,106.535,100.166,96.005,106.166
+UK,Upland,All,2001,,99.505,95.763,105.498
+UK,Upland,All,2002,99.448,98.757,94.942,104.576
+UK,Upland,All,2003,98.604,98.390,94.384,104.356
+UK,Upland,All,2004,104.082,98.085,94.049,104.258
+UK,Upland,All,2005,99.291,96.810,92.839,103.033
+UK,Upland,All,2006,94.024,95.357,90.691,101.014
+UK,Upland,All,2007,97.311,94.142,89.283,100.077
+UK,Upland,All,2008,97.249,92.521,87.705,98.161
+UK,Upland,All,2009,93.252,89.888,85.419,95.087
+UK,Upland,All,2010,87.633,86.685,82.643,91.719
+UK,Upland,All,2011,81.521,84.323,80.619,89.855
+UK,Upland,All,2012,85.839,83.979,80.213,89.847
+UK,Upland,All,2013,85.023,85.593,81.814,91.799
+UK,Upland,All,2014,92.644,88.278,84.263,94.854
+UK,Upland,All,2015,96.779,90.278,86.038,96.376
+UK,Upland,All,2016,92.204,90.644,86.443,96.633
+UK,Upland,All,2017,93.829,89.988,85.938,96.108
+UK,Upland,All,2018,88.057,88.426,83.949,95.032
+UK,Upland,All,2019,87.343,87.161,82.962,93.371
+UK,Upland,All,2020,,86.788,82.650,92.389
+UK,Upland,All,2021,89.139,86.988,82.480,91.982
+UK,Upland,All,2022,87.609,87.157,82.641,92.686
+UK,Upland,All,2023,94.493,86.595,82.152,92.004
+UK,Upland,All,2024,83.310,84.221,79.347,90.063
+UK,Upland,All,2025,82.648,81.208,75.558,87.570
+UK,Upland,Generalists,1994,100.000,100.000,100.000,100.000
+UK,Upland,Generalists,1995,111.317,99.620,96.830,103.555
+UK,Upland,Generalists,1996,94.435,98.261,93.112,105.594
+UK,Upland,Generalists,1997,94.974,97.893,91.481,107.586
+UK,Upland,Generalists,1998,103.645,99.053,91.847,109.996
+UK,Upland,Generalists,1999,98.910,100.530,92.749,111.622
+UK,Upland,Generalists,2000,114.629,101.682,93.295,114.105
+UK,Upland,Generalists,2001,,101.576,93.445,115.062
+UK,Upland,Generalists,2002,102.156,101.250,93.697,114.355
+UK,Upland,Generalists,2003,97.268,102.001,94.809,115.561
+UK,Upland,Generalists,2004,113.137,103.675,95.942,117.064
+UK,Upland,Generalists,2005,108.266,104.240,96.266,116.874
+UK,Upland,Generalists,2006,102.508,103.504,95.952,115.907
+UK,Upland,Generalists,2007,108.514,101.859,94.170,114.198
+UK,Upland,Generalists,2008,105.206,98.493,91.439,110.566
+UK,Upland,Generalists,2009,98.353,93.281,86.250,104.847
+UK,Upland,Generalists,2010,85.457,87.646,80.446,98.837
+UK,Upland,Generalists,2011,78.817,84.263,77.426,95.624
+UK,Upland,Generalists,2012,88.674,84.862,77.528,95.623
+UK,Upland,Generalists,2013,87.955,88.495,81.283,99.964
+UK,Upland,Generalists,2014,100.575,93.266,84.528,105.372
+UK,Upland,Generalists,2015,104.654,96.777,87.589,107.203
+UK,Upland,Generalists,2016,101.506,97.952,89.344,108.262
+UK,Upland,Generalists,2017,103.163,97.041,88.926,107.349
+UK,Upland,Generalists,2018,90.865,95.024,86.873,105.864
+UK,Upland,Generalists,2019,96.792,93.999,85.935,106.113
+UK,Upland,Generalists,2020,,94.629,86.848,107.333
+UK,Upland,Generalists,2021,98.272,96.625,89.029,110.115
+UK,Upland,Generalists,2022,100.604,99.216,91.163,112.071
+UK,Upland,Generalists,2023,113.454,100.978,92.708,112.923
+UK,Upland,Generalists,2024,100.478,100.474,91.782,112.542
+UK,Upland,Generalists,2025,100.513,98.435,88.651,111.522
+UK,Upland,Specialists,1994,100.000,100.000,100.000,100.000
+UK,Upland,Specialists,1995,110.548,101.786,99.881,104.561
+UK,Upland,Specialists,1996,107.214,102.052,98.733,107.246
+UK,Upland,Specialists,1997,99.792,101.430,97.034,108.324
+UK,Upland,Specialists,1998,109.542,100.496,95.941,107.746
+UK,Upland,Specialists,1999,100.114,99.400,94.877,106.657
+UK,Upland,Specialists,2000,102.538,97.758,93.257,105.241
+UK,Upland,Specialists,2001,,96.001,91.196,102.942
+UK,Upland,Specialists,2002,95.763,94.380,89.730,100.921
+UK,Upland,Specialists,2003,97.508,92.997,88.565,99.045
+UK,Upland,Specialists,2004,97.520,91.406,86.744,97.134
+UK,Upland,Specialists,2005,91.425,88.921,84.105,94.642
+UK,Upland,Specialists,2006,87.748,86.988,82.434,92.060
+UK,Upland,Specialists,2007,88.595,85.913,80.466,91.129
+UK,Upland,Specialists,2008,89.360,85.378,79.934,91.315
+UK,Upland,Specialists,2009,87.596,84.774,79.272,90.566
+UK,Upland,Specialists,2010,89.286,83.904,78.645,89.393
+UK,Upland,Specialists,2011,83.522,82.928,78.211,88.523
+UK,Upland,Specialists,2012,84.564,82.119,78.032,87.615
+UK,Upland,Specialists,2013,83.724,81.903,77.600,87.611
+UK,Upland,Specialists,2014,86.785,82.327,77.951,88.125
+UK,Upland,Specialists,2015,88.121,82.428,77.955,88.083
+UK,Upland,Specialists,2016,83.258,81.761,77.215,87.503
+UK,Upland,Specialists,2017,84.274,81.328,76.851,86.884
+UK,Upland,Specialists,2018,83.441,80.494,75.908,85.608
+UK,Upland,Specialists,2019,81.161,79.581,75.124,84.382
+UK,Upland,Specialists,2020,,78.745,74.296,83.359
+UK,Upland,Specialists,2021,81.652,77.738,73.335,82.608
+UK,Upland,Specialists,2022,76.429,76.310,71.911,81.204
+UK,Upland,Specialists,2023,81.325,74.429,69.779,79.069
+UK,Upland,Specialists,2024,71.464,70.970,66.196,75.372
+UK,Upland,Specialists,2025,68.934,67.288,62.525,72.018
+UK,Wetland,All,1975,100.000,100.000,100.000,100.000
+UK,Wetland,All,1976,96.023,100.713,98.312,103.465
+UK,Wetland,All,1977,99.523,101.434,96.964,105.924
+UK,Wetland,All,1978,98.885,100.298,94.536,106.209
+UK,Wetland,All,1979,91.682,98.485,92.487,104.824
+UK,Wetland,All,1980,94.617,96.750,90.666,103.215
+UK,Wetland,All,1981,96.640,94.884,88.335,102.309
+UK,Wetland,All,1982,84.839,91.911,84.604,100.402
+UK,Wetland,All,1983,83.377,89.376,82.078,98.724
+UK,Wetland,All,1984,84.432,87.771,80.833,97.119
+UK,Wetland,All,1985,86.696,86.894,79.713,96.749
+UK,Wetland,All,1986,81.546,86.917,79.026,98.173
+UK,Wetland,All,1987,83.007,88.162,79.235,99.604
+UK,Wetland,All,1988,87.735,90.286,81.087,100.970
+UK,Wetland,All,1989,92.001,91.663,81.859,102.865
+UK,Wetland,All,1990,92.311,92.029,81.162,103.143
+UK,Wetland,All,1991,84.639,91.603,80.436,102.318
+UK,Wetland,All,1992,88.024,91.831,80.575,102.991
+UK,Wetland,All,1993,88.500,93.359,82.046,104.506
+UK,Wetland,All,1994,89.166,95.883,83.718,105.962
+UK,Wetland,All,1995,104.505,98.223,85.679,108.923
+UK,Wetland,All,1996,97.715,98.938,85.590,110.482
+UK,Wetland,All,1997,92.293,98.990,85.837,111.818
+UK,Wetland,All,1998,95.138,99.914,87.509,112.635
+UK,Wetland,All,1999,97.908,101.883,87.900,115.440
+UK,Wetland,All,2000,103.900,104.226,90.279,119.015
+UK,Wetland,All,2001,,105.966,92.020,120.178
+UK,Wetland,All,2002,104.417,106.754,93.265,121.258
+UK,Wetland,All,2003,105.407,106.488,92.485,121.385
+UK,Wetland,All,2004,102.744,105.294,91.732,120.476
+UK,Wetland,All,2005,98.820,103.781,88.634,118.400
+UK,Wetland,All,2006,99.361,102.542,89.333,116.797
+UK,Wetland,All,2007,99.880,102.428,88.731,117.466
+UK,Wetland,All,2008,104.478,101.810,89.073,116.062
+UK,Wetland,All,2009,94.080,100.100,87.075,114.172
+UK,Wetland,All,2010,100.897,97.688,84.560,112.012
+UK,Wetland,All,2011,88.655,94.860,83.016,107.383
+UK,Wetland,All,2012,89.373,93.120,81.491,105.482
+UK,Wetland,All,2013,87.877,93.094,81.462,106.013
+UK,Wetland,All,2014,91.898,94.589,82.907,107.098
+UK,Wetland,All,2015,96.498,96.461,84.810,109.494
+UK,Wetland,All,2016,98.259,97.367,85.569,111.128
+UK,Wetland,All,2017,99.704,96.716,84.264,109.035
+UK,Wetland,All,2018,87.569,95.100,82.998,106.801
+UK,Wetland,All,2019,90.461,94.218,82.142,105.299
+UK,Wetland,All,2020,,94.267,81.313,106.193
+UK,Wetland,All,2021,94.223,94.555,81.862,106.756
+UK,Wetland,All,2022,92.199,94.469,82.342,106.352
+UK,Wetland,All,2023,95.903,93.735,81.840,105.326
+UK,Wetland,All,2024,85.070,92.298,80.142,104.021
+UK,Wetland,All,2025,91.059,90.957,78.456,101.884
+UK,Wetland,Wetmeadow,1975,100.000,100.000,100.000,100.000
+UK,Wetland,Wetmeadow,1976,95.546,100.155,94.340,103.140
+UK,Wetland,Wetmeadow,1977,91.624,99.601,89.623,105.388
+UK,Wetland,Wetmeadow,1978,98.438,98.460,86.425,106.009
+UK,Wetland,Wetmeadow,1979,90.195,95.798,85.439,101.483
+UK,Wetland,Wetmeadow,1980,92.380,93.315,82.724,100.058
+UK,Wetland,Wetmeadow,1981,86.909,89.300,78.331,97.757
+UK,Wetland,Wetmeadow,1982,81.426,84.402,72.126,98.253
+UK,Wetland,Wetmeadow,1983,69.916,80.265,66.106,96.752
+UK,Wetland,Wetmeadow,1984,74.608,78.159,62.275,96.861
+UK,Wetland,Wetmeadow,1985,82.173,76.872,60.137,95.661
+UK,Wetland,Wetmeadow,1986,68.345,74.971,57.003,91.711
+UK,Wetland,Wetmeadow,1987,70.068,73.294,56.093,91.127
+UK,Wetland,Wetmeadow,1988,70.314,72.109,52.024,91.808
+UK,Wetland,Wetmeadow,1989,66.440,71.316,50.177,91.495
+UK,Wetland,Wetmeadow,1990,69.953,70.870,50.568,90.875
+UK,Wetland,Wetmeadow,1991,68.956,70.148,48.776,89.525
+UK,Wetland,Wetmeadow,1992,66.215,69.098,46.888,86.717
+UK,Wetland,Wetmeadow,1993,63.719,68.339,46.583,86.347
+UK,Wetland,Wetmeadow,1994,63.228,68.378,49.678,82.248
+UK,Wetland,Wetmeadow,1995,70.301,69.272,48.881,84.631
+UK,Wetland,Wetmeadow,1996,71.876,69.240,49.322,84.727
+UK,Wetland,Wetmeadow,1997,63.151,67.936,48.651,81.696
+UK,Wetland,Wetmeadow,1998,63.150,66.500,46.625,80.526
+UK,Wetland,Wetmeadow,1999,59.237,65.861,46.880,80.097
+UK,Wetland,Wetmeadow,2000,66.878,66.297,46.352,79.693
+UK,Wetland,Wetmeadow,2001,,66.799,46.561,82.384
+UK,Wetland,Wetmeadow,2002,62.281,66.770,47.742,83.419
+UK,Wetland,Wetmeadow,2003,68.731,65.582,45.616,81.008
+UK,Wetland,Wetmeadow,2004,61.193,62.536,44.002,75.007
+UK,Wetland,Wetmeadow,2005,53.428,58.585,40.977,72.640
+UK,Wetland,Wetmeadow,2006,52.908,55.069,40.669,67.629
+UK,Wetland,Wetmeadow,2007,51.922,54.179,39.922,63.643
+UK,Wetland,Wetmeadow,2008,57.440,53.454,38.945,65.664
+UK,Wetland,Wetmeadow,2009,44.929,52.504,38.412,63.593
+UK,Wetland,Wetmeadow,2010,58.857,51.721,37.422,62.031
+UK,Wetland,Wetmeadow,2011,44.383,50.781,37.370,60.419
+UK,Wetland,Wetmeadow,2012,47.815,50.909,37.302,61.507
+UK,Wetland,Wetmeadow,2013,52.248,52.124,37.726,63.733
+UK,Wetland,Wetmeadow,2014,51.287,53.713,39.893,64.954
+UK,Wetland,Wetmeadow,2015,55.162,55.229,40.526,66.665
+UK,Wetland,Wetmeadow,2016,56.435,56.014,42.022,67.098
+UK,Wetland,Wetmeadow,2017,59.652,55.733,40.485,66.480
+UK,Wetland,Wetmeadow,2018,49.708,54.733,39.928,66.736
+UK,Wetland,Wetmeadow,2019,50.435,54.410,40.408,65.000
+UK,Wetland,Wetmeadow,2020,,55.015,39.870,65.931
+UK,Wetland,Wetmeadow,2021,57.176,55.649,40.068,67.204
+UK,Wetland,Wetmeadow,2022,53.282,55.511,40.329,66.902
+UK,Wetland,Wetmeadow,2023,57.769,54.334,39.898,65.168
+UK,Wetland,Wetmeadow,2024,47.809,51.759,38.878,60.986
+UK,Wetland,Wetmeadow,2025,47.492,48.545,35.660,57.662
+UK,Wintering waterbirds,All,1975,100.000,100.000,,
+UK,Wintering waterbirds,All,1976,94.831,101.894,,
+UK,Wintering waterbirds,All,1977,95.427,103.424,,
+UK,Wintering waterbirds,All,1978,103.252,106.891,,
+UK,Wintering waterbirds,All,1979,105.203,111.292,,
+UK,Wintering waterbirds,All,1980,116.778,117.173,,
+UK,Wintering waterbirds,All,1981,116.913,123.986,,
+UK,Wintering waterbirds,All,1982,125.864,130.115,,
+UK,Wintering waterbirds,All,1983,131.550,137.899,,
+UK,Wintering waterbirds,All,1984,141.642,144.858,,
+UK,Wintering waterbirds,All,1985,151.089,152.135,,
+UK,Wintering waterbirds,All,1986,148.009,159.812,,
+UK,Wintering waterbirds,All,1987,160.360,167.380,,
+UK,Wintering waterbirds,All,1988,174.002,175.504,,
+UK,Wintering waterbirds,All,1989,173.347,182.196,,
+UK,Wintering waterbirds,All,1990,188.259,188.534,,
+UK,Wintering waterbirds,All,1991,187.036,193.009,,
+UK,Wintering waterbirds,All,1992,185.056,197.031,,
+UK,Wintering waterbirds,All,1993,190.454,202.562,,
+UK,Wintering waterbirds,All,1994,201.188,209.727,,
+UK,Wintering waterbirds,All,1995,215.898,216.613,,
+UK,Wintering waterbirds,All,1996,217.645,220.537,,
+UK,Wintering waterbirds,All,1997,214.207,222.014,,
+UK,Wintering waterbirds,All,1998,206.436,222.531,,
+UK,Wintering waterbirds,All,1999,217.057,224.293,,
+UK,Wintering waterbirds,All,2000,219.590,225.850,,
+UK,Wintering waterbirds,All,2001,224.130,226.866,,
+UK,Wintering waterbirds,All,2002,216.623,226.085,,
+UK,Wintering waterbirds,All,2003,215.419,224.678,,
+UK,Wintering waterbirds,All,2004,215.199,223.326,,
+UK,Wintering waterbirds,All,2005,220.450,221.488,,
+UK,Wintering waterbirds,All,2006,205.743,219.284,,
+UK,Wintering waterbirds,All,2007,212.270,217.840,,
+UK,Wintering waterbirds,All,2008,207.570,217.089,,
+UK,Wintering waterbirds,All,2009,208.258,216.530,,
+UK,Wintering waterbirds,All,2010,214.387,215.308,,
+UK,Wintering waterbirds,All,2011,203.656,212.331,,
+UK,Wintering waterbirds,All,2012,199.857,209.069,,
+UK,Wintering waterbirds,All,2013,195.490,206.550,,
+UK,Wintering waterbirds,All,2014,195.502,205.341,,
+UK,Wintering waterbirds,All,2015,196.905,205.803,,
+UK,Wintering waterbirds,All,2016,212.354,205.575,,
+UK,Wintering waterbirds,All,2017,187.705,202.885,,
+UK,Wintering waterbirds,All,2018,192.159,199.419,,
+UK,Wintering waterbirds,All,2019,189.064,196.311,,
+UK,Wintering waterbirds,All,2020,,193.562,,
+UK,Wintering waterbirds,All,2021,183.229,191.524,,
+UK,Wintering waterbirds,All,2022,183.855,190.386,,
+UK,Wintering waterbirds,All,2023,188.393,189.649,,
+UK,Wintering waterbirds,All,2024,179.716,187.646,,
+UK,Wintering waterbirds,Waders,1975,100.000,100.000,,
+UK,Wintering waterbirds,Waders,1976,90.148,97.730,,
+UK,Wintering waterbirds,Waders,1977,89.759,96.687,,
+UK,Wintering waterbirds,Waders,1978,89.274,97.479,,
+UK,Wintering waterbirds,Waders,1979,100.955,100.725,,
+UK,Wintering waterbirds,Waders,1980,103.482,104.055,,
+UK,Wintering waterbirds,Waders,1981,99.263,108.601,,
+UK,Wintering waterbirds,Waders,1982,108.465,112.854,,
+UK,Wintering waterbirds,Waders,1983,113.656,118.623,,
+UK,Wintering waterbirds,Waders,1984,122.217,124.369,,
+UK,Wintering waterbirds,Waders,1985,130.093,130.471,,
+UK,Wintering waterbirds,Waders,1986,120.901,138.263,,
+UK,Wintering waterbirds,Waders,1987,141.123,147.090,,
+UK,Wintering waterbirds,Waders,1988,151.951,156.505,,
+UK,Wintering waterbirds,Waders,1989,161.269,163.061,,
+UK,Wintering waterbirds,Waders,1990,160.939,171.598,,
+UK,Wintering waterbirds,Waders,1991,168.094,179.031,,
+UK,Wintering waterbirds,Waders,1992,181.237,185.219,,
+UK,Wintering waterbirds,Waders,1993,174.142,191.496,,
+UK,Wintering waterbirds,Waders,1994,204.562,196.315,,
+UK,Wintering waterbirds,Waders,1995,184.100,198.913,,
+UK,Wintering waterbirds,Waders,1996,187.791,199.935,,
+UK,Wintering waterbirds,Waders,1997,198.308,200.981,,
+UK,Wintering waterbirds,Waders,1998,185.241,201.168,,
+UK,Wintering waterbirds,Waders,1999,191.141,202.631,,
+UK,Wintering waterbirds,Waders,2000,204.010,204.048,,
+UK,Wintering waterbirds,Waders,2001,199.296,203.910,,
+UK,Wintering waterbirds,Waders,2002,189.335,201.997,,
+UK,Wintering waterbirds,Waders,2003,190.080,200.072,,
+UK,Wintering waterbirds,Waders,2004,193.210,198.695,,
+UK,Wintering waterbirds,Waders,2005,186.307,196.886,,
+UK,Wintering waterbirds,Waders,2006,188.635,195.083,,
+UK,Wintering waterbirds,Waders,2007,189.071,192.572,,
+UK,Wintering waterbirds,Waders,2008,180.841,189.040,,
+UK,Wintering waterbirds,Waders,2009,173.919,185.365,,
+UK,Wintering waterbirds,Waders,2010,179.539,183.034,,
+UK,Wintering waterbirds,Waders,2011,165.462,181.783,,
+UK,Wintering waterbirds,Waders,2012,181.716,181.820,,
+UK,Wintering waterbirds,Waders,2013,176.074,181.974,,
+UK,Wintering waterbirds,Waders,2014,169.539,181.683,,
+UK,Wintering waterbirds,Waders,2015,172.728,182.161,,
+UK,Wintering waterbirds,Waders,2016,185.565,182.243,,
+UK,Wintering waterbirds,Waders,2017,172.064,180.490,,
+UK,Wintering waterbirds,Waders,2018,166.066,178.516,,
+UK,Wintering waterbirds,Waders,2019,170.615,178.339,,
+UK,Wintering waterbirds,Waders,2020,,179.282,,
+UK,Wintering waterbirds,Waders,2021,171.864,181.696,,
+UK,Wintering waterbirds,Waders,2022,177.254,183.967,,
+UK,Wintering waterbirds,Waders,2023,186.949,186.301,,
+UK,Wintering waterbirds,Waders,2024,174.760,186.659,,
+UK,Wintering waterbirds,Wildfowl,1975,100.000,100.000,,
+UK,Wintering waterbirds,Wildfowl,1976,97.799,104.514,,
+UK,Wintering waterbirds,Wildfowl,1977,99.051,107.752,,
+UK,Wintering waterbirds,Wildfowl,1978,112.811,113.060,,
+UK,Wintering waterbirds,Wildfowl,1979,107.876,118.261,,
+UK,Wintering waterbirds,Wildfowl,1980,125.694,125.954,,
+UK,Wintering waterbirds,Wildfowl,1981,129.160,134.398,,
+UK,Wintering waterbirds,Wildfowl,1982,137.794,141.889,,
+UK,Wintering waterbirds,Wildfowl,1983,143.794,151.135,,
+UK,Wintering waterbirds,Wildfowl,1984,154.943,158.941,,
+UK,Wintering waterbirds,Wildfowl,1985,165.481,167.034,,
+UK,Wintering waterbirds,Wildfowl,1986,166.772,174.636,,
+UK,Wintering waterbirds,Wildfowl,1987,173.582,181.374,,
+UK,Wintering waterbirds,Wildfowl,1988,189.133,188.683,,
+UK,Wintering waterbirds,Wildfowl,1989,182.552,195.524,,
+UK,Wintering waterbirds,Wildfowl,1990,206.537,200.684,,
+UK,Wintering waterbirds,Wildfowl,1991,200.291,203.572,,
+UK,Wintering waterbirds,Wildfowl,1992,190.099,206.477,,
+UK,Wintering waterbirds,Wildfowl,1993,202.255,211.693,,
+UK,Wintering waterbirds,Wildfowl,1994,202.956,220.234,,
+UK,Wintering waterbirds,Wildfowl,1995,237.152,229.584,,
+UK,Wintering waterbirds,Wildfowl,1996,237.709,235.199,,
+UK,Wintering waterbirds,Wildfowl,1997,226.117,236.940,,
+UK,Wintering waterbirds,Wildfowl,1998,221.231,237.653,,
+UK,Wintering waterbirds,Wildfowl,1999,234.741,239.609,,
+UK,Wintering waterbirds,Wildfowl,2000,231.405,241.266,,
+UK,Wintering waterbirds,Wildfowl,2001,241.253,242.958,,
+UK,Wintering waterbirds,Wildfowl,2002,235.123,242.823,,
+UK,Wintering waterbirds,Wildfowl,2003,232.742,241.700,,
+UK,Wintering waterbirds,Wildfowl,2004,230.561,240.347,,
+UK,Wintering waterbirds,Wildfowl,2005,243.201,238.471,,
+UK,Wintering waterbirds,Wildfowl,2006,218.204,236.006,,
+UK,Wintering waterbirds,Wildfowl,2007,228.299,235.174,,
+UK,Wintering waterbirds,Wildfowl,2008,225.646,236.077,,
+UK,Wintering waterbirds,Wildfowl,2009,231.080,237.420,,
+UK,Wintering waterbirds,Wildfowl,2010,237.559,236.880,,
+UK,Wintering waterbirds,Wildfowl,2011,229.001,232.808,,
+UK,Wintering waterbirds,Wildfowl,2012,212.820,227.499,,
+UK,Wintering waterbirds,Wildfowl,2013,209.124,223.352,,
+UK,Wintering waterbirds,Wildfowl,2014,213.006,221.587,,
+UK,Wintering waterbirds,Wildfowl,2015,213.345,222.044,,
+UK,Wintering waterbirds,Wildfowl,2016,230.512,221.630,,
+UK,Wintering waterbirds,Wildfowl,2017,199.092,218.360,,
+UK,Wintering waterbirds,Wildfowl,2018,209.712,213.982,,
+UK,Wintering waterbirds,Wildfowl,2019,202.060,209.154,,
+UK,Wintering waterbirds,Wildfowl,2020,,204.300,,
+UK,Wintering waterbirds,Wildfowl,2021,192.197,199.819,,
+UK,Wintering waterbirds,Wildfowl,2022,190.307,196.873,,
+UK,Wintering waterbirds,Wildfowl,2023,192.300,194.553,,
+UK,Wintering waterbirds,Wildfowl,2024,185.250,191.334,,
+UK,Woodland,All,1970,100.000,100.000,100.000,100.000
+UK,Woodland,All,1971,105.963,102.749,101.775,104.128
+UK,Woodland,All,1972,111.581,105.045,103.310,107.576
+UK,Woodland,All,1973,109.183,105.880,103.409,109.407
+UK,Woodland,All,1974,109.095,105.369,102.356,109.663
+UK,Woodland,All,1975,109.741,104.174,100.690,108.595
+UK,Woodland,All,1976,102.518,102.214,98.596,107.262
+UK,Woodland,All,1977,107.430,99.893,96.359,105.223
+UK,Woodland,All,1978,99.067,97.317,93.820,103.160
+UK,Woodland,All,1979,91.958,95.591,91.943,101.315
+UK,Woodland,All,1980,101.743,95.317,91.413,101.166
+UK,Woodland,All,1981,103.141,95.246,91.324,101.235
+UK,Woodland,All,1982,92.933,94.688,90.676,100.739
+UK,Woodland,All,1983,99.358,94.115,89.983,100.223
+UK,Woodland,All,1984,98.325,93.080,88.808,99.183
+UK,Woodland,All,1985,97.128,91.417,87.136,97.127
+UK,Woodland,All,1986,87.396,89.739,85.592,95.663
+UK,Woodland,All,1987,88.680,89.198,84.640,95.342
+UK,Woodland,All,1988,93.967,89.449,84.595,95.664
+UK,Woodland,All,1989,96.970,88.889,84.043,94.959
+UK,Woodland,All,1990,90.942,86.581,81.824,92.334
+UK,Woodland,All,1991,83.306,83.274,78.564,88.912
+UK,Woodland,All,1992,80.009,80.413,75.818,85.988
+UK,Woodland,All,1993,81.500,78.810,74.274,84.452
+UK,Woodland,All,1994,81.855,78.262,74.103,83.310
+UK,Woodland,All,1995,76.158,78.442,74.175,83.572
+UK,Woodland,All,1996,81.483,79.161,74.323,84.776
+UK,Woodland,All,1997,84.345,79.757,74.585,85.306
+UK,Woodland,All,1998,80.881,79.679,74.372,85.319
+UK,Woodland,All,1999,79.932,79.168,73.489,84.237
+UK,Woodland,All,2000,80.944,78.494,73.009,83.305
+UK,Woodland,All,2001,,77.724,72.470,82.954
+UK,Woodland,All,2002,76.807,77.059,71.320,82.692
+UK,Woodland,All,2003,79.359,76.727,71.307,82.317
+UK,Woodland,All,2004,76.712,76.624,71.382,82.172
+UK,Woodland,All,2005,80.851,76.757,71.468,82.727
+UK,Woodland,All,2006,76.408,76.915,71.817,82.799
+UK,Woodland,All,2007,79.443,77.243,72.016,83.210
+UK,Woodland,All,2008,82.346,77.556,72.783,84.037
+UK,Woodland,All,2009,72.226,77.965,72.886,84.360
+UK,Woodland,All,2010,82.120,79.031,73.672,85.439
+UK,Woodland,All,2011,83.848,79.831,74.249,86.483
+UK,Woodland,All,2012,84.135,79.702,73.639,86.016
+UK,Woodland,All,2013,73.289,78.940,73.235,85.272
+UK,Woodland,All,2014,81.853,78.413,72.994,84.283
+UK,Woodland,All,2015,81.660,77.556,72.243,83.108
+UK,Woodland,All,2016,77.487,76.016,70.392,81.544
+UK,Woodland,All,2017,75.266,74.089,68.631,79.193
+UK,Woodland,All,2018,71.782,72.058,66.967,77.478
+UK,Woodland,All,2019,74.697,70.061,65.216,75.528
+UK,Woodland,All,2020,,67.966,62.989,73.032
+UK,Woodland,All,2021,66.467,66.310,61.613,71.204
+UK,Woodland,All,2022,64.385,65.779,61.204,70.330
+UK,Woodland,All,2023,69.227,66.375,61.676,71.143
+UK,Woodland,All,2024,70.610,67.196,62.341,72.280
+UK,Woodland,All,2025,68.150,67.522,61.957,72.272
+UK,Woodland,Generalists,1970,100.000,100.000,100.000,100.000
+UK,Woodland,Generalists,1971,109.274,104.323,103.247,105.432
+UK,Woodland,Generalists,1972,119.172,108.904,106.888,111.087
+UK,Woodland,Generalists,1973,117.753,111.986,109.110,114.830
+UK,Woodland,Generalists,1974,120.823,113.042,109.739,116.580
+UK,Woodland,Generalists,1975,122.806,111.737,108.270,115.787
+UK,Woodland,Generalists,1976,112.050,108.135,104.575,112.295
+UK,Woodland,Generalists,1977,110.611,103.474,99.815,107.450
+UK,Woodland,Generalists,1978,103.200,98.923,95.101,103.166
+UK,Woodland,Generalists,1979,92.236,95.862,91.922,100.251
+UK,Woodland,Generalists,1980,103.607,94.960,91.106,99.480
+UK,Woodland,Generalists,1981,108.931,94.555,90.724,99.141
+UK,Woodland,Generalists,1982,88.998,93.768,89.959,98.352
+UK,Woodland,Generalists,1983,101.132,93.708,89.667,98.220
+UK,Woodland,Generalists,1984,103.189,93.436,89.383,98.370
+UK,Woodland,Generalists,1985,100.889,92.189,88.023,96.967
+UK,Woodland,Generalists,1986,89.913,90.841,86.748,95.691
+UK,Woodland,Generalists,1987,90.978,91.049,87.067,95.819
+UK,Woodland,Generalists,1988,100.280,92.542,88.451,97.404
+UK,Woodland,Generalists,1989,103.664,93.375,89.277,98.435
+UK,Woodland,Generalists,1990,102.014,92.528,88.466,97.632
+UK,Woodland,Generalists,1991,88.888,90.956,87.015,96.289
+UK,Woodland,Generalists,1992,93.613,90.610,86.498,96.112
+UK,Woodland,Generalists,1993,97.563,91.565,87.439,97.400
+UK,Woodland,Generalists,1994,100.757,92.789,88.327,98.512
+UK,Woodland,Generalists,1995,99.650,93.464,88.625,99.169
+UK,Woodland,Generalists,1996,100.731,93.589,88.478,99.294
+UK,Woodland,Generalists,1997,94.450,93.794,88.532,99.600
+UK,Woodland,Generalists,1998,96.931,95.124,89.641,101.162
+UK,Woodland,Generalists,1999,104.525,97.385,91.643,103.911
+UK,Woodland,Generalists,2000,109.911,99.288,93.509,106.289
+UK,Woodland,Generalists,2001,,100.049,94.285,107.229
+UK,Woodland,Generalists,2002,103.362,100.294,94.634,107.498
+UK,Woodland,Generalists,2003,107.029,100.871,95.146,107.978
+UK,Woodland,Generalists,2004,105.569,101.939,96.113,108.974
+UK,Woodland,Generalists,2005,112.377,103.345,97.418,110.149
+UK,Woodland,Generalists,2006,106.592,104.508,98.465,111.711
+UK,Woodland,Generalists,2007,114.561,105.377,99.207,112.654
+UK,Woodland,Generalists,2008,113.772,105.355,99.160,112.463
+UK,Woodland,Generalists,2009,106.606,104.558,98.436,112.132
+UK,Woodland,Generalists,2010,111.461,103.662,97.676,110.983
+UK,Woodland,Generalists,2011,107.714,102.709,96.719,109.955
+UK,Woodland,Generalists,2012,111.159,102.097,96.095,109.304
+UK,Woodland,Generalists,2013,97.716,102.302,96.293,109.406
+UK,Woodland,Generalists,2014,113.006,103.972,98.019,111.500
+UK,Woodland,Generalists,2015,114.433,105.559,99.524,113.186
+UK,Woodland,Generalists,2016,112.555,105.966,99.849,113.517
+UK,Woodland,Generalists,2017,113.887,105.136,99.107,112.466
+UK,Woodland,Generalists,2018,103.808,103.471,97.159,110.552
+UK,Woodland,Generalists,2019,111.036,101.769,95.600,108.985
+UK,Woodland,Generalists,2020,,99.758,93.496,107.022
+UK,Woodland,Generalists,2021,102.752,97.705,91.633,104.944
+UK,Woodland,Generalists,2022,100.288,96.077,90.298,103.421
+UK,Woodland,Generalists,2023,98.982,95.097,89.531,102.201
+UK,Woodland,Generalists,2024,102.806,94.468,88.750,101.531
+UK,Woodland,Generalists,2025,98.246,93.598,87.397,101.762
+UK,Woodland,Specialists,1970,100.000,100.000,100.000,100.000
+UK,Woodland,Specialists,1971,103.923,101.767,100.380,103.804
+UK,Woodland,Specialists,1972,107.038,102.679,100.197,106.835
+UK,Woodland,Specialists,1973,104.095,102.196,98.394,107.778
+UK,Woodland,Specialists,1974,102.281,100.794,96.479,107.344
+UK,Woodland,Specialists,1975,102.249,99.663,94.820,107.096
+UK,Woodland,Specialists,1976,96.880,98.598,93.651,106.184
+UK,Woodland,Specialists,1977,105.225,97.587,92.049,105.610
+UK,Woodland,Specialists,1978,96.356,96.152,90.153,104.270
+UK,Woodland,Specialists,1979,91.496,95.217,89.239,103.695
+UK,Woodland,Specialists,1980,100.316,95.321,89.593,104.202
+UK,Woodland,Specialists,1981,99.494,95.450,89.679,104.204
+UK,Woodland,Specialists,1982,95.070,95.033,89.298,103.400
+UK,Woodland,Specialists,1983,97.993,94.150,88.206,102.856
+UK,Woodland,Specialists,1984,95.210,92.662,86.568,102.035
+UK,Woodland,Specialists,1985,94.633,90.756,84.570,99.725
+UK,Woodland,Specialists,1986,85.643,88.886,82.487,97.876
+UK,Woodland,Specialists,1987,87.047,87.910,81.522,97.322
+UK,Woodland,Specialists,1988,90.080,87.449,80.863,97.221
+UK,Woodland,Specialists,1989,92.863,86.110,78.908,95.205
+UK,Woodland,Specialists,1990,84.610,83.014,76.527,91.646
+UK,Woodland,Specialists,1991,79.868,78.805,72.966,87.005
+UK,Woodland,Specialists,1992,72.581,74.688,68.590,82.683
+UK,Woodland,Specialists,1993,72.926,71.867,64.932,79.373
+UK,Woodland,Specialists,1994,72.029,70.506,64.508,77.135
+UK,Woodland,Specialists,1995,65.079,70.499,64.273,76.803
+UK,Woodland,Specialists,1996,71.554,71.412,64.871,78.456
+UK,Woodland,Specialists,1997,77.669,72.134,65.312,79.713
+UK,Woodland,Specialists,1998,72.092,71.544,64.686,77.975
+UK,Woodland,Specialists,1999,68.324,70.071,63.527,76.143
+UK,Woodland,Specialists,2000,67.950,68.550,62.055,74.758
+UK,Woodland,Specialists,2001,,67.310,60.530,73.321
+UK,Woodland,Specialists,2002,64.755,66.382,59.816,73.005
+UK,Woodland,Specialists,2003,66.837,65.778,58.907,72.530
+UK,Woodland,Specialists,2004,63.984,65.316,59.191,71.928
+UK,Woodland,Specialists,2005,67.115,65.055,58.631,71.772
+UK,Woodland,Specialists,2006,63.315,64.903,58.769,71.702
+UK,Woodland,Specialists,2007,64.791,65.054,58.992,71.598
+UK,Woodland,Specialists,2008,68.553,65.451,58.751,73.274
+UK,Woodland,Specialists,2009,58.251,66.204,59.817,73.449
+UK,Woodland,Specialists,2010,68.950,67.827,61.221,74.673
+UK,Woodland,Specialists,2011,72.285,69.152,62.365,76.488
+UK,Woodland,Specialists,2012,71.562,69.186,62.486,76.422
+UK,Woodland,Specialists,2013,62.065,68.143,61.062,75.471
+UK,Woodland,Specialists,2014,68.167,66.948,60.089,73.545
+UK,Woodland,Specialists,2015,67.521,65.391,58.980,71.735
+UK,Woodland,Specialists,2016,62.976,63.361,56.819,69.568
+UK,Woodland,Specialists,2017,59.983,61.229,54.758,67.796
+UK,Woodland,Specialists,2018,58.463,59.213,53.262,65.083
+UK,Woodland,Specialists,2019,60.040,57.255,51.102,63.335
+UK,Woodland,Specialists,2020,,55.266,49.424,61.054
+UK,Woodland,Specialists,2021,52.429,53.820,48.031,58.860
+UK,Woodland,Specialists,2022,50.602,53.614,48.435,58.585
+UK,Woodland,Specialists,2023,56.691,54.602,49.070,60.080
+UK,Woodland,Specialists,2024,57.322,55.782,49.660,61.806
+UK,Woodland,Specialists,2025,55.589,56.433,49.509,62.297
+England,All species,All,1970,100.000,100.000,100.000,100.000
+England,All species,All,1971,104.980,101.540,100.855,102.285
+England,All species,All,1972,109.661,103.974,102.622,105.597
+England,All species,All,1973,108.879,105.692,103.893,108.121
+England,All species,All,1974,110.327,106.908,104.547,109.985
+England,All species,All,1975,112.631,107.548,105.389,111.057
+England,All species,All,1976,109.848,107.458,105.504,110.802
+England,All species,All,1977,113.272,106.454,104.334,109.981
+England,All species,All,1978,106.470,104.303,102.054,107.768
+England,All species,All,1979,99.936,102.205,99.519,105.965
+England,All species,All,1980,105.593,100.863,98.528,104.715
+England,All species,All,1981,106.405,99.811,97.197,103.857
+England,All species,All,1982,97.636,98.373,95.594,102.423
+England,All species,All,1983,100.005,97.150,94.122,101.389
+England,All species,All,1984,101.554,95.973,92.921,100.027
+England,All species,All,1985,98.576,94.577,91.575,98.759
+England,All species,All,1986,93.069,93.536,90.611,97.661
+England,All species,All,1987,93.517,93.806,90.542,97.970
+England,All species,All,1988,98.260,95.054,91.772,99.277
+England,All species,All,1989,101.916,95.887,92.600,100.459
+England,All species,All,1990,99.578,95.020,91.642,99.600
+England,All species,All,1991,91.871,93.365,89.984,98.096
+England,All species,All,1992,93.486,91.903,88.564,96.371
+England,All species,All,1993,90.966,91.314,87.802,95.879
+England,All species,All,1994,94.212,91.570,87.905,95.940
+England,All species,All,1995,95.339,92.054,88.389,96.344
+England,All species,All,1996,95.504,92.084,88.364,96.146
+England,All species,All,1997,92.220,91.941,88.446,95.905
+England,All species,All,1998,92.848,92.227,88.590,96.323
+England,All species,All,1999,95.066,93.015,89.147,97.163
+England,All species,All,2000,97.216,93.835,90.001,98.217
+England,All species,All,2001,,94.423,90.680,98.947
+England,All species,All,2002,96.845,94.757,90.825,99.704
+England,All species,All,2003,97.342,95.007,91.065,99.631
+England,All species,All,2004,97.112,95.213,91.331,99.920
+England,All species,All,2005,98.913,95.383,91.434,100.097
+England,All species,All,2006,97.576,95.349,91.682,99.950
+England,All species,All,2007,96.647,95.338,91.650,100.004
+England,All species,All,2008,98.395,95.206,91.261,99.517
+England,All species,All,2009,94.530,94.937,91.080,99.179
+England,All species,All,2010,97.393,94.610,90.605,99.074
+England,All species,All,2011,96.620,94.039,90.179,98.318
+England,All species,All,2012,97.516,93.357,89.051,97.541
+England,All species,All,2013,90.040,92.958,89.297,96.818
+England,All species,All,2014,94.282,93.412,89.007,97.658
+England,All species,All,2015,99.100,94.102,89.638,98.047
+England,All species,All,2016,97.984,94.064,90.095,98.311
+England,All species,All,2017,97.429,93.137,89.063,97.125
+England,All species,All,2018,88.827,91.784,87.897,96.055
+England,All species,All,2019,94.726,90.794,86.829,94.892
+England,All species,All,2020,,89.901,85.794,93.825
+England,All species,All,2021,91.582,88.968,85.049,92.634
+England,All species,All,2022,89.447,88.010,83.817,91.642
+England,All species,All,2023,89.196,87.070,83.044,90.510
+England,All species,All,2024,87.931,86.055,82.624,89.273
+England,All species,All,2025,87.496,84.784,80.993,88.216
+England,Farmland,All,1970,100.000,100.000,100.000,100.000
+England,Farmland,All,1971,103.744,98.951,97.504,100.440
+England,Farmland,All,1972,104.320,98.576,95.733,101.631
+England,Farmland,All,1973,101.123,98.859,94.779,102.976
+England,Farmland,All,1974,101.931,100.187,95.206,105.494
+England,Farmland,All,1975,105.974,102.274,96.964,108.168
+England,Farmland,All,1976,109.953,103.811,98.134,110.157
+England,Farmland,All,1977,111.960,103.476,97.687,110.184
+England,Farmland,All,1978,103.756,100.841,94.795,107.773
+England,Farmland,All,1979,97.916,96.834,90.374,104.120
+England,Farmland,All,1980,97.181,92.296,85.810,99.345
+England,Farmland,All,1981,92.205,87.330,80.373,94.085
+England,Farmland,All,1982,81.663,82.291,76.201,88.346
+England,Farmland,All,1983,80.628,77.929,71.486,83.619
+England,Farmland,All,1984,80.029,74.046,67.592,79.966
+England,Farmland,All,1985,73.561,70.168,64.189,75.623
+England,Farmland,All,1986,67.583,66.687,60.989,72.069
+England,Farmland,All,1987,64.604,64.338,58.874,69.749
+England,Farmland,All,1988,64.592,63.285,57.754,68.812
+England,Farmland,All,1989,66.549,62.876,57.343,68.563
+England,Farmland,All,1990,68.231,62.088,56.292,67.584
+England,Farmland,All,1991,63.341,60.283,54.492,65.664
+England,Farmland,All,1992,59.137,57.873,52.101,63.377
+England,Farmland,All,1993,53.488,55.759,49.798,60.649
+England,Farmland,All,1994,56.470,54.659,48.435,59.570
+England,Farmland,All,1995,58.540,54.168,47.885,58.657
+England,Farmland,All,1996,56.958,53.489,47.019,57.759
+England,Farmland,All,1997,55.285,52.424,46.166,56.752
+England,Farmland,All,1998,51.221,51.336,45.158,55.652
+England,Farmland,All,1999,52.323,50.759,44.987,55.008
+England,Farmland,All,2000,53.291,50.694,45.076,55.377
+England,Farmland,All,2001,,50.891,45.538,55.527
+England,Farmland,All,2002,53.061,51.170,45.556,56.006
+England,Farmland,All,2003,53.655,51.361,45.494,56.245
+England,Farmland,All,2004,53.795,51.245,45.254,56.087
+England,Farmland,All,2005,53.275,50.674,44.765,55.317
+England,Farmland,All,2006,52.593,49.657,43.643,53.815
+England,Farmland,All,2007,48.620,48.452,42.579,52.585
+England,Farmland,All,2008,49.963,47.489,41.607,51.544
+England,Farmland,All,2009,47.572,46.784,40.950,50.858
+England,Farmland,All,2010,47.684,46.317,40.649,50.466
+England,Farmland,All,2011,48.316,45.838,40.115,49.804
+England,Farmland,All,2012,48.820,45.074,39.519,48.997
+England,Farmland,All,2013,43.933,44.105,38.758,47.927
+England,Farmland,All,2014,44.383,43.404,38.245,46.944
+England,Farmland,All,2015,46.013,42.965,37.619,46.223
+England,Farmland,All,2016,43.439,42.545,37.024,45.986
+England,Farmland,All,2017,44.993,42.133,36.527,45.917
+England,Farmland,All,2018,42.421,41.629,36.057,45.312
+England,Farmland,All,2019,42.477,41.150,35.497,44.665
+England,Farmland,All,2020,,40.637,35.193,44.121
+England,Farmland,All,2021,42.290,39.895,34.609,43.263
+England,Farmland,All,2022,40.407,38.806,33.662,42.442
+England,Farmland,All,2023,38.807,37.464,32.570,40.772
+England,Farmland,All,2024,37.185,35.984,31.391,39.276
+England,Farmland,All,2025,35.983,34.395,29.731,37.424
+England,Farmland,Generalists,1970,100.000,100.000,100.000,100.000
+England,Farmland,Generalists,1971,100.533,99.157,95.360,103.325
+England,Farmland,Generalists,1972,104.477,99.256,91.998,107.612
+England,Farmland,Generalists,1973,105.688,100.145,90.533,112.450
+England,Farmland,Generalists,1974,101.293,101.841,90.572,116.814
+England,Farmland,Generalists,1975,111.867,104.231,93.303,118.355
+England,Farmland,Generalists,1976,112.319,105.909,95.250,119.788
+England,Farmland,Generalists,1977,113.526,106.202,95.433,121.003
+England,Farmland,Generalists,1978,110.007,105.022,94.400,119.664
+England,Farmland,Generalists,1979,107.689,103.050,92.111,119.385
+England,Farmland,Generalists,1980,103.272,101.190,88.988,117.859
+England,Farmland,Generalists,1981,106.050,100.045,88.090,116.503
+England,Farmland,Generalists,1982,103.589,99.318,87.433,117.270
+England,Farmland,Generalists,1983,104.706,98.783,86.130,115.984
+England,Farmland,Generalists,1984,104.797,98.154,86.362,115.968
+England,Farmland,Generalists,1985,102.652,97.328,84.122,115.652
+England,Farmland,Generalists,1986,101.552,96.743,83.063,115.208
+England,Farmland,Generalists,1987,98.026,97.100,84.032,114.802
+England,Farmland,Generalists,1988,103.237,98.808,84.695,116.955
+England,Farmland,Generalists,1989,105.812,101.099,85.574,120.531
+England,Farmland,Generalists,1990,110.599,102.821,86.295,122.263
+England,Farmland,Generalists,1991,114.368,102.843,85.815,122.976
+England,Farmland,Generalists,1992,103.753,100.932,85.722,119.930
+England,Farmland,Generalists,1993,95.367,98.737,82.723,119.448
+England,Farmland,Generalists,1994,103.371,97.868,82.446,119.206
+England,Farmland,Generalists,1995,104.502,97.973,82.395,119.304
+England,Farmland,Generalists,1996,103.489,98.226,81.398,120.188
+England,Farmland,Generalists,1997,104.565,98.341,81.719,118.291
+England,Farmland,Generalists,1998,101.889,98.319,80.922,120.463
+England,Farmland,Generalists,1999,102.452,98.535,81.323,118.637
+England,Farmland,Generalists,2000,105.851,99.172,81.640,117.529
+England,Farmland,Generalists,2001,,100.111,81.416,119.501
+England,Farmland,Generalists,2002,103.037,101.510,82.129,121.643
+England,Farmland,Generalists,2003,111.684,103.360,84.133,124.604
+England,Farmland,Generalists,2004,108.814,104.866,85.872,127.322
+England,Farmland,Generalists,2005,111.065,105.748,87.442,128.675
+England,Farmland,Generalists,2006,115.092,105.565,86.792,127.032
+England,Farmland,Generalists,2007,106.770,104.093,85.181,123.515
+England,Farmland,Generalists,2008,109.003,102.173,83.488,122.269
+England,Farmland,Generalists,2009,102.512,100.405,82.116,119.923
+England,Farmland,Generalists,2010,102.103,99.436,81.057,118.833
+England,Farmland,Generalists,2011,104.318,99.075,81.882,118.517
+England,Farmland,Generalists,2012,109.360,98.467,80.255,118.653
+England,Farmland,Generalists,2013,98.186,97.127,79.319,114.199
+England,Farmland,Generalists,2014,98.469,95.913,78.726,114.770
+England,Farmland,Generalists,2015,102.539,94.897,77.990,113.926
+England,Farmland,Generalists,2016,97.853,93.539,77.107,112.037
+England,Farmland,Generalists,2017,96.681,92.022,75.470,109.666
+England,Farmland,Generalists,2018,93.455,90.706,74.615,108.818
+England,Farmland,Generalists,2019,93.951,89.819,73.785,108.069
+England,Farmland,Generalists,2020,,89.134,72.555,107.452
+England,Farmland,Generalists,2021,95.996,88.205,71.673,105.709
+England,Farmland,Generalists,2022,88.879,86.658,70.268,104.182
+England,Farmland,Generalists,2023,89.618,84.828,68.820,101.567
+England,Farmland,Generalists,2024,85.820,82.867,66.903,100.827
+England,Farmland,Generalists,2025,85.530,80.953,65.002,97.400
+England,Farmland,Specialists,1970,100.000,100.000,100.000,100.000
+England,Farmland,Specialists,1971,105.387,98.847,97.124,99.999
+England,Farmland,Specialists,1972,104.241,98.238,95.115,100.717
+England,Farmland,Specialists,1973,98.915,98.222,93.908,101.423
+England,Farmland,Specialists,1974,102.252,99.370,93.723,103.167
+England,Farmland,Specialists,1975,103.146,101.309,94.701,105.713
+England,Farmland,Specialists,1976,109.086,102.769,95.662,107.654
+England,Farmland,Specialists,1977,111.558,102.079,95.481,107.727
+England,Farmland,Specialists,1978,100.728,98.635,92.159,104.763
+England,Farmland,Specialists,1979,93.049,93.530,86.504,99.268
+England,Farmland,Specialists,1980,94.219,87.611,80.440,93.944
+England,Farmland,Specialists,1981,85.363,80.800,74.126,86.867
+England,Farmland,Specialists,1982,71.405,73.858,67.668,79.710
+England,Farmland,Specialists,1983,69.542,67.968,61.979,73.335
+England,Farmland,Specialists,1984,68.691,62.919,57.162,68.001
+England,Farmland,Specialists,1985,60.840,58.067,52.614,63.124
+England,Farmland,Specialists,1986,53.534,53.762,48.606,58.379
+England,Farmland,Specialists,1987,50.885,50.686,45.830,55.653
+England,Farmland,Specialists,1988,49.356,48.878,43.698,54.130
+England,Farmland,Specialists,1989,51.006,47.737,42.121,52.738
+England,Farmland,Specialists,1990,51.710,46.334,40.415,51.189
+England,Farmland,Specialists,1991,45.076,44.214,38.339,48.685
+England,Farmland,Specialists,1992,42.796,41.904,35.978,46.246
+England,Farmland,Specialists,1993,38.345,40.017,33.981,44.094
+England,Farmland,Specialists,1994,39.866,38.974,32.990,42.653
+England,Farmland,Specialists,1995,41.937,38.398,32.479,42.114
+England,Farmland,Specialists,1996,40.386,37.581,31.545,41.185
+England,Farmland,Specialists,1997,38.292,36.379,30.550,39.792
+England,Farmland,Specialists,1998,34.449,35.195,29.632,38.487
+England,Farmland,Specialists,1999,35.516,34.526,28.915,37.985
+England,Farmland,Specialists,2000,35.872,34.327,28.679,37.884
+England,Farmland,Specialists,2001,,34.349,28.701,38.088
+England,Farmland,Specialists,2002,36.192,34.369,28.869,38.178
+England,Farmland,Specialists,2003,35.143,34.210,29.063,37.943
+England,Farmland,Specialists,2004,35.829,33.801,28.805,37.568
+England,Farmland,Specialists,2005,34.863,33.045,28.224,36.700
+England,Farmland,Specialists,2006,33.456,32.033,27.542,35.412
+England,Farmland,Specialists,2007,30.866,31.065,26.576,34.337
+England,Farmland,Specialists,2008,31.841,30.421,25.817,33.516
+England,Farmland,Specialists,2009,30.536,30.014,25.354,33.022
+England,Farmland,Specialists,2010,30.721,29.708,24.948,32.712
+England,Farmland,Specialists,2011,30.978,29.285,24.569,32.153
+England,Farmland,Specialists,2012,30.637,28.618,24.107,31.435
+England,Farmland,Specialists,2013,27.607,27.873,23.598,30.554
+England,Farmland,Specialists,2014,28.009,27.374,23.309,30.002
+England,Farmland,Specialists,2015,28.962,27.105,23.165,29.914
+England,Farmland,Specialists,2016,27.170,26.913,22.901,29.574
+England,Farmland,Specialists,2017,28.928,26.755,22.643,29.289
+England,Farmland,Specialists,2018,26.881,26.471,22.429,28.835
+England,Farmland,Specialists,2019,26.854,26.140,22.130,28.404
+England,Farmland,Specialists,2020,,25.740,21.567,27.973
+England,Farmland,Specialists,2021,26.334,25.154,21.119,27.508
+England,Farmland,Specialists,2022,25.628,24.325,20.249,26.881
+England,Farmland,Specialists,2023,23.925,23.295,19.171,25.705
+England,Farmland,Specialists,2024,22.932,22.155,18.099,24.681
+England,Farmland,Specialists,2025,21.813,20.909,16.680,23.417
+England,Seabirds,All,1986,100.000,100.000,100.000,100.000
+England,Seabirds,All,1987,104.384,99.369,95.855,106.184
+England,Seabirds,All,1988,98.405,98.320,91.149,110.938
+England,Seabirds,All,1989,96.805,97.539,87.167,114.325
+England,Seabirds,All,1990,97.814,97.522,84.627,117.457
+England,Seabirds,All,1991,99.781,98.086,83.388,120.269
+England,Seabirds,All,1992,101.836,98.687,82.734,121.823
+England,Seabirds,All,1993,99.668,98.938,82.894,123.139
+England,Seabirds,All,1994,98.763,98.978,83.032,123.894
+England,Seabirds,All,1995,102.707,98.948,82.912,124.436
+England,Seabirds,All,1996,99.267,98.747,82.666,124.464
+England,Seabirds,All,1997,100.084,98.698,82.168,125.249
+England,Seabirds,All,1998,97.473,99.111,82.113,125.632
+England,Seabirds,All,1999,102.713,100.114,84.352,126.243
+England,Seabirds,All,2000,103.760,101.154,84.296,128.534
+England,Seabirds,All,2001,101.347,101.838,85.292,129.054
+England,Seabirds,All,2002,105.665,102.094,84.890,130.366
+England,Seabirds,All,2003,101.912,101.786,83.050,130.129
+England,Seabirds,All,2004,101.788,101.293,83.285,129.479
+England,Seabirds,All,2005,102.312,100.787,83.184,128.655
+England,Seabirds,All,2006,102.264,100.174,82.460,127.565
+England,Seabirds,All,2007,101.086,99.410,82.826,126.287
+England,Seabirds,All,2008,97.545,98.665,81.966,124.733
+England,Seabirds,All,2009,101.520,98.097,81.028,124.677
+England,Seabirds,All,2010,98.169,97.412,79.155,125.460
+England,Seabirds,All,2011,96.655,96.687,78.956,125.534
+England,Seabirds,All,2012,100.177,95.956,78.266,124.239
+England,Seabirds,All,2013,93.426,95.157,78.389,122.438
+England,Seabirds,All,2014,95.490,94.794,78.394,121.521
+England,Seabirds,All,2015,96.454,94.815,78.853,121.340
+England,Seabirds,All,2016,96.230,94.869,78.910,121.010
+England,Seabirds,All,2017,99.033,94.648,78.478,121.014
+England,Seabirds,All,2018,92.417,94.087,78.255,120.392
+England,Seabirds,All,2019,92.766,93.763,77.874,119.904
+England,Seabirds,All,2020,,93.631,78.226,119.857
+England,Seabirds,All,2021,94.934,92.934,76.431,119.728
+England,Seabirds,All,2022,96.418,90.867,74.213,117.690
+England,Seabirds,All,2023,88.845,87.105,70.730,113.883
+England,Seabirds,All,2024,77.575,82.501,64.845,109.004
+England,Seabirds,All,2025,81.079,78.008,58.372,103.313
+England,Upland,All,1994,100.000,100.000,100.000,100.000
+England,Upland,All,1995,109.778,100.228,97.605,103.564
+England,Upland,All,1996,96.039,98.175,93.666,103.139
+England,Upland,All,1997,89.916,96.382,90.637,102.094
+England,Upland,All,1998,100.543,95.963,89.278,102.931
+England,Upland,All,1999,95.436,97.390,90.961,104.982
+England,Upland,All,2000,103.475,98.854,92.607,106.642
+England,Upland,All,2001,,99.960,93.734,107.817
+England,Upland,All,2002,101.308,100.499,94.347,107.912
+England,Upland,All,2003,103.999,100.932,95.129,108.859
+England,Upland,All,2004,101.655,100.472,94.343,108.537
+England,Upland,All,2005,104.126,99.018,92.823,106.730
+England,Upland,All,2006,93.224,94.748,88.594,101.730
+England,Upland,All,2007,94.289,92.054,85.485,99.102
+England,Upland,All,2008,90.437,89.616,82.954,96.421
+England,Upland,All,2009,89.702,87.541,80.722,94.270
+England,Upland,All,2010,88.689,85.938,78.999,92.384
+England,Upland,All,2011,82.875,85.368,78.822,91.911
+England,Upland,All,2012,89.620,86.561,79.768,93.367
+England,Upland,All,2013,85.768,89.175,82.333,96.396
+England,Upland,All,2014,97.726,93.330,86.412,100.859
+England,Upland,All,2015,100.820,96.305,88.916,103.873
+England,Upland,All,2016,102.380,97.105,89.395,105.107
+England,Upland,All,2017,98.927,95.755,87.753,104.291
+England,Upland,All,2018,89.389,93.464,86.012,101.264
+England,Upland,All,2019,92.379,91.951,84.569,100.028
+England,Upland,All,2020,,91.504,84.795,99.439
+England,Upland,All,2021,93.217,91.491,84.927,99.214
+England,Upland,All,2022,94.049,91.114,84.472,99.411
+England,Upland,All,2023,93.778,89.740,83.179,98.195
+England,Upland,All,2024,86.729,87.447,80.433,96.434
+England,Upland,All,2025,87.034,84.890,77.740,93.321
+England,Upland,Generalists,1994,100.000,100.000,100.000,100.000
+England,Upland,Generalists,1995,110.098,100.740,96.656,106.514
+England,Upland,Generalists,1996,97.905,100.403,92.322,109.295
+England,Upland,Generalists,1997,89.465,100.605,90.038,112.683
+England,Upland,Generalists,1998,108.174,102.756,89.762,115.008
+England,Upland,Generalists,1999,100.533,106.254,93.565,119.931
+England,Upland,Generalists,2000,120.674,110.439,96.372,125.258
+England,Upland,Generalists,2001,,113.429,99.149,130.196
+England,Upland,Generalists,2002,116.242,115.112,101.692,130.785
+England,Upland,Generalists,2003,118.585,116.028,102.700,133.352
+England,Upland,Generalists,2004,110.989,116.446,102.753,134.260
+England,Upland,Generalists,2005,128.101,116.177,101.737,133.207
+England,Upland,Generalists,2006,114.142,113.612,99.370,129.983
+England,Upland,Generalists,2007,112.247,109.195,95.976,125.498
+England,Upland,Generalists,2008,105.291,103.791,91.485,118.928
+England,Upland,Generalists,2009,100.722,98.531,86.954,112.489
+England,Upland,Generalists,2010,94.267,94.656,83.211,107.841
+England,Upland,Generalists,2011,92.111,93.647,82.188,106.887
+England,Upland,Generalists,2012,96.658,96.196,84.526,109.987
+England,Upland,Generalists,2013,97.141,101.773,89.917,116.410
+England,Upland,Generalists,2014,118.001,108.697,95.472,123.946
+England,Upland,Generalists,2015,120.700,113.742,99.731,129.678
+England,Upland,Generalists,2016,120.437,115.477,101.390,132.530
+England,Upland,Generalists,2017,119.195,114.255,100.146,132.602
+England,Upland,Generalists,2018,102.296,111.845,97.398,130.647
+England,Upland,Generalists,2019,114.331,111.075,96.761,129.698
+England,Upland,Generalists,2020,,112.451,98.074,131.095
+England,Upland,Generalists,2021,111.672,115.680,100.524,133.656
+England,Upland,Generalists,2022,126.934,119.792,104.132,139.338
+England,Upland,Generalists,2023,132.960,122.286,107.553,142.192
+England,Upland,Generalists,2024,120.105,122.233,107.232,143.274
+England,Upland,Generalists,2025,122.967,121.111,104.649,142.360
+England,Upland,Specialists,1994,100.000,100.000,100.000,100.000
+England,Upland,Specialists,1995,116.183,99.729,96.073,103.016
+England,Upland,Specialists,1996,97.482,95.539,90.258,100.805
+England,Upland,Specialists,1997,90.646,91.394,85.529,98.623
+England,Upland,Specialists,1998,97.011,88.405,81.534,97.757
+England,Upland,Specialists,1999,92.706,89.077,82.221,98.502
+England,Upland,Specialists,2000,92.511,88.813,81.064,98.723
+England,Upland,Specialists,2001,,88.926,80.241,98.003
+England,Upland,Specialists,2002,93.348,88.812,80.095,97.600
+England,Upland,Specialists,2003,96.152,88.812,80.041,97.158
+England,Upland,Specialists,2004,95.827,87.280,78.999,95.571
+England,Upland,Specialists,2005,89.069,84.464,76.340,92.679
+England,Upland,Specialists,2006,76.921,78.067,70.569,86.096
+England,Upland,Specialists,2007,79.780,76.371,69.169,84.191
+England,Upland,Specialists,2008,79.161,76.199,69.005,83.845
+England,Upland,Specialists,2009,83.165,76.743,69.105,84.396
+England,Upland,Specialists,2010,84.577,77.096,69.320,84.855
+England,Upland,Specialists,2011,76.443,77.208,69.373,85.267
+England,Upland,Specialists,2012,85.749,77.655,70.044,85.760
+England,Upland,Specialists,2013,79.246,77.970,70.945,85.749
+England,Upland,Specialists,2014,85.771,79.758,72.332,87.776
+England,Upland,Specialists,2015,84.058,80.672,73.777,88.694
+England,Upland,Specialists,2016,88.393,80.770,74.185,88.689
+England,Upland,Specialists,2017,84.933,79.881,73.354,87.789
+England,Upland,Specialists,2018,81.465,78.450,71.823,85.913
+England,Upland,Specialists,2019,78.489,77.164,69.922,84.642
+England,Upland,Specialists,2020,,76.095,68.844,83.370
+England,Upland,Specialists,2021,82.574,74.379,67.225,81.875
+England,Upland,Specialists,2022,76.043,71.365,63.875,78.553
+England,Upland,Specialists,2023,69.991,67.588,59.908,73.900
+England,Upland,Specialists,2024,65.042,63.941,56.301,70.391
+England,Upland,Specialists,2025,66.094,60.733,52.706,68.376
+England,Wetland,All,1975,100.000,100.000,100.000,100.000
+England,Wetland,All,1976,95.191,99.856,96.015,100.511
+England,Wetland,All,1977,96.749,98.519,92.266,99.753
+England,Wetland,All,1978,90.245,94.921,87.050,97.391
+England,Wetland,All,1979,81.077,91.186,83.211,94.410
+England,Wetland,All,1980,82.571,89.064,80.897,92.292
+England,Wetland,All,1981,88.391,88.586,80.220,93.011
+England,Wetland,All,1982,78.687,88.059,78.966,92.713
+England,Wetland,All,1983,82.952,88.160,78.357,92.566
+England,Wetland,All,1984,84.459,88.690,78.327,93.459
+England,Wetland,All,1985,85.640,89.487,79.281,94.703
+England,Wetland,All,1986,83.420,90.878,79.804,97.276
+England,Wetland,All,1987,85.184,93.042,80.832,99.662
+England,Wetland,All,1988,88.507,95.687,83.289,102.703
+England,Wetland,All,1989,94.331,97.352,84.629,104.698
+England,Wetland,All,1990,98.566,97.537,84.218,104.466
+England,Wetland,All,1991,86.397,96.088,83.702,102.689
+England,Wetland,All,1992,86.842,94.971,81.610,101.554
+England,Wetland,All,1993,87.388,95.320,80.307,101.273
+England,Wetland,All,1994,89.354,96.899,82.286,102.613
+England,Wetland,All,1995,97.804,98.453,84.813,104.609
+England,Wetland,All,1996,95.593,98.938,85.094,106.140
+England,Wetland,All,1997,91.741,98.642,85.011,106.255
+England,Wetland,All,1998,88.709,98.708,84.667,107.249
+England,Wetland,All,1999,92.371,99.907,84.774,107.993
+England,Wetland,All,2000,97.159,101.904,86.141,110.884
+England,Wetland,All,2001,,103.802,87.777,113.164
+England,Wetland,All,2002,100.416,105.049,87.834,114.658
+England,Wetland,All,2003,100.949,105.312,89.045,114.078
+England,Wetland,All,2004,98.599,104.658,89.334,113.505
+England,Wetland,All,2005,95.434,104.291,88.217,112.846
+England,Wetland,All,2006,98.727,103.843,87.919,113.364
+England,Wetland,All,2007,96.002,103.116,87.456,113.093
+England,Wetland,All,2008,98.076,102.149,86.933,111.293
+England,Wetland,All,2009,89.918,100.884,85.594,109.493
+England,Wetland,All,2010,100.361,99.332,84.460,108.856
+England,Wetland,All,2011,88.518,96.965,82.346,105.983
+England,Wetland,All,2012,86.165,95.269,80.921,103.349
+England,Wetland,All,2013,87.043,95.396,80.720,103.840
+England,Wetland,All,2014,87.475,97.276,82.229,104.755
+England,Wetland,All,2015,96.757,99.756,83.855,108.168
+England,Wetland,All,2016,98.630,100.875,84.290,109.328
+England,Wetland,All,2017,99.773,99.794,83.163,107.276
+England,Wetland,All,2018,82.016,97.396,82.327,105.592
+England,Wetland,All,2019,91.045,95.908,80.483,104.254
+England,Wetland,All,2020,,95.028,80.013,102.846
+England,Wetland,All,2021,89.621,94.132,79.625,101.963
+England,Wetland,All,2022,86.782,92.957,78.605,102.045
+England,Wetland,All,2023,86.985,91.588,77.150,100.188
+England,Wetland,All,2024,82.836,90.088,75.729,98.850
+England,Wetland,All,2025,84.133,88.585,74.138,95.971
+England,Wetland,Wetmeadow,1975,100.000,100.000,100.000,100.000
+England,Wetland,Wetmeadow,1976,90.852,100.419,94.106,103.193
+England,Wetland,Wetmeadow,1977,93.969,99.943,89.701,105.250
+England,Wetland,Wetmeadow,1978,93.338,98.555,85.630,105.516
+England,Wetland,Wetmeadow,1979,89.577,96.057,84.590,101.405
+England,Wetland,Wetmeadow,1980,87.179,94.556,79.754,100.891
+England,Wetland,Wetmeadow,1981,82.090,93.206,77.989,102.290
+England,Wetland,Wetmeadow,1982,85.453,92.632,74.599,103.813
+England,Wetland,Wetmeadow,1983,80.439,92.483,74.547,103.500
+England,Wetland,Wetmeadow,1984,85.017,92.381,73.487,104.905
+England,Wetland,Wetmeadow,1985,92.846,90.985,72.245,102.971
+England,Wetland,Wetmeadow,1986,77.583,87.388,67.726,99.139
+England,Wetland,Wetmeadow,1987,75.706,83.383,62.773,96.458
+England,Wetland,Wetmeadow,1988,69.939,80.553,59.638,92.608
+England,Wetland,Wetmeadow,1989,71.605,79.698,58.742,91.038
+England,Wetland,Wetmeadow,1990,77.903,80.082,57.297,91.967
+England,Wetland,Wetmeadow,1991,72.067,80.291,57.162,93.506
+England,Wetland,Wetmeadow,1992,75.127,80.137,57.896,94.411
+England,Wetland,Wetmeadow,1993,71.787,79.505,57.366,92.282
+England,Wetland,Wetmeadow,1994,72.236,78.633,56.816,89.000
+England,Wetland,Wetmeadow,1995,69.358,77.916,56.217,90.770
+England,Wetland,Wetmeadow,1996,74.993,76.725,56.244,92.116
+England,Wetland,Wetmeadow,1997,71.119,74.301,51.841,90.843
+England,Wetland,Wetmeadow,1998,58.878,71.419,49.247,89.056
+England,Wetland,Wetmeadow,1999,59.671,70.154,47.792,86.421
+England,Wetland,Wetmeadow,2000,65.392,70.862,48.587,87.791
+England,Wetland,Wetmeadow,2001,,72.287,48.910,89.551
+England,Wetland,Wetmeadow,2002,68.330,73.210,48.825,91.672
+England,Wetland,Wetmeadow,2003,71.895,72.472,48.035,89.651
+England,Wetland,Wetmeadow,2004,62.621,69.658,47.863,83.122
+England,Wetland,Wetmeadow,2005,57.738,67.884,47.862,83.148
+England,Wetland,Wetmeadow,2006,60.310,66.244,46.556,82.511
+England,Wetland,Wetmeadow,2007,55.936,64.864,45.286,80.029
+England,Wetland,Wetmeadow,2008,60.666,63.930,45.092,78.403
+England,Wetland,Wetmeadow,2009,49.962,63.233,42.850,77.142
+England,Wetland,Wetmeadow,2010,66.445,62.762,42.740,79.166
+England,Wetland,Wetmeadow,2011,51.165,61.565,42.770,75.667
+England,Wetland,Wetmeadow,2012,49.929,61.356,41.356,77.040
+England,Wetland,Wetmeadow,2013,59.176,62.900,42.761,78.945
+England,Wetland,Wetmeadow,2014,53.632,65.364,43.597,79.392
+England,Wetland,Wetmeadow,2015,63.037,68.280,46.899,84.637
+England,Wetland,Wetmeadow,2016,64.487,70.492,47.255,85.196
+England,Wetland,Wetmeadow,2017,71.314,71.353,47.902,89.515
+England,Wetland,Wetmeadow,2018,56.361,70.988,48.722,85.267
+England,Wetland,Wetmeadow,2019,63.482,71.143,49.716,85.735
+England,Wetland,Wetmeadow,2020,,71.507,48.569,85.586
+England,Wetland,Wetmeadow,2021,66.460,71.144,48.004,87.211
+England,Wetland,Wetmeadow,2022,61.094,69.590,46.482,86.191
+England,Wetland,Wetmeadow,2023,62.918,67.071,46.756,80.507
+England,Wetland,Wetmeadow,2024,54.849,63.583,43.788,76.369
+England,Wetland,Wetmeadow,2025,54.055,59.735,41.019,72.830
+England,Wintering waterbirds,All,1975,100.000,100.000,,
+England,Wintering waterbirds,All,1976,96.897,100.826,,
+England,Wintering waterbirds,All,1977,90.720,101.528,,
+England,Wintering waterbirds,All,1978,97.907,103.094,,
+England,Wintering waterbirds,All,1979,97.610,106.702,,
+England,Wintering waterbirds,All,1980,109.971,111.341,,
+England,Wintering waterbirds,All,1981,114.183,116.791,,
+England,Wintering waterbirds,All,1982,114.170,121.899,,
+England,Wintering waterbirds,All,1983,118.228,127.711,,
+England,Wintering waterbirds,All,1984,131.030,135.655,,
+England,Wintering waterbirds,All,1985,139.962,143.420,,
+England,Wintering waterbirds,All,1986,138.807,150.803,,
+England,Wintering waterbirds,All,1987,150.641,158.766,,
+England,Wintering waterbirds,All,1988,163.398,166.591,,
+England,Wintering waterbirds,All,1989,163.109,173.507,,
+England,Wintering waterbirds,All,1990,177.334,179.976,,
+England,Wintering waterbirds,All,1991,176.648,184.648,,
+England,Wintering waterbirds,All,1992,173.991,189.167,,
+England,Wintering waterbirds,All,1993,183.051,195.775,,
+England,Wintering waterbirds,All,1994,191.734,204.240,,
+England,Wintering waterbirds,All,1995,208.804,211.845,,
+England,Wintering waterbirds,All,1996,212.773,216.035,,
+England,Wintering waterbirds,All,1997,207.571,217.020,,
+England,Wintering waterbirds,All,1998,196.419,217.377,,
+England,Wintering waterbirds,All,1999,211.947,218.988,,
+England,Wintering waterbirds,All,2000,205.443,221.268,,
+England,Wintering waterbirds,All,2001,220.983,222.386,,
+England,Wintering waterbirds,All,2002,212.043,222.032,,
+England,Wintering waterbirds,All,2003,206.887,219.839,,
+England,Wintering waterbirds,All,2004,211.198,217.068,,
+England,Wintering waterbirds,All,2005,207.156,213.056,,
+England,Wintering waterbirds,All,2006,196.377,208.555,,
+England,Wintering waterbirds,All,2007,188.909,205.661,,
+England,Wintering waterbirds,All,2008,195.782,205.533,,
+England,Wintering waterbirds,All,2009,199.488,206.873,,
+England,Wintering waterbirds,All,2010,200.927,207.080,,
+England,Wintering waterbirds,All,2011,195.435,205.408,,
+England,Wintering waterbirds,All,2012,184.895,202.572,,
+England,Wintering waterbirds,All,2013,190.846,199.507,,
+England,Wintering waterbirds,All,2014,182.862,196.726,,
+England,Wintering waterbirds,All,2015,181.612,194.715,,
+England,Wintering waterbirds,All,2016,196.095,192.241,,
+England,Wintering waterbirds,All,2017,171.211,187.945,,
+England,Wintering waterbirds,All,2018,177.029,184.371,,
+England,Wintering waterbirds,All,2019,172.000,181.895,,
+England,Wintering waterbirds,All,2020,,181.129,,
+England,Wintering waterbirds,All,2021,172.884,180.969,,
+England,Wintering waterbirds,All,2022,171.869,181.837,,
+England,Wintering waterbirds,All,2023,183.844,181.710,,
+England,Wintering waterbirds,All,2024,166.515,179.510,,
+England,Wintering waterbirds,Waders,1975,100.000,100.000,,
+England,Wintering waterbirds,Waders,1976,88.947,96.629,,
+England,Wintering waterbirds,Waders,1977,87.239,94.203,,
+England,Wintering waterbirds,Waders,1978,85.592,94.251,,
+England,Wintering waterbirds,Waders,1979,94.334,95.823,,
+England,Wintering waterbirds,Waders,1980,96.255,99.100,,
+England,Wintering waterbirds,Waders,1981,95.223,102.472,,
+England,Wintering waterbirds,Waders,1982,100.273,106.718,,
+England,Wintering waterbirds,Waders,1983,107.640,110.533,,
+England,Wintering waterbirds,Waders,1984,113.941,116.185,,
+England,Wintering waterbirds,Waders,1985,116.197,121.583,,
+England,Wintering waterbirds,Waders,1986,111.276,128.967,,
+England,Wintering waterbirds,Waders,1987,134.045,139.255,,
+England,Wintering waterbirds,Waders,1988,143.718,148.544,,
+England,Wintering waterbirds,Waders,1989,153.234,155.747,,
+England,Wintering waterbirds,Waders,1990,149.621,164.793,,
+England,Wintering waterbirds,Waders,1991,158.992,172.369,,
+England,Wintering waterbirds,Waders,1992,172.762,179.123,,
+England,Wintering waterbirds,Waders,1993,163.736,184.577,,
+England,Wintering waterbirds,Waders,1994,193.909,188.214,,
+England,Wintering waterbirds,Waders,1995,172.682,189.863,,
+England,Wintering waterbirds,Waders,1996,172.127,189.779,,
+England,Wintering waterbirds,Waders,1997,185.878,190.017,,
+England,Wintering waterbirds,Waders,1998,170.015,190.316,,
+England,Wintering waterbirds,Waders,1999,180.813,192.140,,
+England,Wintering waterbirds,Waders,2000,190.731,193.331,,
+England,Wintering waterbirds,Waders,2001,183.218,191.626,,
+England,Wintering waterbirds,Waders,2002,171.644,188.820,,
+England,Wintering waterbirds,Waders,2003,176.113,186.276,,
+England,Wintering waterbirds,Waders,2004,175.583,184.634,,
+England,Wintering waterbirds,Waders,2005,167.717,183.451,,
+England,Wintering waterbirds,Waders,2006,177.521,182.481,,
+England,Wintering waterbirds,Waders,2007,173.826,180.691,,
+England,Wintering waterbirds,Waders,2008,166.548,177.771,,
+England,Wintering waterbirds,Waders,2009,161.400,175.147,,
+England,Wintering waterbirds,Waders,2010,168.680,173.868,,
+England,Wintering waterbirds,Waders,2011,154.299,173.366,,
+England,Wintering waterbirds,Waders,2012,170.173,174.261,,
+England,Wintering waterbirds,Waders,2013,169.075,175.026,,
+England,Wintering waterbirds,Waders,2014,159.788,175.243,,
+England,Wintering waterbirds,Waders,2015,165.625,175.239,,
+England,Wintering waterbirds,Waders,2016,172.259,174.341,,
+England,Wintering waterbirds,Waders,2017,160.605,172.042,,
+England,Wintering waterbirds,Waders,2018,155.164,170.654,,
+England,Wintering waterbirds,Waders,2019,160.770,170.823,,
+England,Wintering waterbirds,Waders,2020,,172.461,,
+England,Wintering waterbirds,Waders,2021,165.163,175.086,,
+England,Wintering waterbirds,Waders,2022,166.007,177.919,,
+England,Wintering waterbirds,Waders,2023,179.227,179.742,,
+England,Wintering waterbirds,Waders,2024,165.467,180.077,,
+England,Wintering waterbirds,Wildfowl,1975,100.000,100.000,,
+England,Wintering waterbirds,Wildfowl,1976,102.588,103.724,,
+England,Wintering waterbirds,Wildfowl,1977,93.116,106.726,,
+England,Wintering waterbirds,Wildfowl,1978,107.086,109.446,,
+England,Wintering waterbirds,Wildfowl,1979,99.857,114.632,,
+England,Wintering waterbirds,Wildfowl,1980,120.185,120.332,,
+England,Wintering waterbirds,Wildfowl,1981,128.877,127.432,,
+England,Wintering waterbirds,Wildfowl,1982,124.490,133.200,,
+England,Wintering waterbirds,Wildfowl,1983,125.860,140.622,,
+England,Wintering waterbirds,Wildfowl,1984,143.824,150.416,,
+England,Wintering waterbirds,Wildfowl,1985,158.448,160.115,,
+England,Wintering waterbirds,Wildfowl,1986,160.522,167.463,,
+England,Wintering waterbirds,Wildfowl,1987,163.488,173.611,,
+England,Wintering waterbirds,Wildfowl,1988,178.591,180.352,,
+England,Wintering waterbirds,Wildfowl,1989,171.553,187.110,,
+England,Wintering waterbirds,Wildfowl,1990,198.445,191.876,,
+England,Wintering waterbirds,Wildfowl,1991,190.444,194.674,,
+England,Wintering waterbirds,Wildfowl,1992,177.245,197.805,,
+England,Wintering waterbirds,Wildfowl,1993,198.054,205.229,,
+England,Wintering waterbirds,Wildfowl,1994,193.261,216.938,,
+England,Wintering waterbirds,Wildfowl,1995,236.375,228.660,,
+England,Wintering waterbirds,Wildfowl,1996,243.952,235.893,,
+England,Wintering waterbirds,Wildfowl,1997,224.438,237.418,,
+England,Wintering waterbirds,Wildfowl,1998,216.585,237.819,,
+England,Wintering waterbirds,Wildfowl,1999,235.671,239.283,,
+England,Wintering waterbirds,Wildfowl,2000,217.561,242.358,,
+England,Wintering waterbirds,Wildfowl,2001,249.797,245.544,,
+England,Wintering waterbirds,Wildfowl,2002,243.027,247.022,,
+England,Wintering waterbirds,Wildfowl,2003,230.333,245.096,,
+England,Wintering waterbirds,Wildfowl,2004,238.362,241.472,,
+England,Wintering waterbirds,Wildfowl,2005,237.402,235.342,,
+England,Wintering waterbirds,Wildfowl,2006,211.182,228.248,,
+England,Wintering waterbirds,Wildfowl,2007,201.083,224.547,,
+England,Wintering waterbirds,Wildfowl,2008,218.054,226.444,,
+England,Wintering waterbirds,Wildfowl,2009,228.704,230.748,,
+England,Wintering waterbirds,Wildfowl,2010,225.498,232.092,,
+England,Wintering waterbirds,Wildfowl,2011,227.242,229.526,,
+England,Wintering waterbirds,Wildfowl,2012,196.782,223.882,,
+England,Wintering waterbirds,Wildfowl,2013,207.636,218.013,,
+England,Wintering waterbirds,Wildfowl,2014,200.535,213.087,,
+England,Wintering waterbirds,Wildfowl,2015,194.315,209.666,,
+England,Wintering waterbirds,Wildfowl,2016,214.393,206.089,,
+England,Wintering waterbirds,Wildfowl,2017,180.230,200.403,,
+England,Wintering waterbirds,Wildfowl,2018,193.797,195.337,,
+England,Wintering waterbirds,Wildfowl,2019,181.434,191.107,,
+England,Wintering waterbirds,Wildfowl,2020,,188.797,,
+England,Wintering waterbirds,Wildfowl,2021,180.084,186.898,,
+England,Wintering waterbirds,Wildfowl,2022,177.895,186.579,,
+England,Wintering waterbirds,Wildfowl,2023,189.275,185.280,,
+England,Wintering waterbirds,Wildfowl,2024,169.554,181.559,,
+England,Woodland,All,1970,100.000,100.000,100.000,100.000
+England,Woodland,All,1971,106.264,103.347,102.236,104.343
+England,Woodland,All,1972,112.812,106.150,104.168,108.026
+England,Woodland,All,1973,111.225,107.342,104.720,110.385
+England,Woodland,All,1974,110.763,106.988,103.901,110.785
+England,Woodland,All,1975,111.053,106.011,102.653,110.460
+England,Woodland,All,1976,104.092,104.289,99.876,109.543
+England,Woodland,All,1977,110.369,102.188,97.782,107.719
+England,Woodland,All,1978,101.781,99.710,95.023,105.284
+England,Woodland,All,1979,93.732,98.062,93.609,104.000
+England,Woodland,All,1980,104.676,97.999,93.500,104.108
+England,Woodland,All,1981,105.854,98.241,93.478,104.588
+England,Woodland,All,1982,96.457,98.068,93.518,104.307
+England,Woodland,All,1983,103.012,97.867,93.251,104.094
+England,Woodland,All,1984,102.909,97.108,92.266,103.476
+England,Woodland,All,1985,101.681,95.522,90.289,101.909
+England,Woodland,All,1986,90.411,93.783,87.769,100.507
+England,Woodland,All,1987,92.881,93.238,86.977,100.151
+England,Woodland,All,1988,98.362,93.485,87.098,100.064
+England,Woodland,All,1989,100.567,92.808,86.770,98.798
+England,Woodland,All,1990,94.918,90.329,84.437,96.077
+England,Woodland,All,1991,86.327,86.882,81.042,92.299
+England,Woodland,All,1992,83.832,83.945,77.978,89.327
+England,Woodland,All,1993,84.160,82.124,76.328,87.368
+England,Woodland,All,1994,84.845,81.072,75.753,85.790
+England,Woodland,All,1995,80.109,80.386,74.702,85.276
+England,Woodland,All,1996,84.168,79.858,73.780,85.023
+England,Woodland,All,1997,79.275,79.538,72.863,84.945
+England,Woodland,All,1998,81.430,79.717,73.272,84.986
+England,Woodland,All,1999,82.332,79.978,73.616,85.727
+England,Woodland,All,2000,83.815,79.642,73.256,85.507
+England,Woodland,All,2001,,78.502,72.403,84.861
+England,Woodland,All,2002,77.214,77.193,70.605,83.697
+England,Woodland,All,2003,77.794,76.461,70.324,83.045
+England,Woodland,All,2004,77.649,76.501,70.392,83.319
+England,Woodland,All,2005,79.783,77.023,70.628,83.755
+England,Woodland,All,2006,80.361,77.406,71.298,84.112
+England,Woodland,All,2007,80.149,77.341,70.828,83.887
+England,Woodland,All,2008,78.660,77.048,71.053,83.749
+England,Woodland,All,2009,74.163,77.045,70.931,83.464
+England,Woodland,All,2010,80.133,77.615,71.190,84.243
+England,Woodland,All,2011,82.401,77.913,70.976,84.727
+England,Woodland,All,2012,82.038,77.237,70.700,83.685
+England,Woodland,All,2013,72.763,76.020,69.531,82.688
+England,Woodland,All,2014,76.955,75.295,68.625,82.189
+England,Woodland,All,2015,78.527,74.726,68.393,81.267
+England,Woodland,All,2016,76.153,73.700,67.449,79.899
+England,Woodland,All,2017,73.693,72.189,66.083,78.237
+England,Woodland,All,2018,69.814,70.465,64.279,76.251
+England,Woodland,All,2019,73.435,68.700,62.941,74.622
+England,Woodland,All,2020,,66.659,60.933,71.968
+England,Woodland,All,2021,65.722,64.756,58.786,69.889
+England,Woodland,All,2022,62.248,63.602,57.793,68.980
+England,Woodland,All,2023,65.140,63.379,58.033,68.444
+England,Woodland,All,2024,67.854,63.354,57.984,68.242
+England,Woodland,All,2025,63.213,62.727,56.844,68.168
+England,Woodland,Generalists,1970,100.000,100.000,100.000,100.000
+England,Woodland,Generalists,1971,109.995,104.484,103.390,105.483
+England,Woodland,Generalists,1972,119.846,109.161,107.017,110.972
+England,Woodland,Generalists,1973,118.119,112.264,109.172,115.186
+England,Woodland,Generalists,1974,121.420,113.284,109.636,117.476
+England,Woodland,Generalists,1975,123.788,111.851,107.647,116.714
+England,Woodland,Generalists,1976,111.862,108.020,103.640,112.979
+England,Woodland,Generalists,1977,110.598,103.128,99.135,107.957
+England,Woodland,Generalists,1978,103.048,98.379,94.034,102.720
+England,Woodland,Generalists,1979,91.849,95.165,90.808,99.403
+England,Woodland,Generalists,1980,103.086,94.190,89.844,98.749
+England,Woodland,Generalists,1981,107.346,93.861,89.179,98.328
+England,Woodland,Generalists,1982,89.560,93.316,88.498,97.719
+England,Woodland,Generalists,1983,101.126,93.429,88.409,97.791
+England,Woodland,Generalists,1984,104.101,93.163,88.294,97.746
+England,Woodland,Generalists,1985,99.844,91.766,86.896,96.653
+England,Woodland,Generalists,1986,89.283,90.323,85.622,95.189
+England,Woodland,Generalists,1987,90.846,90.532,85.709,95.362
+England,Woodland,Generalists,1988,99.790,92.041,87.129,96.839
+England,Woodland,Generalists,1989,103.685,92.840,87.727,97.743
+England,Woodland,Generalists,1990,102.076,91.832,87.128,96.830
+England,Woodland,Generalists,1991,87.278,90.020,84.894,94.938
+England,Woodland,Generalists,1992,92.389,89.523,83.958,94.740
+England,Woodland,Generalists,1993,96.450,90.382,84.504,95.528
+England,Woodland,Generalists,1994,100.268,91.376,85.542,96.979
+England,Woodland,Generalists,1995,98.800,91.487,85.648,97.021
+England,Woodland,Generalists,1996,98.795,90.727,84.847,96.178
+England,Woodland,Generalists,1997,88.743,90.087,84.221,95.458
+England,Woodland,Generalists,1998,92.901,91.110,85.096,96.667
+England,Woodland,Generalists,1999,101.861,93.549,87.286,99.093
+England,Woodland,Generalists,2000,105.029,95.917,89.561,101.298
+England,Woodland,Generalists,2001,,97.442,91.237,103.373
+England,Woodland,Generalists,2002,102.456,98.426,92.252,104.426
+England,Woodland,Generalists,2003,106.978,99.250,93.242,105.327
+England,Woodland,Generalists,2004,104.498,99.859,94.063,105.899
+England,Woodland,Generalists,2005,108.048,100.405,94.028,106.191
+England,Woodland,Generalists,2006,104.127,100.836,94.064,106.761
+England,Woodland,Generalists,2007,109.612,101.315,94.293,107.485
+England,Woodland,Generalists,2008,107.250,101.595,94.515,108.115
+England,Woodland,Generalists,2009,105.272,101.776,94.838,108.578
+England,Woodland,Generalists,2010,111.032,101.776,94.896,108.365
+England,Woodland,Generalists,2011,108.066,101.053,94.286,107.463
+England,Woodland,Generalists,2012,108.157,99.913,93.170,106.147
+England,Woodland,Generalists,2013,97.020,99.245,92.458,105.587
+England,Woodland,Generalists,2014,107.468,100.025,93.172,106.131
+England,Woodland,Generalists,2015,106.788,101.342,94.254,107.493
+England,Woodland,Generalists,2016,111.521,102.227,95.490,108.392
+England,Woodland,Generalists,2017,109.844,101.944,95.175,108.447
+England,Woodland,Generalists,2018,102.222,100.640,93.972,106.856
+England,Woodland,Generalists,2019,108.101,98.871,92.276,105.020
+England,Woodland,Generalists,2020,,96.355,90.126,102.424
+England,Woodland,Generalists,2021,98.671,93.369,86.999,99.442
+England,Woodland,Generalists,2022,94.606,90.403,84.101,96.385
+England,Woodland,Generalists,2023,91.392,87.763,81.623,93.440
+England,Woodland,Generalists,2024,93.444,85.219,79.534,90.923
+England,Woodland,Generalists,2025,86.177,82.157,76.964,87.966
+England,Woodland,Specialists,1970,100.000,100.000,100.000,100.000
+England,Woodland,Specialists,1971,103.847,102.597,101.140,104.262
+England,Woodland,Specialists,1972,108.353,104.189,101.681,107.392
+England,Woodland,Specialists,1973,106.854,104.182,100.912,108.936
+England,Woodland,Specialists,1974,104.183,102.987,99.517,108.948
+England,Woodland,Specialists,1975,103.360,102.276,97.773,109.782
+England,Woodland,Specialists,1976,99.146,101.795,96.145,110.472
+England,Woodland,Specialists,1977,109.870,101.395,95.122,110.602
+England,Woodland,Specialists,1978,100.663,100.358,93.422,109.573
+England,Woodland,Specialists,1979,94.636,99.736,92.408,108.583
+England,Woodland,Specialists,1980,105.352,100.283,93.126,109.380
+England,Woodland,Specialists,1981,104.584,100.910,93.268,110.162
+England,Woodland,Specialists,1982,100.759,100.991,92.903,110.560
+England,Woodland,Specialists,1983,103.886,100.576,92.317,110.807
+England,Woodland,Specialists,1984,101.834,99.486,91.523,109.791
+England,Woodland,Specialists,1985,102.528,97.777,89.644,108.119
+England,Woodland,Specialists,1986,90.837,95.844,87.144,105.927
+England,Woodland,Specialists,1987,93.886,94.798,86.047,104.325
+England,Woodland,Specialists,1988,97.158,94.219,85.622,103.716
+England,Woodland,Specialists,1989,98.329,92.602,84.040,102.310
+England,Woodland,Specialists,1990,90.366,89.213,80.747,98.231
+England,Woodland,Specialists,1991,85.455,84.787,75.681,93.940
+England,Woodland,Specialists,1992,78.587,80.440,72.020,89.140
+England,Woodland,Specialists,1993,76.970,77.147,68.957,85.464
+England,Woodland,Specialists,1994,76.105,75.020,67.650,82.343
+England,Woodland,Specialists,1995,70.203,73.994,66.400,80.507
+England,Woodland,Specialists,1996,75.778,73.577,65.312,80.405
+England,Woodland,Specialists,1997,73.243,73.405,65.339,81.337
+England,Woodland,Specialists,1998,74.460,73.209,65.507,80.392
+England,Woodland,Specialists,1999,72.027,72.526,64.785,80.508
+England,Woodland,Specialists,2000,72.816,71.081,62.975,79.287
+England,Woodland,Specialists,2001,,68.918,60.348,77.421
+England,Woodland,Specialists,2002,65.019,66.784,58.795,75.162
+England,Woodland,Specialists,2003,64.244,65.509,57.570,73.918
+England,Woodland,Specialists,2004,64.884,65.343,57.453,73.652
+England,Woodland,Specialists,2005,66.439,65.837,58.041,73.846
+England,Woodland,Specialists,2006,68.553,66.189,58.344,73.694
+England,Woodland,Specialists,2007,66.389,65.932,58.152,74.211
+England,Woodland,Specialists,2008,65.263,65.449,58.292,73.898
+England,Woodland,Specialists,2009,60.195,65.381,58.242,73.233
+England,Woodland,Specialists,2010,65.904,66.130,58.201,73.845
+England,Woodland,Specialists,2011,69.831,66.782,58.753,75.012
+England,Woodland,Specialists,2012,69.325,66.297,58.642,73.954
+England,Woodland,Specialists,2013,61.110,64.927,57.590,72.691
+England,Woodland,Specialists,2014,63.020,63.701,56.248,71.776
+England,Woodland,Specialists,2015,65.246,62.510,54.950,69.706
+England,Woodland,Specialists,2016,60.768,60.899,53.149,67.962
+England,Woodland,Specialists,2017,58.240,59.071,51.587,65.579
+England,Woodland,Specialists,2018,55.715,57.305,49.782,63.326
+England,Woodland,Specialists,2019,58.433,55.638,48.366,61.699
+England,Woodland,Specialists,2020,,53.855,46.744,59.795
+England,Woodland,Specialists,2021,51.737,52.390,45.843,58.515
+England,Woodland,Specialists,2022,48.677,51.859,45.489,57.882
+England,Woodland,Specialists,2023,53.210,52.420,46.172,58.536
+England,Woodland,Specialists,2024,55.992,53.235,47.007,59.571
+England,Woodland,Specialists,2025,52.450,53.480,46.595,59.714

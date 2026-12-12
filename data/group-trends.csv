@@ -1,0 +1,65 @@
+country,group,subgroup,period,start_year,change_ratio,change_ratio_lower,change_ratio_upper,percent_change,significance
+UK,All species,All,long-term,1970,0.8113,0.7795,0.8386,-18.87,significant
+UK,All species,All,short-term,2020,0.9537,0.9353,0.9663,-4.63,significant
+UK,Farmland,All,long-term,1970,0.3705,0.3202,0.4079,-62.95,significant
+UK,Farmland,All,short-term,2020,0.8800,0.8429,0.9170,-12.00,significant
+UK,Farmland,Generalists,long-term,1970,0.7500,0.6207,0.8892,-25.00,significant
+UK,Farmland,Generalists,short-term,2020,0.9232,0.8848,0.9625,-7.68,significant
+UK,Farmland,Specialists,long-term,1970,0.2461,0.2048,0.2773,-75.39,significant
+UK,Farmland,Specialists,short-term,2020,0.8557,0.7960,0.9072,-14.43,significant
+UK,Seabirds,All,long-term,1986,0.4780,0.4155,0.5532,-52.20,significant
+UK,Seabirds,All,short-term,2020,0.7810,0.7068,0.8428,-21.90,significant
+UK,Upland,All,long-term,1994,0.8121,0.7556,0.8757,-18.79,significant
+UK,Upland,All,short-term,2020,0.9357,0.8966,0.9747,-6.43,significant
+UK,Upland,Generalists,long-term,1994,0.9844,0.8865,1.1152,-1.56,not significant
+UK,Upland,Generalists,short-term,2020,1.0402,0.9637,1.1188,4.02,not significant
+UK,Upland,Specialists,long-term,1994,0.6729,0.6253,0.7202,-32.71,significant
+UK,Upland,Specialists,short-term,2020,0.8545,0.8101,0.8908,-14.55,significant
+UK,Wetland,All,long-term,1975,0.9096,0.7846,1.0188,-9.04,not significant
+UK,Wetland,All,short-term,2020,0.9649,0.9238,1.0047,-3.51,not significant
+UK,Wetland,Wetmeadow,long-term,1975,0.4855,0.3566,0.5766,-51.45,significant
+UK,Wetland,Wetmeadow,short-term,2020,0.8824,0.7755,0.9724,-11.76,significant
+UK,Wintering waterbirds,All,short-term,2019/20,0.9559,,,-4.41,
+UK,Wintering waterbirds,Wildfowl,short-term,2019/20,0.9148,,,-8.52,
+UK,Wintering waterbirds,Waders,short-term,2019/20,1.0467,,,4.67,
+UK,Wintering waterbirds,All,long-term,1975/76,1.8765,,,87.65,
+UK,Wintering waterbirds,Waders,long-term,1975/76,1.8666,,,86.66,
+UK,Wintering waterbirds,Wildfowl,long-term,1975/76,1.9133,,,91.33,
+UK,Woodland,All,long-term,1970,0.6752,0.6196,0.7227,-32.48,significant
+UK,Woodland,All,short-term,2020,0.9935,0.9409,1.0289,-0.65,not significant
+UK,Woodland,Generalists,long-term,1970,0.9360,0.8740,1.0176,-6.40,not significant
+UK,Woodland,Generalists,short-term,2020,0.9382,0.8988,0.9718,-6.18,significant
+UK,Woodland,Specialists,long-term,1970,0.5643,0.4951,0.6230,-43.57,significant
+UK,Woodland,Specialists,short-term,2020,1.0211,0.9474,1.0781,2.11,not significant
+England,All species,All,long-term,1970,0.8478,0.8099,0.8822,-15.22,significant
+England,All species,All,short-term,2020,0.9431,0.9219,0.9599,-5.69,significant
+England,Farmland,All,long-term,1970,0.3439,0.2973,0.3742,-65.61,significant
+England,Farmland,All,short-term,2020,0.8464,0.7969,0.8821,-15.36,significant
+England,Farmland,Generalists,long-term,1970,0.8095,0.6500,0.9740,-19.05,significant
+England,Farmland,Generalists,short-term,2020,0.9082,0.8672,0.9520,-9.18,significant
+England,Farmland,Specialists,long-term,1970,0.2091,0.1668,0.2342,-79.09,significant
+England,Farmland,Specialists,short-term,2020,0.8123,0.7433,0.8586,-18.77,significant
+England,Seabirds,All,long-term,1986,0.7801,0.5837,1.0331,-21.99,not significant
+England,Seabirds,All,short-term,2020,0.8331,0.6673,0.9860,-16.69,significant
+England,Upland,All,long-term,1994,0.8489,0.7774,0.9332,-15.11,significant
+England,Upland,All,short-term,2020,0.9277,0.8719,0.9728,-7.23,significant
+England,Upland,Generalists,long-term,1994,1.2111,1.0465,1.4236,21.11,significant
+England,Upland,Generalists,short-term,2020,1.0770,0.9926,1.1626,7.70,not significant
+England,Upland,Specialists,long-term,1994,0.6073,0.5271,0.6838,-39.27,significant
+England,Upland,Specialists,short-term,2020,0.7981,0.7174,0.8822,-20.19,significant
+England,Wetland,All,long-term,1975,0.8858,0.7414,0.9597,-11.42,significant
+England,Wetland,All,short-term,2020,0.9322,0.8862,0.9854,-6.78,significant
+England,Wetland,Wetmeadow,long-term,1975,0.5974,0.4102,0.7283,-40.26,significant
+England,Wetland,Wetmeadow,short-term,2020,0.8354,0.7255,0.9467,-16.46,significant
+England,Wintering waterbirds,Waders,short-term,2019/20,1.0542,,,5.42,
+England,Wintering waterbirds,All,short-term,2019/20,0.9869,,,-1.31,
+England,Wintering waterbirds,Wildfowl,short-term,2019/20,0.9500,,,-5.00,
+England,Wintering waterbirds,All,long-term,1975/76,1.7951,,,79.51,
+England,Wintering waterbirds,Waders,long-term,1975/76,1.8008,,,80.08,
+England,Wintering waterbirds,Wildfowl,long-term,1975/76,1.8156,,,81.56,
+England,Woodland,All,long-term,1970,0.6273,0.5684,0.6817,-37.27,significant
+England,Woodland,All,short-term,2020,0.9410,0.8930,0.9832,-5.90,significant
+England,Woodland,Generalists,long-term,1970,0.8216,0.7696,0.8797,-17.84,significant
+England,Woodland,Generalists,short-term,2020,0.8526,0.8278,0.8733,-14.74,significant
+England,Woodland,Specialists,long-term,1970,0.5348,0.4660,0.5971,-46.52,significant
+England,Woodland,Specialists,short-term,2020,0.9930,0.9142,1.0604,-0.70,not significant
